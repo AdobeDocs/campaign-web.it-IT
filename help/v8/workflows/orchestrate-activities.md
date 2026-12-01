@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1827'
 ht-degree: 20%
 ---
 # Orchestrare le attività {#orchestrate}
@@ -74,6 +74,10 @@ Puoi eseguire le seguenti azioni:
 * **Sposta** un&#39;attività e tutti i relativi nodi figlio in un&#39;altra transizione. Consulta [questa sezione](#move).
 * Accedi alle **opzioni di esecuzione** dell&#39;attività.
 * Accedi a **Registri e attività**.
+
+>[!NOTE]
+>
+>Un’attività disabilitata non produce dati, pertanto non puoi avviare il flusso di lavoro se un’attività abilitata necessita di tali dati, anche con altre attività intermedie. Per interrompere il flusso di lavoro in un’attività, sospendi l’attività.
 
 Diverse attività di **targeting**, ad esempio **Combina** o **Deduplicazione**, ti consentono di elaborare il gruppo rimanente e di includerlo in un&#39;ulteriore transizione in uscita. Ad esempio, se utilizzi un&#39;attività **Split**, il complemento è costituito dal gruppo che non corrisponde a nessuno dei sottoinsiemi definiti in precedenza. Per utilizzare questa funzionalità, attivare l&#39;opzione **Genera complemento**.
 

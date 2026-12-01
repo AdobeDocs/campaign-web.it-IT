@@ -12,14 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '167'
+ht-degree: 83%
 ---
 # Aggiornamenti alla documentazione {#latest-updates}
 
 In questa pagina sono elencati tutti gli aggiornamenti della documentazione di Adobe Campaign Web.
+
+## Novembre 2026 {#november-2026}
+
+* È stata aggiunta una nota sulle attività disabilitate: non è possibile avviare un flusso di lavoro se un’attività abilitata richiede dati da un’attività disabilitata. Metti invece in pausa l&#39;attività. [Ulteriori informazioni](../workflows/orchestrate-activities.md#manage)
 
 ## Giugno 2026 {#june-2026}
 
