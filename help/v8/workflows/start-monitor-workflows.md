@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 30%
 ---
 # Avviare e monitorare i flussi di lavoro {#start-monitor}
@@ -23,6 +23,8 @@ Dopo aver creato il flusso di lavoro e progettato le attività da eseguire nell�
 ## Avviare il flusso di lavoro {#start}
 
 Per avviare il flusso di lavoro, passa al menu **[!UICONTROL Flussi di lavoro]** o alla campagna associata e fai clic sul pulsante **[!UICONTROL Inizio]** nell&#39;angolo superiore destro dell&#39;area di lavoro.
+
+Impossibile avviare il flusso di lavoro se un&#39;attività abilitata richiede dati da un&#39;attività disabilitata. [Ulteriori informazioni](orchestrate-activities.md#manage)
 
 Una volta eseguito il flusso di lavoro, ogni attività nell’area di lavoro viene eseguita in sequenza fino al raggiungimento della fine del flusso di lavoro.
 
