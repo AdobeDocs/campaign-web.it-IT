@@ -5,7 +5,6 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-hide: true
 exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -35,7 +34,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '2485'
 ht-degree: 0%
@@ -67,8 +66,8 @@ Collaboratore è l’esperienza di conversazione di Adobe che si integra con le 
 
 Per ulteriori informazioni, consulta la documentazione di Collaborator:
 
-* [Inizia a usare Chat per collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}: come accedere e navigare in Chat per collaboratori e dove è disponibile ogni esperienza.
-* [Casi di utilizzo di Chat con i collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: tutte le abilità di Campaign, gli strumenti dietro di esse e i prompt di esempio.
+* [Inizia a usare Chat per collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}: come accedere e navigare in Chat per collaboratori e dove è disponibile ogni esperienza.
+* [Casi di utilizzo di Chat con i collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: tutte le abilità di Campaign, gli strumenti dietro di esse e i prompt di esempio.
 
 ## Accedi a Collaboratore {#access-coworker}
 
@@ -113,7 +112,7 @@ I prompt suggeriti dipendono dalla pagina su cui stai lavorando. Vedi [Proposte 
 | **Navigazione** | Controlli del pannello per avviare una nuova chat, espanderlo e chiuderlo | Barra di navigazione con **[!UICONTROL Nuova chat]**, **[!UICONTROL Home]**, **[!UICONTROL Chat]**, **[!UICONTROL Artefatti]** e **[!UICONTROL Personalizzazioni]** e conversazioni recenti |
 | **Competenze campagna** | Stesse abilità | Stesse abilità |
 
-Per ulteriori informazioni sulle opzioni di accesso e sulla loro disponibilità, consulta [Introduzione a Chat con i collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per ulteriori informazioni sulle opzioni di accesso e sulla loro disponibilità, consulta [Introduzione a Chat con i collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## Come funziona {#how-it-works}
 
@@ -419,6 +418,6 @@ No. Tutto ciò che scrive in Campaign richiede prima l’approvazione e le autor
 
 +++**Dove posso trovare l&#39;elenco completo delle abilità e degli strumenti di Campaign?**
 
-Consulta [Casi di utilizzo di Chat con i collaboratori: Campaign](https://experienceleague.adobe.com/it/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+Consulta [Casi di utilizzo di Chat con i collaboratori: Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 +++

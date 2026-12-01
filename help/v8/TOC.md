@@ -6,7 +6,7 @@ title: Documentazione di Adobe Campaign Web
 description: Documentazione di Campaign Web
 breadcrumb-title: Interfaccia utente di Campaign Web
 nudge: true
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 97%
@@ -34,7 +34,7 @@ ht-degree: 97%
   + [Selezionare gli attributi e aggiungerli ai preferiti](get-started/attributes.md)
   + [Autorizzazioni](get-started/permissions.md)
   + [Campaign Web e Console client](get-started/capability-matrix.md)
-  + {hide-from-toc}[Utilizzare l&#39;intelligenza artificiale](get-started/ai-features.md)
+  + [Utilizzare l’intelligenza artificiale](get-started/ai-features.md)
   + [Da Campaign Standard a v8](rn/acs-migration.md)
   + {hide-from-toc}[Guida contestuale basata sull’IA](get-started/using-ai.md)
   + [Domande frequenti](get-started/faq.md)
@@ -310,7 +310,7 @@ ht-degree: 97%
     + [Creare e pubblicare schemi](administration/schemas-create-publish.md)
     + [Utilizzare i moduli personalizzati](administration/schemas-custom-forms.md)
   + {hide-from-toc}[Configurare i campi personalizzati](administration/custom-fields.md)
-  + [Configurare le opzioni di [!DNL Campaign] &#x200B;](administration/options.md)
+  + [Configurare le opzioni di [!DNL Campaign] ](administration/options.md)
   + [Gestione del fuso orario](administration/timezone-management.md)
   + Account esterni {#external-accounts}
     + [Creare account esterni](administration/create-external-account.md)
