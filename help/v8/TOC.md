@@ -6,7 +6,7 @@ title: Documentazione di Adobe Campaign Web
 description: Documentazione di Campaign Web
 breadcrumb-title: Interfaccia utente di Campaign Web
 nudge: true
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 97%
@@ -34,7 +34,7 @@ ht-degree: 97%
   + [Selezionare gli attributi e aggiungerli ai preferiti](get-started/attributes.md)
   + [Autorizzazioni](get-started/permissions.md)
   + [Campaign Web e Console client](get-started/capability-matrix.md)
-  + {hide-from-toc}[Utilizzare l&#39;intelligenza artificiale](get-started/ai-features.md)
+  + [Utilizzare l’intelligenza artificiale](get-started/ai-features.md)
   + [Da Campaign Standard a v8](rn/acs-migration.md)
   + {hide-from-toc}[Guida contestuale basata sull’IA](get-started/using-ai.md)
   + [Domande frequenti](get-started/faq.md)
