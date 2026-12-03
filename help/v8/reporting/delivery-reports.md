@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 30%
+ht-degree: 31%
 ---
 # Introduzione ai rapporti sulle consegne {#reports}
 
@@ -71,7 +71,7 @@ Per visualizzare e gestire i rapporti, effettua le seguenti operazioni:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="Panoramica sulla consegna LINE"
+>title="Panoramica della consegna LINE"
 >abstract="Visualizzare i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per la consegna LINE."
 
 >[!CONTEXTUALHELP]

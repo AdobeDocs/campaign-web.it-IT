@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 11%
+ht-degree: 25%
 ---
 # Introduzione ai rapporti sulle campagne {#campaign-reports}
 
@@ -49,7 +49,7 @@ Per accedere e gestire i rapporti delle campagne, effettua le seguenti operazion
 
    ![Schermata che mostra il menu a sinistra con le opzioni e le schede per i dati del canale](assets/manage_campaign_report_4.png){zoomable="yes"}
 
-1. Dal dashboard, fai clic su **[!UICONTROL Seleziona consegne]** per eseguire il targeting di una consegna specifica inclusa nella campagna.
+1. Dal dashboard, fai clic su **[!UICONTROL Consegne Select]** per eseguire il targeting di una consegna specifica inclusa nella campagna.
 
 1. Nel menu **[!UICONTROL Velocità effettiva di consegna]**, scegli un **Ora di inizio** e un **[!UICONTROL Ora di fine]** per concentrarti su dati specifici.
 
@@ -68,7 +68,7 @@ Per accedere e gestire i rapporti delle campagne, effettua le seguenti operazion
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="Panoramica della consegna"
->abstract="Visualizzare i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per LINE."
+>abstract="Visualizza i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
@@ -83,4 +83,4 @@ Per accedere e gestire i rapporti delle campagne, effettua le seguenti operazion
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="Flussi di clic generati"
->abstract="Visualizza l’attività di collegamento tracciato generata dai destinatari della consegna LINE."
+>abstract="Visualizza l’attività dei collegamenti tracciati generata dai destinatari della consegna LINE."

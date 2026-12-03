@@ -56,7 +56,7 @@ Utilizza inoltre il **generatore di contenuti condizionali** dedicato durante la
 >[!CONTEXTUALHELP]
 >id="acw_personalization_editor_conditions"
 >title="Condizioni"
->abstract="Questo menu consente di sfruttare le funzioni di assistenza per definire il contenuto condizionale."
+>abstract="Questo menu consente di sfruttare le funzioni helper per definire il contenuto condizionale."
 
 Per definire il contenuto condizionale di una consegna utilizzando l’editor di espressioni, segui la procedura riportata di seguito. In questo esempio, il contenuto condizionale viene creato in base alla lingua dei destinatari (francese o inglese).
 
