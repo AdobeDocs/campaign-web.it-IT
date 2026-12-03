@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 26%
+ht-degree: 47%
 ---
 # Introduzione ai rapporti globali {#global-report-gs}
 
@@ -68,25 +68,25 @@ Per accedere e gestire i rapporti globali, effettua le seguenti operazioni:
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="Panoramica sulla consegna LINE"
->abstract="Visualizzare i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per LINE."
+>title="Panoramica della consegna LINE"
+>abstract="Visualizza i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
->title="Pubblico di destinazione LINE"
->abstract="Visualizza il pubblico target della consegna LINE e i risultati di consegna risultanti."
+>title="Pubblico target LINE"
+>abstract="Visualizza il targeting del pubblico della consegna LINE e i risultati di consegna derivanti."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
 >title="Statistiche di consegna LINE"
->abstract="Visualizzare i risultati di consegna chiave per i messaggi LINE, inclusi i messaggi da consegnare, i messaggi consegnati e gli errori di consegna."
+>abstract="Visualizza i risultati della consegna chiave per i messaggi LINE, inclusi i messaggi da consegnare, i messaggi consegnati e gli errori di consegna."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
->title="LINE cause di esclusione"
->abstract="Scopri perché i profili di destinazione sono stati esclusi dalla consegna LINE, ad esempio le regole di idoneità, convalida o configurazione."
+>title="Cause di esclusione LINE"
+>abstract="Visualizza il motivo per cui i profili target sono stati esclusi dalla consegna LINE, ad esempio le regole di idoneità, convalida o configurazione."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
 >title="Velocità effettiva di consegna LINE"
->abstract="Visualizza la frequenza di invio dei messaggi LINE nel tempo."
+>abstract="Visualizza il tasso di invio dei messaggi LINE nel tempo."
