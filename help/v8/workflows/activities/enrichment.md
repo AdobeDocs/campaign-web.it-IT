@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2702'
+source-wordcount: '2734'
 ht-degree: 27%
 ---
 # Arricchimento {#enrichment}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn3"
+>title="Arricchimento del database esterno"
+>abstract="Ora puoi arricchire i dati da un database esterno nell’attività Enrichment (Arricchimento) o Build audience (Genera pubblico)."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
@@ -66,7 +72,7 @@ Per configurare l’attività **Arricchimento** segui questi passaggi:
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment_data"
->title="Attività di Arricchimento"
+>title="Attività Arricchimento"
 >abstract="Una volta aggiunti al flusso di lavoro, i dati di arricchimento possono essere utilizzati nelle attività successive per segmentare la clientela in gruppi distinti in base a comportamenti, preferenze ed esigenze, o per creare messaggi e campagne di marketing personalizzati in grado suscitare interesse nel pubblico target."
 
 La sezione **Dati di arricchimento** è disponibile nelle attività **Arricchimento** e **Genera pubblico** (tipo di query). Consente di migliorare i dati mirati con informazioni aggiuntive provenienti dal database, ad esempio riferimenti di contratto o abbonamenti a newsletter. I dati vengono memorizzati con il pubblico nella **tabella di lavoro** del flusso di lavoro e sono disponibili per le attività successive. Puoi aggiungere attributi di arricchimento singoli, collegamenti di raccolte o espressioni e accedere a opzioni avanzate.
@@ -105,7 +111,7 @@ Per ogni attività sono disponibili le seguenti opzioni:
 
 +++
 
-+++ Attività di Arricchimento
++++ Attività Arricchimento
 
 * **[!UICONTROL Raggruppa i dati per elemento dimensione di destinazione]**: raggruppa il risultato in modo che ogni record di destinazione venga visualizzato una sola volta.
 * **[!UICONTROL Rimuovi righe duplicate (DISTINCT)]**: rimuove le righe duplicate dal set di risultati.
@@ -144,7 +150,7 @@ Per creare un collegamento, effettua le seguenti operazioni:
 
 1. Definisci i criteri di riconciliazione per far corrispondere i dati del set principale con lo schema collegato. Sono disponibili due tipi di join:
 
-   * **Unione semplice**: seleziona un attributo specifico che corrisponda ai dati dei due schemi. Fai clic su **Aggiungi join** e seleziona gli attributi **Source** e **Destination** da utilizzare come criteri di riconciliazione.
+   * **Unione semplice**: Select un attributo specifico per far corrispondere i dati dei due schemi. Fai clic su **Aggiungi join** e seleziona gli attributi **Source** e **Destination** da utilizzare come criteri di riconciliazione.
    * **Advanced join**: crea un join utilizzando condizioni avanzate. Fai clic su **Aggiungi join** e sul pulsante **Crea condizione** per aprire Query Modeler.
 
 Un esempio di flusso di lavoro che utilizza i collegamenti è disponibile nella sezione [Esempi](#link-example).
@@ -160,8 +166,8 @@ Le attività **Enrichment** e **Build audience** (tipo di query) consentono di a
 Per aggiungere campi di database esterni, eseguire la procedura seguente:
 
 1. Nella sezione **[!UICONTROL Dati di arricchimento]** del riquadro attività fare clic su **[!UICONTROL Aggiungi campo database esterno]**.
-1. Seleziona l’account esterno FDA da utilizzare, quindi sfoglia o immetti il nome della tabella che desideri utilizzare.
-1. Seleziona le colonne necessarie e fai clic su **Aggiungi**.
+1. Select l’account esterno FDA da utilizzare, quindi sfoglia o immetti il nome della tabella che desideri utilizzare.
+1. Select le colonne necessarie e fare clic su **Aggiungi**.
 
    ![Schermata che mostra il pulsante del database esterno](../assets/workflow-enrichment8.png)
 
@@ -297,7 +303,7 @@ Qui puoi selezionare il collegamento di raccolta da utilizzare come dati di arri
 
 1. Fai clic all’interno del campo **Attributo**.
 1. Fai clic su **Visualizza gli attributi avanzati**.
-1. Selezionare il campo **Prezzo** dalla tabella **Acquisti**.
+1. Select il campo **Prezzo** della tabella **Acquisti**.
 
 <!-- ![](../assets/workflow-enrichment3.png) -->
 

@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
-ht-degree: 4%
+source-wordcount: '2032'
+ht-degree: 2%
 ---
 # Applicare temi al contenuto dell’e-mail {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="Temi in E-mail designer (LA)"
->abstract="Applica variabili e stili di temi riutilizzabili per mantenere il contenuto delle e-mail coerente con il tuo brand. Questa funzionalità è disponibile solo per alcune organizzazioni (Disponibilità limitata)"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
@@ -92,11 +86,11 @@ Per definire un tema che puoi sfruttare nei contenuti delle e-mail future, segui
 
 1. Per iniziare, crea un nuovo [modello di contenuto](../content/create-email-templates.md).
 
-1. Selezionare l&#39;opzione **[!UICONTROL Crea o modifica temi]**.
+1. Select l&#39;opzione **[!UICONTROL Crea o modifica temi]**.
 
    ![Editor modelli di contenuto con l&#39;opzione Crea o modifica temi](assets/theme-create.png)
 
-1. Seleziona un tema Adobe. In questo esempio, seleziona il **[!UICONTROL tema predefinito]** e fai clic su **[!UICONTROL Crea]**.
+1. Select è un tema Adobe. In questo esempio, seleziona il **[!UICONTROL tema predefinito]** e fai clic su **[!UICONTROL Crea]**.
 
    ![Selettore tema con tema predefinito selezionato e pulsante Crea](assets/theme-select.png)
 
@@ -114,7 +108,7 @@ Per definire un tema che puoi sfruttare nei contenuti delle e-mail future, segui
 
 1. Dalla scheda **[!UICONTROL Colori]**:
 
-   * Utilizza il pulsante **[!UICONTROL Modifica]** per impostare una **[!UICONTROL palette di colori]** con i colori predefiniti per il tuo marchio. Seleziona un **[!UICONTROL predefinito]** per creare rapidamente una combinazione di colori o regolare singolarmente ogni colore del tema. Puoi anche utilizzare una combinazione di entrambi.
+   * Utilizza il pulsante **[!UICONTROL Modifica]** per impostare una **[!UICONTROL palette di colori]** con i colori predefiniti per il tuo marchio. Select ha un **[!UICONTROL predefinito]** per creare rapidamente una combinazione di colori o regolare singolarmente ogni colore del tema. Puoi anche utilizzare una combinazione di entrambi.
 
      ![Animazione di modifica della tavolozza colori tema con predefiniti e colori personalizzati](assets/theme-colors.gif)
 
@@ -242,11 +236,11 @@ Per creare un frammento compatibile con i temi, effettua le seguenti operazioni.
 
 1. Puoi selezionare altri temi per visualizzare in anteprima il contenuto del frammento. A tale scopo, selezionare la freccia accanto al tema predefinito e fare clic su **[!UICONTROL Seleziona temi]**.
 
-   ![Intestazione tema con freccia e controllo Seleziona temi per anteprima frammento](assets/fragment-select-themes.png){width="40%"}
+   ![Intestazione tema con freccia e controllo temi Select per anteprima frammento](assets/fragment-select-themes.png){width="40%"}
 
 1. Puoi spostarti tra le **[!UICONTROL schede Temi di Adobe]** e **[!UICONTROL Temi personali]** e selezionare fino a cinque temi compatibili (da entrambe le schede) per il frammento.
 
-   ![Finestra di dialogo Seleziona temi compatibili con le schede Temi di Adobe e Temi personali](assets/fragment-select-compatible-themes.png){width=70%}
+   ![Finestra di dialogo dei temi compatibili con Select con le schede Temi e Temi di Adobe](assets/fragment-select-compatible-themes.png){width=70%}
 
    >[!CAUTION]
    >
@@ -270,7 +264,7 @@ Per creare un frammento compatibile con i temi, effettua le seguenti operazioni.
 
 1. Apri un [modello di contenuto](../content/create-email-templates.md) per e-mail e modificane il contenuto tramite E-mail Designer.
 
-1. Seleziona l&#39;icona **[!UICONTROL Temi]** nella barra a destra e fai clic sul pulsante **[!UICONTROL Genera tema da contenuto]**.
+1. Select l&#39;icona **[!UICONTROL Temi]** nella barra a destra e fare clic sul pulsante **[!UICONTROL Genera tema dal contenuto]**.
 
    ![Pannello Temi con pulsante Genera tema da contenuto evidenziato](assets/generate-theme.png){width=100%}
 

@@ -23,12 +23,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '932'
-ht-degree: 8%
+source-wordcount: '967'
+ht-degree: 9%
 ---
 # Gestire il processo di approvazione {#campaign-approvals}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn2"
+>title="Tipi di approvazione aggiuntivi"
+>abstract="Ora puoi richiedere approvazioni di budget e inizio consegna per le consegne di Campaign, oltre alle approvazioni di contenuti e target."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 >[!IMPORTANT]
 >
