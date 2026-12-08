@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 18%
+source-wordcount: '593'
+ht-degree: 11%
 ---
 # Consegna automatizzata {#automated-delivery}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn4"
->title="Attività di consegna automatizzata"
->abstract="L’attività del flusso di lavoro Consegna automatizzata è ora disponibile nel pannello degli strumenti del flusso di lavoro. Puoi utilizzarla per creare o eseguire azioni di consegna (preparare, inviare una bozza, preparare e avviare, ecc.) direttamente all’interno del flusso di lavoro."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_automated-delivery"
@@ -37,7 +31,7 @@ L&#39;attività **Consegna automatica** ti consente di creare, configurare ed es
 Per configurare questa attività, effettua le seguenti operazioni:
 
 1. Definisci le impostazioni di consegna, [ulteriori informazioni](#delivery-settings)
-1. Selezionare l&#39;azione da eseguire, [ulteriori informazioni](#action-to-execute)
+1. Select l&#39;azione da eseguire, [ulteriori informazioni](#action-to-execute)
 1. Configura la transizione, [leggi tutto](#transition-to-execute)
 1. Definisci uno script di modifica, [leggi tutto](#script)
 
@@ -47,19 +41,19 @@ Quando configuri l’attività, scegli da dove proviene la consegna. In questa s
 
 ![Schermata che mostra la consegna automatica](../assets/automated-delivery.png){zoomable="yes"}
 
-* Seleziona **Consegna esplicita** quando desideri agire su una consegna esistente, ad esempio una consegna autonoma o creata da una campagna. Scegli la consegna utilizzando il pulsante **Seleziona consegna**. Ogni volta che il flusso di lavoro viene eseguito e raggiunge questa attività, agisce sulla **stessa** consegna. Non viene creata alcuna nuova consegna per ogni esecuzione. L’attività riutilizza la stessa consegna. Ciò è utile quando si dispone di una singola consegna che si desidera preparare o inviare ripetutamente, ad esempio su una pianificazione o dopo un passaggio di approvazione.
+* **Consegna esplicita** di Select quando desideri agire su una consegna esistente, ad esempio una consegna autonoma o una consegna creata da una campagna. Scegli la consegna utilizzando il pulsante **Consegna Select**. Ogni volta che il flusso di lavoro viene eseguito e raggiunge questa attività, agisce sulla **stessa** consegna. Non viene creata alcuna nuova consegna per ogni esecuzione. L’attività riutilizza la stessa consegna. Ciò è utile quando si dispone di una singola consegna che si desidera preparare o inviare ripetutamente, ad esempio su una pianificazione o dopo un passaggio di approvazione.
 
 <!-- by default, the list shows unfinished deliveries in the Deliveries folder. You can browse other folders to select a delivery from another campaign. You choose the action to perform (prepare, prepare and start, send a proof, and so on).-->
 
-* Seleziona **Nuovo, creato da un modello** quando desideri che venga creata una consegna **nuovo** ogni volta che l&#39;attività viene eseguita. Scegli il modello di consegna utilizzando il pulsante **Seleziona modello**. Ogni esecuzione genera una nuova consegna basata su tale modello. Utilizzalo quando ogni esecuzione del flusso di lavoro deve tradursi nella propria consegna distinta (ad esempio un’e-mail per esecuzione).
+* Select **New, creato da un modello** quando si desidera creare una consegna **new** ogni volta che l&#39;attività viene eseguita. Scegli il modello di consegna utilizzando il pulsante **Modello Select**. Ogni esecuzione genera una nuova consegna basata su tale modello. Utilizzalo quando ogni esecuzione del flusso di lavoro deve tradursi nella propria consegna distinta (ad esempio un’e-mail per esecuzione).
 
 <!-- Unlike the Continuous delivery activity, there is no “append” to a previous execution—each run produces a separate delivery. -->
 
 >[!NOTE]
 >
->Le opzioni **Specificato nella transizione** e **Calcolato dallo script**, utilizzate per casi d&#39;uso avanzati, possono essere configurate solo nella console client. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}.
+>Le opzioni **Specificato nella transizione** e **Calcolato dallo script**, utilizzate per casi d&#39;uso avanzati, possono essere configurate solo nella console client. Consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}.
 
-## Seleziona l’azione da eseguire {#action-to-execute}
+## Select l’azione da eseguire {#action-to-execute}
 
 In questa sezione, scegli il ruolo dell’attività con la consegna. Sono disponibili le seguenti opzioni:
 

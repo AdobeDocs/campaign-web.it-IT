@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 12%
+source-wordcount: '213'
+ht-degree: 17%
 ---
 # Introduzione ai messaggi LINE {#get-started-line}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn1"
+>title="Canale LINE"
+>abstract="Adobe Campaign ora supporta il canale LINE. Crea e invia messaggi LINE utilizzando contenuti di testo, immagini o video, in consegne autonome o in flussi di lavoro, insieme agli altri canali."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 LINE è un’applicazione per la messaggistica istantanea gratuita, chiamate vocali e video, disponibile su tutti i dispositivi mobili e su PC. Puoi utilizzare Adobe Campaign per inviare messaggi LINE. Utilizza LINE nelle consegne autonome o nei flussi di lavoro, insieme agli altri canali.
 

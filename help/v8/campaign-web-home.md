@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Documentazione dell’interfaccia utente di Adobe Campaign Web {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Dai un’occhiata ai più recenti miglioramenti apportati al prodotto e alla doc
 >[!BEGINTABS]
 
 
->[!TAB Note sulla versione di marzo 2026]
+>[!TAB Versione del 26 settembre]
 
-La versione di marzo è ora disponibile. Nuove funzioni e miglioramenti sono ora disponibili nell’interfaccia utente di Campaign Web. Gli elementi di rilievo includono:
+La versione di settembre è live. Nuove funzioni e miglioramenti sono ora disponibili nell’interfaccia utente di Campaign Web. Gli elementi di rilievo includono:
 
-* **Authoring dello schema (GA)**: crea e gestisci gli schemi direttamente nell’interfaccia utente di Campaign Web.
-* **Temi in E-mail designer (LA)**: applica stili di tema riutilizzabili e variabili per mantenere il contenuto delle e-mail coerente con il tuo brand.
-* **Miglioramenti al flusso di lavoro**: le attività **Consegna automatizzata** e **Inizio** sono ora disponibili e **Unione** ora supporta l’opzione OR. Ora puoi anche aggiungere più rami ai flussi di lavoro.
+* **Canale LINE** - Crea e invia messaggi LINE utilizzando testo, immagini o contenuti video, in consegne autonome o flussi di lavoro, insieme agli altri canali.
+* **Ulteriori tipi di approvazione** - È ora possibile richiedere approvazioni di budget e di inizio consegna per le consegne di Campaign, oltre alle approvazioni di contenuto e destinazione.
+* **Arricchimento del database esterno** - È ora possibile arricchire dati da un database esterno nell&#39;attività **Arricchimento** o **Genera pubblico**.
 
 Per una panoramica completa, consulta le note sulla versione.
 
