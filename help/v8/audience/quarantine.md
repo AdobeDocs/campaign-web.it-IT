@@ -27,7 +27,7 @@ La quarantena si applica solo a un **indirizzo e-mail**, un **numero di telefono
 
 >[!CAUTION]
 >
->In Adobe Campaign la quarantena distingue tra maiuscole e minuscole.
+>In Adobe Campaign la quarantena è soggetta a distinzione maiuscole/minuscole.
 
 ## Cos’è la quarantena {#quarantines-what}
 
