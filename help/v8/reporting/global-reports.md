@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 47%
+ht-degree: 48%
 ---
 # Introduzione ai rapporti globali {#global-report-gs}
 
@@ -42,7 +42,7 @@ L’elenco completo dei rapporti e delle metriche associate a ciascun canale è 
 * [Rapporti globali push](global-report-push.md)
 * [Report globali direct mail](global-report-direct.md)
 
-## Gestire la dashboard dei report {#manage-reports}
+## Gestire la dashboard dei rapporti {#manage-reports}
 
 Per accedere e gestire i rapporti globali, effettua le seguenti operazioni:
 
