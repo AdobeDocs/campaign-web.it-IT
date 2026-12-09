@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 25%
+ht-degree: 26%
 ---
 # Introduzione ai rapporti sulle campagne {#campaign-reports}
 
@@ -33,7 +33,7 @@ Lâ€™elenco completo dei rapporti e delle metriche associate per ciascun canale Ã
 * [Canale della campagna push](campaign-reports-push.md)
 * [Canale campagna direct mail](campaign-reports-direct-mail.md)
 
-## Gestire la dashboard dei report {#manage-reports}
+## Gestire la dashboard dei rapporti {#manage-reports}
 
 Per accedere e gestire i rapporti delle campagne, effettua le seguenti operazioni:
 

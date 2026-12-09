@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 31%
+ht-degree: 55%
 ---
 # Introduzione ai rapporti sulle consegne {#reports}
 
@@ -37,7 +37,7 @@ L’elenco completo dei rapporti e delle metriche associate per ciascun canale �
 * [Rapporti sulle consegne push](push-report.md)
 * [Rapporti di consegna direct mail](direct-mail.md)
 
-## Gestire la dashboard dei report {#manage-reports}
+## Gestire la dashboard dei rapporti {#manage-reports}
 
 Adobe Campaign offre diversi tipi di rapporti, accessibili per ogni consegna. Questi rapporti misurano e visualizzano l’impatto e le prestazioni dei messaggi in una dashboard incorporata.
 
@@ -72,17 +72,17 @@ Per visualizzare e gestire i rapporti, effettua le seguenti operazioni:
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="Panoramica della consegna LINE"
->abstract="Visualizzare i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per la consegna LINE."
+>abstract="Visualizza i messaggi da consegnare, i messaggi consegnati e gli errori di consegna per la consegna LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
 >title="Popolazione target LINE"
->abstract="Il grafico e la tabella della **popolazione di destinazione** visualizzano i dati relativi al pubblico LINE: messaggi da consegnare ed esclusioni."
+>abstract="Il grafico e la tabella **Popolazione target** visualizzano i dati relativi al pubblico LINE: messaggi da consegnare ed esclusioni."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
->title="Statistiche generali LINE"
->abstract="Il report **Statistiche generali** presenta i dati per i messaggi LINE inviati: operazione riuscita ed errori."
+>title="Statistiche complessive LINE"
+>abstract="Il rapporto **Statistiche complessive** presenta i dati per i messaggi LINE inviati: consegna riuscita ed errori."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
@@ -91,5 +91,5 @@ Per visualizzare e gestire i rapporti, effettua le seguenti operazioni:
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="Velocità effettiva di consegna LINE"
->abstract="Il report **Velocità di consegna** presenta la velocità di consegna dei messaggi LINE entro un intervallo di tempo specificato."
+>title="Velocità di consegna LINE"
+>abstract="Il rapporto **Velocità di consegna** mostra la velocità di consegna dei messaggi LINE entro un arco di tempo specifico."
