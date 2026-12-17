@@ -66,8 +66,8 @@ Collaboratore è l’esperienza di conversazione di Adobe che si integra con le 
 
 Per ulteriori informazioni, consulta la documentazione di Collaborator:
 
-* [Inizia a usare Chat per collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}: come accedere e navigare in Chat per collaboratori e dove è disponibile ogni esperienza.
-* [Casi di utilizzo di Chat con i collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: tutte le abilità di Campaign, gli strumenti dietro di esse e i prompt di esempio.
+* [Inizia a usare Chat per collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}: come accedere e navigare in Chat per collaboratori e dove è disponibile ogni esperienza.
+* [Casi di utilizzo di Chat con i collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}: tutte le abilità di Campaign, gli strumenti dietro di esse e i prompt di esempio.
 
 ## Come funziona {#how-it-works}
 

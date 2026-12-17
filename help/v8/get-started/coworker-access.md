@@ -88,4 +88,4 @@ I prompt suggeriti dipendono dalla pagina su cui stai lavorando. Vedi [Proposte 
 | **Navigazione** | Controlli del pannello per avviare una nuova chat, espanderlo e chiuderlo | Barra di navigazione con **[!UICONTROL Nuova chat]**, **[!UICONTROL Home]**, **[!UICONTROL Chat]**, **[!UICONTROL Artefatti]** e **[!UICONTROL Personalizzazioni]** e conversazioni recenti |
 | **Competenze campagna** | Stesse abilità | Stesse abilità |
 
-Per ulteriori informazioni sulle opzioni di accesso e sulla loro disponibilità, consulta [Introduzione a Chat con i collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Per ulteriori informazioni sulle opzioni di accesso e sulla loro disponibilità, consulta [Introduzione a Chat con i collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide){target="_blank"}.
