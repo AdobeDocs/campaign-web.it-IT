@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -51,7 +51,7 @@ I canali API personalizzati richiedono una configurazione aggiuntiva. [Ulteriori
 
 Per creare la consegna e configurarne le proprietà, segui i passaggi seguenti:
 
-1. Seleziona il menu **[!UICONTROL Consegne]** e fai clic sul pulsante **[!UICONTROL Crea consegna]**.
+1. Select il menu **[!UICONTROL Consegne]** e fai clic sul pulsante **[!UICONTROL Crea consegna]**.
 
 1. Scegli il canale personalizzato desiderato, seleziona il modello associato e fai clic su **[!UICONTROL Crea consegna]** per confermare.
 
@@ -67,7 +67,7 @@ Per ulteriori dettagli sulla creazione della consegna, consulta la [documentazio
 
 Ora devi definire il pubblico di destinazione.
 
-1. Dalla sezione **[!UICONTROL Pubblico]** del dashboard di consegna, fai clic su **[!UICONTROL Seleziona pubblico]**.
+1. Dalla sezione **[!UICONTROL Pubblico]** del dashboard di consegna, fai clic su **[!UICONTROL Pubblico Select]**.
 
 1. Scegli un pubblico esistente o creane uno tuo.
 

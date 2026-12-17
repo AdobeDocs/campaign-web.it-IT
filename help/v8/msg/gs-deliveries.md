@@ -32,7 +32,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '486'
 ht-degree: 37%
@@ -90,7 +90,7 @@ Le consegne vengono eliminate dall’elenco di consegna, dalla voce di consegna 
 Per eliminare una consegna dall’elenco delle consegne, segui questi passaggi:
 
 1. Fai clic sul pulsante tre punti a destra, accanto al nome della consegna da eliminare.
-1. Selezionare **[!UICONTROL Elimina]**.
+1. Select **[!UICONTROL Elimina]**.
 1. Conferma l’eliminazione.
 
 ![Eliminazione di una consegna dall&#39;interfaccia dell&#39;elenco di consegna](assets/delete-delivery-from-list.png)
@@ -99,7 +99,7 @@ In questi elenchi sono presenti tutte le consegne, tuttavia le consegne create i
 
 Per eliminare una consegna da un flusso di lavoro, segui questi passaggi:
 
-1. Seleziona l’attività di consegna.
+1. Select l’attività di consegna.
 1. Fai clic sull&#39;icona **[!UICONTROL Elimina]** nel pannello di destra.
 1. Conferma l’eliminazione. Se la consegna ha nodi secondari, scegli di eliminarli anche loro o di mantenerli.
 
