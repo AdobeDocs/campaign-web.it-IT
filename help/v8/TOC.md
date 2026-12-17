@@ -6,9 +6,9 @@ title: Documentazione di Adobe Campaign Web
 description: Documentazione di Campaign Web
 breadcrumb-title: Interfaccia utente di Campaign Web
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1099'
 ht-degree: 97%
 ---
 
@@ -34,10 +34,14 @@ ht-degree: 97%
   + [Selezionare gli attributi e aggiungerli ai preferiti](get-started/attributes.md)
   + [Autorizzazioni](get-started/permissions.md)
   + [Campaign Web e Console client](get-started/capability-matrix.md)
-  + [Utilizzare l’intelligenza artificiale](get-started/ai-features.md)
   + [Da Campaign Standard a v8](rn/acs-migration.md)
   + {hide-from-toc}[Guida contestuale basata sull’IA](get-started/using-ai.md)
   + [Domande frequenti](get-started/faq.md)
++ Coworker {#coworker}
+  + [Collaboratore nel web di Campaign](get-started/coworker.md)
+  + [Accedere a Collaboratore e iniziare](get-started/coworker-access.md)
+  + [Che cosa puoi fare](get-started/coworker-what-you-can-do.md)
+  + [Guardrail e domande frequenti](get-started/coworker-guardrails.md)
 + Messaggi {#msg}
   + [Introduzione ai messaggi](msg/gs-messages.md)
   + [Accedere alle consegne](msg/gs-deliveries.md)
@@ -310,7 +314,7 @@ ht-degree: 97%
     + [Creare e pubblicare schemi](administration/schemas-create-publish.md)
     + [Utilizzare i moduli personalizzati](administration/schemas-custom-forms.md)
   + {hide-from-toc}[Configurare i campi personalizzati](administration/custom-fields.md)
-  + [Configurare le opzioni di [!DNL Campaign] &#x200B;](administration/options.md)
+  + [Configurare le opzioni di [!DNL Campaign] ](administration/options.md)
   + [Gestione del fuso orario](administration/timezone-management.md)
   + Account esterni {#external-accounts}
     + [Creare account esterni](administration/create-external-account.md)
