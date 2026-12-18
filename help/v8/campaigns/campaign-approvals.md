@@ -23,18 +23,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '967'
-ht-degree: 9%
+source-wordcount: '1001'
+ht-degree: 11%
 ---
 # Gestire il processo di approvazione {#campaign-approvals}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn2"
 >title="Tipi di approvazione aggiuntivi"
->abstract="Ora puoi richiedere approvazioni di budget e inizio consegna per le consegne di Campaign, oltre alle approvazioni di contenuti e target."
+>abstract="Ora puoi richiedere le approvazioni del budget e dell’avvio della consegna per le consegne Campaign, oltre a quelle del contenuto e del target."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare le impostazioni di approvazione, inviare contenuti o destinazioni per l&#39;approvazione, approvare o rifiutare le richieste e tenere traccia del loro stato, in modo da garantire il controllo della qualità prima dell&#39;invio delle consegne delle campagne.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
