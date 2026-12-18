@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # Riconciliazione {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="Complemento generato da riconciliazione"
 >abstract="Complemento generato da riconciliazione"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come applicare le best practice per la riconciliazione per collegare dati non identificati a risorse esistenti, configurare l&#39;attività e seguire un esempio di file importato, verificando la compatibilità della console client prima di affidarti ai flussi di lavoro esistenti.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Reconciliation** è un&#39;attività **Targeting** che definisce il collegamento tra i dati nel database di Adobe Campaign e i dati in una tabella di lavoro, ad esempio i dati caricati da un file esterno.
 
@@ -84,7 +90,7 @@ Per configurare l&#39;attività **Reconciliation**, eseguire la procedura seguen
 
 1. Seleziona la nuova dimensione targeting. Una dimensione consente di definire la popolazione target: destinatari, abbonati all’app, operatori, iscritti, ecc. [Ulteriori informazioni sulle dimensioni di targeting](../../audience/about-recipients.md#targeting-dimensions).
 
-1. Seleziona i campi da utilizzare per la riconciliazione. Puoi utilizzare uno o più criteri di riconciliazione.
+1. Select i campi da utilizzare per la riconciliazione. Puoi utilizzare uno o più criteri di riconciliazione.
 
    1. Per utilizzare gli attributi per riconciliare i dati, selezionare l&#39;opzione **Attributi semplici**. Nel campo **Source** sono elencati i campi disponibili nella transizione di input che devono essere riconciliati. Il campo **Destinazione** corrisponde ai campi della dimensione di targeting selezionata. I dati vengono riconciliati quando l’origine e la destinazione sono uguali. Ad esempio, seleziona i campi **E-mail** per deduplicare i profili in base al loro indirizzo e-mail.
 

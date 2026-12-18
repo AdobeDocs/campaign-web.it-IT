@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # Note sulla versione 2026 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare gli aggiornamenti dell&#39;interfaccia utente web di Adobe Campaign 2026, a partire dall&#39;attività del flusso di lavoro Approvazione, dai controlli di tracciamento aperti e dalla visualizzazione elenco programmi dedicata, per beneficiare di ogni versione.
+
+>[!ENDSHADEBOX]
 
 In questa pagina sono elencate tutte le modifiche e i miglioramenti disponibili con le **versioni 2026**. Le note sulla versione più recenti sono disponibili in [questa pagina](release-notes.md).
 
@@ -113,7 +119,7 @@ _28 luglio 2026_
 <tbody>
 <tr>
 <td>
-<p>L’attività <strong>Caricamento dati (RDBMS)</strong> è ora disponibile nell’interfaccia utente web di Campaign. Utilizza questa attività per caricare i dati nel flusso di lavoro direttamente da un database relazionale esterno. I dati estratti sono disponibili in tutto il flusso di lavoro e possono essere utilizzati per il targeting, l’arricchimento o l’ulteriore elaborazione dei dati.</p>
+<p>L’attività <strong>Caricamento dati (RDBMS)</strong> è ora disponibile nell’interfaccia utente web di Campaign. Utilizza questa attività per caricare i dati nel flusso di lavoro direttamente da un database relazionale esterno. I dati estratti sono disponibili in tutto il flusso di lavoro e possono essere utilizzati per il targeting, l’arricchimento o un’ulteriore elaborazione dei dati.</p>
 <p>Per ulteriori informazioni, consulta la <a href="../workflows/activities/data-loading-rdbms.md">documentazione dettagliata</a>.</p>
 </td>
 </tr>

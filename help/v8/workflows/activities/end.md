@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
 # Fine {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="Segnale esterno"
 >abstract="segnaposto per la sezione sul segnale esterno nei parametri dell’attività Fine. Disponibile solo per le campagne orchestrate. NON ELIMINARE"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come contrassegnare la fine di un flusso di lavoro con l&#39;attività finale facoltativa e utilizzare i set per unire per connettere le attività precedenti selezionate come transizioni in entrata, in modo che l&#39;area di lavoro mostri chiaramente dove termina il processo.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **End** è un&#39;attività **Controllo flusso**. Consente di contrassegnare graficamente la fine di un flusso di lavoro. Questa attività è facoltativa.
 
