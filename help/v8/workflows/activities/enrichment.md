@@ -17,23 +17,29 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 27%
 ---
 # Arricchimento {#enrichment}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
->title="Arricchimento del database esterno"
->abstract="Ora puoi arricchire i dati da un database esterno nell’attività Enrichment (Arricchimento) o Build audience (Genera pubblico)."
+>title="Arricchimento da database esterno"
+>abstract="Ora puoi arricchire i dati da un database esterno nell’attività Arricchimento o Crea pubblico."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=it" text="Consulta le note sulla versione"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Attività Arricchimento"
 >abstract="L’attività di **Arricchimento** consente di migliorare i dati mirati con informazioni aggiuntive provenienti dal database. Viene comunemente utilizzata in un flusso di lavoro dopo le attività di segmentazione."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere un&#39;attività di arricchimento, creare collegamenti tra tabelle di lavoro e record di database e incorporare campi di database esterni, in modo da migliorare le popolazioni mirate con informazioni aggiuntive per la segmentazione e la personalizzazione.
+
+>[!ENDSHADEBOX]
 
 L’attività **Arricchimento** è un’attività di **targeting**. Migliora i dati di destinazione con informazioni aggiuntive provenienti dal database. Viene comunemente utilizzata in un flusso di lavoro dopo le attività di segmentazione.
 
