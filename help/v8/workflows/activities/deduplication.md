@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 46%
+source-wordcount: '869'
+ht-degree: 44%
 ---
 # Deduplica {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 46%
 >id="acw_orchestration_deduplication_settings"
 >title="Impostazioni di deduplica"
 >abstract="Per eliminare i duplicati nei dati in arrivo, definisci il metodo di deduplica nei campi seguenti. Per impostazione predefinita, viene mantenuto un solo record. Seleziona la modalità di deduplica in base a un’espressione o a un attributo. Per impostazione predefinita, il record da escludere dai duplicati viene selezionato in modo casuale."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come rimuovere i record duplicati dalle popolazioni in entrata con Deduplicazione, configurare le modalità di identificazione e conservazione dei duplicati e mantenere i profili esclusi in un pubblico riutilizzabile, come illustrato in un esempio.
+
+>[!ENDSHADEBOX]
 
 L’attività **Deduplica** è un’attività di **targeting**. Questa attività elimina i duplicati nei risultati delle attività in entrata, ad esempio i profili duplicati nell’elenco dei destinatari. L&#39;attività **Deduplication** viene generalmente utilizzata dopo le attività di targeting e prima delle attività che utilizzano dati di destinazione.
 

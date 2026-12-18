@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
+source-wordcount: '1862'
 ht-degree: 20%
 ---
 # Orchestrare le attività {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere e connettere attività nell&#39;area di lavoro del flusso di lavoro visivo, utilizzare la barra degli strumenti per spostarti e manipolare il diagramma e salvare o eliminare le modifiche per mantenere organizzato il flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 Dopo aver [creato un flusso di lavoro](create-workflow.md), dal menu del flusso di lavoro o all&#39;interno di una campagna, puoi iniziare a orchestrare le diverse attività che esegue. A questo scopo, viene fornita un’area di lavoro visiva che consente di creare un diagramma del flusso di lavoro. All’interno di questo diagramma, puoi aggiungere varie attività e collegarle in ordine sequenziale. Attorno all’area di lavoro vengono visualizzate barre di scorrimento orizzontali e verticali, che consentono di spostarsi tra flussi di lavoro di grandi dimensioni trascinando direttamente l’area da visualizzare.
 
@@ -44,7 +50,7 @@ Per rimuovere un&#39;attività, selezionarla nell&#39;area di lavoro e fare clic
 
 La barra degli strumenti, situata nell’angolo superiore destro dell’area di lavoro, offre opzioni per manipolare facilmente le attività e navigare all’interno dell’area di lavoro.
 
-* **Modalità di selezione multipla**: selezionare più attività per eliminarle tutte contemporaneamente oppure copiarle e incollarle. Consulta [questa sezione](#copy).
+* **Modalità di selezione multipla**: Select più attività per eliminarle tutte contemporaneamente o copiarle e incollarle. Consulta [questa sezione](#copy).
 * **Aggiungi ramo**: fai clic sul pulsante **+** nella barra degli strumenti per creare un ramo di esecuzione separato nell&#39;area di lavoro. Il risultato equivale a utilizzare un [fork](activities/fork.md) per i percorsi paralleli, ma il diagramma è più chiaro dal punto di vista grafico.
 * **Ruota**: cambia l&#39;area di lavoro verticalmente.
 * **Adatta allo schermo**: adatta il livello di zoom dell&#39;area di lavoro allo schermo.
@@ -111,9 +117,9 @@ Questo processo disconnette l’attività e tutto ciò che si trova nella sua tr
 
 Per spostare un’attività:
 
-1. Seleziona l’attività da spostare.
+1. Select l’attività da spostare.
 1. Nel riquadro delle proprietà dell&#39;attività fare clic sul pulsante **Sposta**.
-1. Seleziona la transizione in cui desideri inserire l’attività e la relativa transizione in uscita, quindi conferma.
+1. Select la transizione in cui desideri inserire l’attività e la relativa transizione in uscita, quindi conferma.
 
 ![Sposta attività e nodi figlio](assets/activity-move.png)
 
@@ -208,7 +214,7 @@ Il campo **In caso di errore** consente di specificare l&#39;azione da eseguire 
 >title="Script di inizializzazione"
 >abstract="Questa sezione ti consente di aggiungere JavaScript che viene eseguito all’avvio dell’attività. Utilizzala per inizializzare le variabili, impostare parametri o preparare dati specifici per l’esecuzione di tale attività."
 
-Lo script di inizializzazione **&#x200B;**&#x200B;consente di inizializzare le variabili o modificare le proprietà dell&#39;attività. Fare clic sul pulsante **Modifica codice** e digitare il frammento di codice da eseguire. Lo script viene chiamato durante l’esecuzione dell’attività. Consulta la sezione relativa a [variabili evento](../workflows/event-variables.md).
+Lo script di inizializzazione **** consente di inizializzare le variabili o modificare le proprietà dell&#39;attività. Fare clic sul pulsante **Modifica codice** e digitare il frammento di codice da eseguire. Lo script viene chiamato durante l’esecuzione dell’attività. Consulta la sezione relativa a [variabili evento](../workflows/event-variables.md).
 
 ## Esempio {#example}
 

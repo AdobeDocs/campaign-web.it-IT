@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 18%
+source-wordcount: '655'
+ht-degree: 17%
 ---
 # Informazioni sulle attività dei flussi di lavoro {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scegliere tra le attività di targeting per le operazioni sul pubblico, le attività di gestione dei dati per la manipolazione dei dati sulla popolazione e le attività di controllo dei canali e del flusso per la messaggistica, in modo da poter scegliere il blocco predefinito corretto per ogni flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 Le attività dei flussi di lavoro sono raggruppate in tre categorie. A seconda del contesto, le attività disponibili possono variare.
 
@@ -45,7 +51,7 @@ Tutte le attività sono descritte nelle sezioni seguenti:
 
 Queste attività sono specifiche per il targeting. Consentono di creare uno o più tipi di pubblico di destinazione definendo un pubblico e suddividendo o combinando tali tipi di pubblico tramite operazioni di intersezione, unione o esclusione.
 
-* [Genera pubblico](build-audience.md): definisci la popolazione target. Seleziona un pubblico esistente o utilizza il modellatore di query per definire una query personalizzata. Puoi anche configurare **Dati di arricchimento** (disponibili per le query).
+* [Genera pubblico](build-audience.md): definisci la popolazione target. Select è un pubblico esistente o utilizza il modellatore di query per definire una query personalizzata. Puoi anche configurare **Dati di arricchimento** (disponibili per le query).
 * [Modifica origine dati](change-data-source.md): modifica l&#39;origine dati per la tabella di lavoro del flusso di lavoro.
 * [Modifica dimensione](change-dimension.md): modifica la dimensione di targeting durante la creazione del flusso di lavoro.
 * [Combina](combine.md): esegui la segmentazione del gruppo in entrata. Utilizza un’unione, un’intersezione o un’esclusione.
