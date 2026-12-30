@@ -73,7 +73,7 @@ Questa sezione ti consente di controllare quando e a chi può essere presentata 
   >
   >Vengono prese in considerazione le intersezioni del periodo di idoneità con la categoria principale: anche se la pianificazione dell’offerta è più ampia, l’offerta viene presentata solo mentre è idonea anche la categoria principale.
 
-* **[!UICONTROL Filtri sulla destinazione]** — Fare clic su **[!UICONTROL Crea filtro]** per aprire il generatore di regole e limitare l&#39;offerta a un pubblico specifico. Lascia il filtro vuoto per rendere l’offerta idonea per l’intero pubblico dell’ambiente. Per riutilizzare un **filtro predefinito** dichiarato a livello di piattaforma, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html){target="_blank"}. I filtri predefiniti vengono creati dalla console client.
+* **[!UICONTROL Filtri sulla destinazione]** — Fare clic su **[!UICONTROL Crea filtro]** per aprire il generatore di regole e limitare l&#39;offerta a un pubblico specifico. Lascia il filtro vuoto per rendere l’offerta idonea per l’intero pubblico dell’ambiente. Per riutilizzare un **filtro predefinito** dichiarato a livello di piattaforma, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html?lang=it){target="_blank"}. I filtri predefiniti vengono creati dalla console client.
 
 * **[!UICONTROL Gestione del peso dell&#39;offerta]** — Fare clic su **[!UICONTROL Visualizza peso offerta]**, quindi su **[!UICONTROL Aggiungi peso]** per influenzare la priorità dell&#39;offerta quando più offerte sono idonee contemporaneamente. Ogni peso ha una data di inizio, una data di fine e un filtro facoltativo.
 
@@ -149,5 +149,5 @@ Una volta che un’offerta è attiva, la modifica di qualsiasi impostazione ripo
 
 Quando l’offerta è live, può essere selezionata da qualsiasi consegna che esegue il targeting dello spazio dell’offerta corrispondente. Scopri come impostare le offerte in una consegna in [Aggiungi offerte ai messaggi](../msg/offers.md).
 
-Per l&#39;integrazione completa della consegna in uscita, tra cui la modalità di generazione della chiamata al motore e di applicazione del tracciamento ai collegamenti delle offerte, consulta la [documentazione di Campaign v8 nelle consegne in uscita](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html){target="_blank"}.
+Per l&#39;integrazione completa della consegna in uscita, tra cui la modalità di generazione della chiamata al motore e di applicazione del tracciamento ai collegamenti delle offerte, consulta la [documentazione di Campaign v8 nelle consegne in uscita](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html?lang=it){target="_blank"}.
 
