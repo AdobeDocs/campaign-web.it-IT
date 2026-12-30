@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
-ht-degree: 30%
+source-wordcount: '618'
+ht-degree: 28%
 ---
 # Avviare e monitorare i flussi di lavoro {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come avviare un flusso di lavoro dalla sua area di lavoro, esaminare i dati trasmessi dalle transizioni e monitorare gli indicatori di esecuzione delle attività, quindi esaminare i registri, le attività e i comandi di esecuzione per seguire l&#39;esecuzione del flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 Dopo aver creato il flusso di lavoro e progettato le attività da eseguire nell’area di lavoro, puoi avviarlo e monitorarne l’esecuzione.
 

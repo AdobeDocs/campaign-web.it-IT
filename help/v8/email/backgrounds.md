@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 43%
+source-wordcount: '407'
+ht-degree: 39%
 ---
 # Personalizzare lo sfondo delle e-mail {#backgrounds}
 
@@ -22,6 +22,12 @@ ht-degree: 43%
 >id="ac_edition_backgroundimage"
 >title="Impostazioni dello sfondo"
 >abstract="Puoi personalizzare il colore o l’immagine di sfondo del tuo contenuto. Ricorda che l’immagine di sfondo non è supportata da tutti i client e-mail."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come seguire i consigli sullo stile dello sfondo nel Designer e-mail, configurare i colori per il corpo e le strutture dell&#39;e-mail e aggiungere immagini o colori di sfondo a livello di colonna, in modo da personalizzare l&#39;aspetto dell&#39;e-mail.
+
+>[!ENDSHADEBOX]
 
 Quando si impostano gli sfondi con E-mail Designer, Adobe consiglia di effettuare le seguenti operazioni:
 
@@ -31,7 +37,7 @@ Quando si impostano gli sfondi con E-mail Designer, Adobe consiglia di effettuar
 
 Di seguito sono riportate le impostazioni di sfondo disponibili che è possibile utilizzare:
 
-* Imposta un **[!UICONTROL Colore di sfondo]** per l’intera e-mail. Selezionare le impostazioni del corpo nella struttura di navigazione accessibile dal riquadro di sinistra.
+* Imposta un **[!UICONTROL Colore di sfondo]** per l’intera e-mail. Select le impostazioni del corpo nella struttura di navigazione accessibile dal riquadro di sinistra.
 
   ![Impostare un colore di sfondo per l&#39;intero corpo dell&#39;e-mail, accessibile tramite la struttura di navigazione.](assets/background_1.png){zoomable="yes"}
 
@@ -46,12 +52,12 @@ Di seguito sono riportate le impostazioni di sfondo disponibili che è possibile
   >[!NOTE]
   >Accertatevi di non impostare il colore di sfondo del riquadro di visualizzazione, poiché potrebbe nascondere i colori di sfondo della struttura.
 
-* Imposta un’**[!UICONTROL Immagine di sfondo]** per il contenuto di un componente struttura. Scegli un&#39;immagine utilizzando **[!UICONTROL Seleziona una risorsa]**, **[!UICONTROL Importa file multimediali]** o **[!UICONTROL Importa risorsa pubblica]**. [Ulteriori informazioni](content-components.md#image)
+* Imposta un’**[!UICONTROL Immagine di sfondo]** per il contenuto di un componente struttura. Scegli un&#39;immagine utilizzando **[!UICONTROL Select an asset]**, **[!UICONTROL Import media]** o **[!UICONTROL Import public resource]**. [Ulteriori informazioni](content-components.md#image)
 
   ![Aggiungi un&#39;immagine di sfondo al contenuto di un componente struttura specifico.](assets/background_4.png){zoomable="yes"}
 
   >[!NOTE]
-  >Alcuni programmi e-mail non supportano le immagini di sfondo. Se non è supportato, viene utilizzato il colore di sfondo della riga. Seleziona un colore di sfondo di fallback appropriato nel caso in cui l’immagine non possa essere visualizzata.
+  >Alcuni programmi e-mail non supportano le immagini di sfondo. Se non è supportato, viene utilizzato il colore di sfondo della riga. Select un colore di sfondo di fallback appropriato nel caso in cui l’immagine non possa essere visualizzata.
 
 * Imposta un colore di sfondo a livello di colonna.
 

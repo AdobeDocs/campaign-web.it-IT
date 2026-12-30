@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
-ht-degree: 61%
+source-wordcount: '1723'
+ht-degree: 59%
 ---
 # Rapporti globali per il canale e-mail {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare i riepiloghi di consegna e-mail a livello di canale, esaminare la velocità effettiva di consegna e indagare i messaggi non recapitati per tipo di errore e dominio, in modo da poter valutare i risultati tra campagne e consegne.
+
+>[!ENDSHADEBOX]
 
 I rapporti globali forniscono agli utenti una panoramica completa delle metriche di traffico e coinvolgimento a livello di canale.
 

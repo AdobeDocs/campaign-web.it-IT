@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 10%
+source-wordcount: '1557'
+ht-degree: 9%
 ---
 # Gestire i contenuti in modalità scura {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 10%
 >id="ac_edition_darkmode_preview"
 >title="Passare alla modalità scura"
 >abstract="Passare alla modalità scura per visualizzare in anteprima il rendering nei client e-mail che la supportano. <br>Il rendering finale dipende dal client e-mail del destinatario. Tieni presente che non tutti i client e-mail supportano la modalità scura."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come gestire il comportamento in modalità scura e le limitazioni del client di posta elettronica, visualizzare in anteprima il rendering predefinito in [!DNL Adobe Campaign] E-mail Designer e definire stili personalizzati per i client di supporto, in modo che le e-mail rimangano leggibili quando la modalità scura è attiva.
+
+>[!ENDSHADEBOX]
 
 Durante la progettazione delle e-mail, [!DNL Adobe Campaign] [Invia e-mail a Designer](get-started-email-designer.md) ti consente di passare alla visualizzazione **[!UICONTROL Modalità scura]**.
 

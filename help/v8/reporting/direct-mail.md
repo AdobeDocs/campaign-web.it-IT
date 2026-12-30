@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 26%
+source-wordcount: '743'
+ht-degree: 25%
 ---
 # Rapporto sulla consegna esterna {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere le metriche di panoramica della consegna di direct mailing, analizzare la popolazione target iniziale e interpretare le statistiche di consegna in modo da comprendere i messaggi e gli errori di consegna riusciti per la consegna esterna.
+
+>[!ENDSHADEBOX]
 
 Il **report di consegna esterna** fornisce informazioni complete e dati specifici per la consegna esterna. Include informazioni dettagliate su prestazioni, efficacia e risultati delle singole consegne, offrendo una panoramica completa.
 

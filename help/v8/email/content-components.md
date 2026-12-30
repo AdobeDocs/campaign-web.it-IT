@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 41%
+source-wordcount: '1556'
+ht-degree: 40%
 ---
 # Utilizzare i componenti per contenuti {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 41%
 >id="ac_content_components_template"
 >title="Informazioni sul contenuto"
 >abstract="I componenti per contenuti sono dei segnaposto di contenuto vuoti che possono essere utilizzati per creare il layout di un modello."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aggiungere componenti di contenuto alle strutture delle e-mail nel Designer e-mail, applicare uno stile separato con i contenitori e configurare pulsanti che indirizzano i destinatari a un&#39;altra pagina, in modo da poter personalizzare ogni elemento dell&#39;e-mail.
+
+>[!ENDSHADEBOX]
 
 Durante la creazione del contenuto dell&#39;e-mail, i componenti **[!UICONTROL Contenuto]** ti consentono di personalizzare l&#39;e-mail con componenti vuoti e non elaborati che puoi utilizzare una volta inseriti in un messaggio e-mail.
 
@@ -175,7 +181,7 @@ Utilizza il componente **[!UICONTROL Immagine]** per inserire un&#39;immagine ne
    >
    >Questa opzione richiede una licenza Adobe Experience Manager as a Cloud Service attiva.
 
-   Spostati all’interno delle cartelle per individuare la risorsa specifica necessaria oppure utilizza la barra di ricerca per trovarla in modo efficiente. Dopo aver trovato la risorsa, fai clic su **[!UICONTROL Seleziona]**.
+   Spostati all’interno delle cartelle per individuare la risorsa specifica necessaria oppure utilizza la barra di ricerca per trovarla in modo efficiente. Dopo aver trovato la risorsa, fai clic su **[!UICONTROL Select]**.
 
    ![Schermata che mostra il processo di selezione delle risorse nel Designer e-mail.](assets/email_designer_29.png){zoomable="yes"}
 
@@ -185,7 +191,7 @@ Utilizza il componente **[!UICONTROL Immagine]** per inserire un&#39;immagine ne
 
    +++**[!UICONTROL Importa]**
 
-   Selezionare questa opzione per caricare una nuova immagine dal computer. Il file viene caricato come risorsa pubblica nell’istanza Adobe Campaign.
+   Select questa opzione consente di caricare una nuova immagine dal computer. Il file viene caricato come risorsa pubblica nell’istanza Adobe Campaign.
 
    +++
 
@@ -201,7 +207,7 @@ Utilizza il componente **[!UICONTROL Immagine]** per inserire un&#39;immagine ne
    >
    >I vincoli di sicurezza sono gli stessi della console client: puoi selezionare solo le risorse a cui hai accesso, in base ai tuoi diritti utente.
 
-   Seleziona la risorsa, quindi fai clic su **[!UICONTROL Conferma]**.
+   Select la risorsa, quindi fare clic su **[!UICONTROL Conferma]**.
 
    +++
 

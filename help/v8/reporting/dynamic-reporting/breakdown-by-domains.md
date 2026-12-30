@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # Raggruppamento per domini{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare le prestazioni delle e-mail per dominio del destinatario utilizzando le statistiche di trasmissione per gli errori di consegna e le statistiche di tracciamento per aperture, clic e dichiarazioni di posta indesiderata, per vedere come risponde ogni dominio del cliente.
+
+>[!ENDSHADEBOX]
 
 Questo rapporto contiene i dati sulle prestazioni per ogni dominio rappresentato nel pubblico per una consegna e-mail. Se si tratta di un rapporto di una campagna o di un programma, i dati sulle prestazioni sono disponibili per più tipi di pubblico. Questi dati ti consentono di analizzare il comportamento di ciascun dominio in reazione a eventi specifici. Ad esempio, visualizzazione di collegamenti, URL nella inserisce nell&#39;elenco Bloccati di accesso a un sito web (informazioni in lingua inglese), ecc.
 

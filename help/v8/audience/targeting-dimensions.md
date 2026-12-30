@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: cfc95e9b-b035-4403-a6a9-b27a8a053a37
     internal-label: PI
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 16%
+source-wordcount: '623'
+ht-degree: 15%
 ---
 # Dimensioni di targeting e filtro {#targeting-dimensions}
 
@@ -27,6 +27,12 @@ ht-degree: 16%
 >id="acw_orchestration_build_audience_dimension"
 >title="Selezionare una dimensione targeting"
 >abstract="La dimensione targeting consente di definire la popolazione target dell’operazione: destinatari, beneficiari del contratto, operatore, iscritti, ecc. Per impostazione predefinita, per le e-mail e gli SMS, la destinazione è selezionata dalla tabella incorporata Destinatari. Per le notifiche push, la dimensione di destinazione predefinita è Applicazioni in abbonamento."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare le dimensioni di targeting per definire la popolazione gestita dalle attività del flusso di lavoro e filtrare le dimensioni per applicare criteri dai dati correlati, in modo da poter perfezionare le query senza modificare la popolazione di destinazione.
+
+>[!ENDSHADEBOX]
 
 La dimensione di targeting, nota anche come mappatura target, è il tipo di dati che un’operazione gestisce. Definisce la popolazione target, ad esempio profili, beneficiari del contratto, operatori o abbonati. La dimensione di filtro consente di applicare filtri alla popolazione target facendo riferimento a criteri correlati senza modificare la dimensione di targeting principale.
 

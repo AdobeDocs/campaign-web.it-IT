@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2577'
-ht-degree: 99%
+source-wordcount: '2612'
+ht-degree: 97%
 ---
 # Note sulla versione 2024 {#2024-release}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare gli aggiornamenti dell&#39;interfaccia utente web di Adobe Campaign 2024, tra cui la gestione degli account esterni e la messaggistica transazionale, oltre a miglioramenti alle attività del flusso di lavoro e all&#39;arricchimento, per ottenere di più da ogni versione.
+
+>[!ENDSHADEBOX]
 
 In questa pagina sono elencate tutte le modifiche e i miglioramenti disponibili con le **versioni 2024**. Le note più recenti sulla versione sono disponibili in [questa pagina](release-notes.md).
 
@@ -149,7 +155,7 @@ Le funzioni e i miglioramenti seguenti sono disponibili a partire dalla versione
 * **Captcha nelle pagine di destinazione**: ora è possibile aggiungere Captcha per proteggere la pagina di destinazione dallo spam e dagli abusi causati dai bot. Ciò non è intrusivo per i clienti in quanto non richiede alcuna interazione da parte loro e si basa sulle interazioni con il sito. [Ulteriori informazioni](../landing-pages/create-lp.md#captcha)
 
 <!--
-* **Rest APIs** - As a Campaign Standard migrated user, you can now use Rest APIs to work with transactional messages. [Read more](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/apis/get-started-apis.html?lang=it){target="_blank"}.
+* **Rest APIs** - As a Campaign Standard migrated user, you can now use Rest APIs to work with transactional messages. [Read more](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/apis/get-started-apis.html){target="_blank"}.
 -->
 
 

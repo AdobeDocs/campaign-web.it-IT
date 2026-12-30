@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 35%
+source-wordcount: '416'
+ht-degree: 32%
 ---
 # Test {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 35%
 >id="acw_orchestration_test_conditions"
 >title="Condizioni"
 >abstract="L&#39;attività **Test** può avere più transizioni di output. Durante l’esecuzione del flusso di lavoro, ogni condizione viene testata in sequenza fino a quando non ne viene soddisfatta una. Se nessuna delle condizioni è soddisfatta, il flusso di lavoro prosegue lungo il percorso della **[!UICONTROL condizione di impostazione predefinita]**. Se non viene attivata alcuna condizione predefinita, i flussi di lavoro si interrompono in questo punto."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare le transizioni condizionali del flusso di lavoro con l&#39;attività Test, definire espressioni utilizzando variabili o funzioni evento e seguire un esempio di diramazione in base al numero di profili target.
+
+>[!ENDSHADEBOX]
 
 L’attività **Test** è un’attività di **Controllo del flusso**. Consente di abilitare le transizioni in base a condizioni specificate.
 

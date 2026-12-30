@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 32%
+source-wordcount: '1003'
+ht-degree: 31%
 ---
 # Codice JavaScript {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 32%
 >id="acw_orchestration_javascript_processerrors"
 >title="Errori del processo"
 >abstract="Attiva l’opzione **[!UICONTROL Errori di processo]** per mantenere gli errori che si verificano durante l’esecuzione dello script in una transizione di output aggiuntiva."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come eseguire JavaScript all&#39;interno di un flusso di lavoro, configurare attività di codice avanzate e seguire alcuni esempi per inizializzare variabili basate sulla popolazione o attivare transizioni basate su valori di variabili per aggiungere una logica personalizzata al flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **codice JavaScript** è un&#39;attività **Gestione dati**. Utilizza questa attività per eseguire uno script JavaScript nel contesto di un flusso di lavoro. Ciò consente di raccogliere informazioni dal database o di eseguire altre operazioni complesse.
 
@@ -82,7 +88,7 @@ Le attività avanzate di JavaScript consentono di eseguire operazioni complesse.
 
 Per configurare un’attività di codice JavaScript avanzato, effettua le seguenti operazioni:
 
-1. Seleziona il tipo **Avanzate**, quindi configura i frammenti di codice da eseguire:
+1. Select il tipo **Avanzate**, quindi configura i frammenti di codice da eseguire:
 
    * Fai clic su **[!UICONTROL Modifica codice prima chiamata]** per definire lo script da eseguire durante la prima chiamata.
    * Fai clic su **[!UICONTROL Modifica codice chiamata successiva]** per definire lo script da eseguire durante le chiamate successive del flusso di lavoro. (facoltativo)

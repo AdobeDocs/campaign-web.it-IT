@@ -17,9 +17,9 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1211'
 ht-degree: 11%
 ---
 # Definire il contenuto specifico della pagina di destinazione {#lp-content}
@@ -33,6 +33,12 @@ ht-degree: 11%
 >id="acw_landingpages_primarypage"
 >title="Definire le impostazioni della pagina principale"
 >abstract="La pagina principale viene visualizzata immediatamente dagli utenti dopo aver fatto clic sul collegamento alla pagina di destinazione, ad esempio da un’e-mail o da un sito web."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare il componente [!UICONTROL Modulo] in una pagina di destinazione, definire le azioni di invio e i messaggi di conferma e personalizzare gli elementi del modulo con le impostazioni di stile, in modo da poter progettare il contenuto di ogni pagina di destinazione in base alle tue esigenze.
+
+>[!ENDSHADEBOX]
 
 Puoi modificare il contenuto di qualsiasi pagina della pagina di destinazione.
 
@@ -86,7 +92,7 @@ Per definire un contenuto specifico che consenta agli utenti di selezionare e in
    >
    >Se non viene compilato un campo obbligatorio, viene visualizzato un messaggio di errore quando l’utente invia la pagina.
 
-1. Espandere l&#39;eventuale casella di controllo o aggiungerne una utilizzando il pulsante **[!UICONTROL Aggiungi]**. Seleziona questa opzione se la casella di controllo deve aggiornare un servizio o un campo dal database.
+1. Espandere l&#39;eventuale casella di controllo o aggiungerne una utilizzando il pulsante **[!UICONTROL Aggiungi]**. Select se la casella di controllo deve aggiornare un servizio o un campo dal database.
 
    ![Impostazioni casella di controllo nel componente modulo](assets/lp-form-checkbox.png){zoomable="yes"}
 
@@ -116,7 +122,7 @@ Per definire un contenuto specifico che consenta agli utenti di selezionare e in
 
    * **[!UICONTROL URL di reindirizzamento]**: immettere l&#39;URL della pagina a cui gli utenti vengono reindirizzati.
 
-   * **[!UICONTROL Pagina di destinazione]**: seleziona un&#39;altra pagina di destinazione a cui reindirizzare gli utenti. Assicurati di configurare di conseguenza la pagina di destinazione selezionata.
+   * **[!UICONTROL Pagina di destinazione]**: Select crea un&#39;altra pagina di destinazione a cui gli utenti possono essere reindirizzati. Assicurati di configurare di conseguenza la pagina di destinazione selezionata.
 
 1. Per apportare ulteriori aggiornamenti all&#39;invio del modulo, selezionare **[!UICONTROL Ulteriori aggiornamenti]** e selezionare l&#39;elemento che si desidera aggiornare:
    * Sottoscrizione [servizio](../audience/manage-services.md): definire se si desidera concedere il consenso o rinunciare agli utenti al momento dell&#39;invio del modulo. Durante la progettazione di un&#39;e-mail, se definisci un collegamento di tipo **[!UICONTROL Pagina di destinazione]** a questa pagina di destinazione, il servizio selezionato viene utilizzato automaticamente. [Ulteriori informazioni sull&#39;inserimento di collegamenti](../email/message-tracking.md)
@@ -131,7 +137,7 @@ Per definire un contenuto specifico che consenta agli utenti di selezionare e in
 
    ![Impostazioni di aggiornamenti aggiuntivi nel componente modulo](assets/lp-form-additionnal-updates.png){zoomable="yes"}
 
-1. Selezionare l&#39;opzione **[!UICONTROL Servizio dall&#39;URL]** per consentire l&#39;utilizzo della pagina di destinazione per diversi servizi, rendendola dinamica. Definisci se desideri dare il consenso o rinunciare agli utenti durante l’invio del modulo.
+1. Select l&#39;opzione **[!UICONTROL Servizio dall&#39;URL]** per consentire l&#39;utilizzo della pagina di destinazione per diversi servizi, rendendola dinamica. Definisci se desideri dare il consenso o rinunciare agli utenti durante l’invio del modulo.
 
    ![Servizio dalle impostazioni URL nel componente modulo](assets/lp-form-service-from-url.png){zoomable="yes"}
 

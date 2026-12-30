@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 13%
+source-wordcount: '701'
+ht-degree: 12%
 ---
 # Assegnare il brand {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come collegare un brand a un modello di consegna, assegnare un brand a una singola consegna e controllare il branding per i messaggi transazionali, in modo che i tuoi messaggi utilizzino i dati del brand configurato.
+
+>[!ENDSHADEBOX]
 
 ## Collegare un brand a un modello {#linking-a-brand-to-a-template}
 
@@ -58,13 +64,13 @@ Ora puoi utilizzare questo modello per inviare le consegne.
 
 >[!TAB Adobe Campaign V8]
 
-Per creare un modello di consegna, puoi duplicare un modello incorporato, convertire una consegna esistente in un modello o creare un modello di consegna da zero. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=it)
+Per creare un modello di consegna, puoi duplicare un modello incorporato, convertire una consegna esistente in un modello o creare un modello di consegna da zero. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html)
 
 Una volta creato il modello, puoi collegarlo a un brand. Per eseguire questa operazione:
 
 1. Cerca **[!UICONTROL Risorse]** `>` **[!UICONTROL Modelli]** `>` **[!UICONTROL Modelli di consegna]** in Adobe Campaign Explorer.
 
-1. Seleziona un modello di consegna o duplicane uno esistente.
+1. Select un modello di consegna o duplicarne uno esistente.
 
    ![](assets/branding_assign_V8_1.png)
 
@@ -94,7 +100,7 @@ Per creare una nuova consegna autonoma, segui i passaggi indicati di seguito.
 
    ![](assets/branding_assign_web_4.png)
 
-1. Seleziona E-mail o notifica push come canale e scegli un modello di consegna dall’elenco.
+1. Select Email or Push notification come canale e scegli un modello di consegna dall’elenco.
 
 1. Fai clic sul pulsante **[!UICONTROL Crea una consegna]** per confermare.
 
@@ -106,7 +112,7 @@ Per creare una nuova consegna autonoma, segui i passaggi indicati di seguito.
 
    ![](assets/branding_assign_web_6.png)
 
-1. Seleziona il brand da collegare al modello.
+1. Select il brand da collegare al modello.
 
    ![](assets/branding_assign_web_7.png)
 
@@ -122,7 +128,7 @@ Per creare una nuova consegna autonoma, segui i passaggi indicati di seguito.
 
    ![](assets/branding_assign_V8_4.png)
 
-1. Seleziona un modello di consegna.
+1. Select è un modello di consegna.
 
 1. Accedi a **[!UICONTROL Proprietà]** del modello di consegna selezionato.
 

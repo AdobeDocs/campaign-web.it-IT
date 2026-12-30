@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 10%
+source-wordcount: '335'
+ht-degree: 13%
 ---
 # Informazioni sui flussi di lavoro di sola lettura {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 10%
 >id="acw_wf_read_only_canvas"
 >title="Questo flusso di lavoro è di sola lettura"
 >abstract="Impossibile modificare questo flusso di lavoro a causa dei diritti o del tipo di flusso di lavoro."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare i flussi di lavoro di sola lettura per campagne e i flussi di lavoro tecnici incorporati, individuarne le limitazioni di accesso e identificare le azioni di pausa e interruzione ancora disponibili, in modo da sapere cosa puoi fare con ogni tipo.
+
+>[!ENDSHADEBOX]
 
 Alcuni flussi di lavoro sono di sola lettura. I flussi di lavoro tecnici incorporati sono sempre di sola lettura, ma questa limitazione può essere applicata anche ad altri tipi di flussi di lavoro.
 

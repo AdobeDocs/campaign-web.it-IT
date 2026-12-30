@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
     internal-label: Integrations
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '490'
-ht-degree: 40%
+source-wordcount: '518'
+ht-degree: 37%
 ---
 # Gestire le risorse con [!DNL Adobe Experience Manager Assets as a Cloud Service]{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come centralizzare la gestione delle risorse con [!DNL Adobe Experience Manager Assets as a Cloud Service], caricare i file nelle cartelle e inserire le risorse selezionate nel contenuto delle e-mail, in modo da semplificare il flusso di lavoro creativo.
+
+>[!ENDSHADEBOX]
 
 ## Introduzione a [!DNL Adobe Experience Manager Assets as a Cloud Service] {#get-started-assets-essentials}
 

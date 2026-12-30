@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 58%
+source-wordcount: '308'
+ht-degree: 52%
 ---
 # Progettare una consegna SMS {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 58%
 >id="acw_deliveries_sms_msg"
 >title="Contenuto del messaggio SMS"
 >abstract="Definisci il contenuto dell’SMS. Per comporre il messaggio, fai clic sul campo **Messaggio** e inserisci il contenuto del messaggio. Utilizza l’editor di espressioni per aggiungere dati personalizzati e contenuti dinamici. Puoi anche personalizzare il nome del mittente. Per impostazione predefinita, il tracciamento è abilitato per tutte le consegne SMS in modo da sapere quando i destinatari fanno clic sui collegamenti."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come personalizzare il nome del mittente, scrivere contenuti personalizzati per i messaggi e rivedere le impostazioni di tracciamento, in modo da simulare l&#39;SMS e salvarlo pronto per l&#39;invio.
+
+>[!ENDSHADEBOX]
 
 Per progettare il contenuto di una consegna SMS, segui questi passaggi:
 

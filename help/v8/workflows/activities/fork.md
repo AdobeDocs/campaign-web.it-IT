@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 53%
+source-wordcount: '219'
+ht-degree: 44%
 ---
 # Fork {#fork}
 
@@ -27,6 +27,12 @@ ht-degree: 53%
 >id="acw_orchestration_fork_transitions"
 >title="Transizioni delle attività Fork"
 >abstract="Per impostazione predefinita, vengono create due transizioni con attività **Fork**. Fai clic sul pulsante **Aggiungi transizione** per definire una transizione in uscita aggiuntiva e immetterne l’etichetta."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare rami di flussi di lavoro simultanei con un&#39;attività Fork, aggiungere ed etichettare transizioni in uscita e seguire esempi di esecuzione di query o invio di e-mail e SMS simultaneamente per eseguire attività in parallelo.
+
+>[!ENDSHADEBOX]
 
 L’attività **Fork** è un’attività di **Controllo del flusso**. Consente di creare transizioni in uscita per avviare più attività contemporaneamente.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 47%
+source-wordcount: '224'
+ht-degree: 38%
 ---
 # Attendere {#wait}
 
@@ -22,6 +22,12 @@ ht-degree: 47%
 >id="acw_orchestration_wait"
 >title="Attività attendi"
 >abstract="L’attività **Attendi** viene utilizzata per ritardare la transizione da un’attività a un’altra."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire un ritardo tra le attività del flusso di lavoro con Attendi, impostarne la durata e l&#39;unità di tempo e seguire un esempio di invio di un SMS dopo un invito e-mail in modo che i messaggi raggiungano i destinatari al momento giusto.
+
+>[!ENDSHADEBOX]
 
 L’attività **Attendi** è un’attività di **Controllo del flusso**. Consente di trascorrere un certo periodo di tempo tra l’esecuzione di due attività. Ad esempio, può essere utilizzato per attendere diversi giorni dopo un’attività di consegna e-mail, quindi per analizzare le aperture e i clic generati durante questo periodo prima di eseguire operazioni di follow-up, ad esempio l’invio di un promemoria e-mail o la creazione di un pubblico.
 
@@ -33,7 +39,7 @@ Per configurare l’attività **Attendi**, segui questi passaggi:
 
 1. Specifica la **Durata** dell’attesa tra le transizioni in entrata e in uscita.
 
-1. Selezionare l&#39;unità di tempo nel campo **Periodi**: secondi, minuti, ore o giorni.
+1. Select l&#39;unità di tempo nel campo **Periodi**: secondi, minuti, ore o giorni.
 
 ## Esempio {#wait-example}
 

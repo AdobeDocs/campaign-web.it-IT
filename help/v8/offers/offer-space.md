@@ -16,16 +16,22 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # Creare e gestire spazi delle offerte {#offer-space}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare o modificare uno spazio delle offerte, definirne i campi di contenuto e le funzioni di rendering, quindi distribuirlo e visualizzarlo in anteprima, in modo da controllare dove e come le offerte vengono esposte a un contatto.
+
+>[!ENDSHADEBOX]
+
 Uno **spazio dell&#39;offerta** definisce dove e come un&#39;offerta viene esposta a un contatto: quale canale utilizza (e-mail, direct mail, SMS, web in entrata, ecc.), quali campi di contenuto può utilizzare l&#39;offerta e come viene creata la rappresentazione finale. Un singolo ambiente può contenere più spazi di offerta, uno per ogni punto di esposizione.
 
-Uno spazio dell’offerta non è un canale di per sé. Rappresenta una posizione specifica in cui l’offerta viene visualizzata su un canale. Due banner sulla stessa pagina web corrispondono in genere a due spazi di offerta diversi. Per il modello concettuale completo, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=it){target="_blank"}.
+Uno spazio dell’offerta non è un canale di per sé. Rappresenta una posizione specifica in cui l’offerta viene visualizzata su un canale. Due banner sulla stessa pagina web corrispondono in genere a due spazi di offerta diversi. Per il modello concettuale completo, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}.
 
 ## Creare o modificare uno spazio dell’offerta{#create-offer-space}
 
@@ -42,8 +48,8 @@ Da qui, puoi aprire uno spazio delle offerte esistente o crearne uno nuovo facen
 Questa sezione consente di:
 
 * Immetti un **[!UICONTROL Label]** per lo spazio dell&#39;offerta.
-* Seleziona il **[!UICONTROL canale]** che corrisponde al punto di esposizione (e-mail, direct mailing, SMS, web, ecc.).
-* Seleziona **[!UICONTROL Abilita modalità unitaria]** se questo spazio dell&#39;offerta deve supportare anche chiamate unitarie (in tempo reale, a offerta singola) al motore di offerta, oltre a chiamate di consegna in blocco.
+* Select il **[!UICONTROL canale]** che corrisponde al punto di esposizione (e-mail, direct mailing, SMS, web, ecc.).
+* Select **[!UICONTROL Abilita la modalità unitaria]** se questo spazio dell&#39;offerta deve supportare anche chiamate unitarie (in tempo reale, a offerta singola) al motore di offerta, oltre a chiamate di consegna in blocco.
 
 ### Definire i campi di contenuto {#content-fields}
 
@@ -61,7 +67,7 @@ Fai clic su **[!UICONTROL Aggiungi campo di contenuto]**, quindi seleziona l&#39
 
 Le funzioni di rendering generano la rappresentazione finale dell’offerta dai campi di contenuto. È possibile scegliere tra il rendering predefinito, che restituisce semplicemente il contenuto così come è, o una funzione personalizzata che combina i campi con HTML, XML o testo.
 
-Selezionare la scheda **[!UICONTROL Rendering HTML]**, **[!UICONTROL Rendering XML]** o **[!UICONTROL Rendering testo]** e abilitare **[!UICONTROL Sovraccaricare la funzione di rendering]** per attivarla.
+Select la scheda **[!UICONTROL Rendering HTML]**, **[!UICONTROL Rendering XML]** o **[!UICONTROL Rendering testo]** e abilita **[!UICONTROL Sovraccaricare la funzione di rendering]** per attivarla.
 
 Utilizza l’editor di espressioni per scrivere la funzione di rendering. Puoi fare riferimento ai campi di contenuto definiti nello spazio, negli attributi dell&#39;offerta e in qualsiasi funzione dall&#39;[editor espressioni](../query/expression-editor.md).
 
@@ -79,19 +85,19 @@ Questa sezione ti consente di controllare come vengono mantenute le proposte gen
 
 * **[!UICONTROL Stato]** all&#39;accettazione — Stato applicato quando il destinatario interagisce con l&#39;offerta (in genere **[!UICONTROL Accettato]**).
 
-I valori di stato disponibili corrispondono all’elenco utilizzato dalla console client. Per ulteriori informazioni, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=it#offer-proposition-statuses){target="_blank"} nella documentazione della console.
+I valori di stato disponibili corrispondono all’elenco utilizzato dalla console client. Per ulteriori informazioni, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#offer-proposition-statuses){target="_blank"} nella documentazione della console.
 
 <!--
 >[!NOTE]
 >
->Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=it#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
+>Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
 -->
 
 ### Configurare le impostazioni avanzate {#advanced}
 
-Questa sezione ti consente di definire l&#39;**[!UICONTROL identificazione Target]**. Fai clic su **[!UICONTROL Aggiungi]** e seleziona uno o più attributi **[!UICONTROL Destinatario]** oppure fai clic su **[!UICONTROL Modifica espressione]** per definire un&#39;espressione personalizzata. Questa impostazione è facoltativa per uno spazio dell’offerta di base. Per il riferimento e il comportamento completi, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=it){target="_blank"}.
+Questa sezione ti consente di definire l&#39;**[!UICONTROL identificazione Target]**. Fai clic su **[!UICONTROL Aggiungi]** e seleziona uno o più attributi **[!UICONTROL Destinatario]** oppure fai clic su **[!UICONTROL Modifica espressione]** per definire un&#39;espressione personalizzata. Questa impostazione è facoltativa per uno spazio dell’offerta di base. Per il riferimento e il comportamento completi, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}.
 
-Gli spazi dell&#39;offerta creati nel **canale Web in entrata** richiedono inoltre che il sito Web sia configurato per visualizzare l&#39;offerta e chiamare il motore di offerta. Questa integrazione viene eseguita nella console client. Vedere [Presentare le offerte in tempo reale](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html?lang=it){target="_blank"} e [Configurare l&#39;integrazione del motore di offerta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html?lang=it){target="_blank"} nella documentazione di Campaign v8.
+Gli spazi dell&#39;offerta creati nel **canale Web in entrata** richiedono inoltre che il sito Web sia configurato per visualizzare l&#39;offerta e chiamare il motore di offerta. Questa integrazione viene eseguita nella console client. Vedere [Presentare le offerte in tempo reale](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html){target="_blank"} e [Configurare l&#39;integrazione del motore di offerta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html){target="_blank"} nella documentazione di Campaign v8.
 
 ## Distribuire lo spazio dell’offerta {#deploy}
 
@@ -107,7 +113,7 @@ L’anteprima consente di simulare la modalità di selezione e rendering di un�
 
    ![Schermata che mostra l&#39;anteprima dell&#39;offerta.](assets/offers-space-3.png){zoomable="yes"}
 
-1. Seleziona un profilo di destinazione ed esegui l’anteprima. Le offerte corrispondenti vengono restituite con la rappresentazione prodotta dalla funzione di rendering.
+1. Select un profilo di destinazione ed esegui l’anteprima. Le offerte corrispondenti vengono restituite con la rappresentazione prodotta dalla funzione di rendering.
 
 >[!NOTE]
 >

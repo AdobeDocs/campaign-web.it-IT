@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 47%
+source-wordcount: '475'
+ht-degree: 44%
 ---
 # Salvare tipi di pubblico {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 47%
 >id="acw_orchestration_saveaudience_outbound"
 >title="Genera transizione in uscita"
 >abstract="Utilizza questa opzione se desideri aggiungere una transizione dopo l’attività **Salva pubblico**."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come mantenere un gruppo di flussi di lavoro come pubblico riutilizzabile, scegliere le impostazioni di creazione o aggiornamento e seguire un esempio ricorrente che aggiorna gli abbonati in un pubblico esistente per l&#39;utilizzo in campagne successive.
+
+>[!ENDSHADEBOX]
 
 L’attività **Salva pubblico** è un’attività di **targeting**. Questa attività consente di aggiornare un pubblico esistente o crearne uno nuovo dalla popolazione calcolata a monte in un flusso di lavoro. I tipi di pubblico creati vengono aggiunti all’elenco dei tipi di pubblico delle applicazioni e sono disponibili tramite il menu **Tipi di pubblico**.
 
@@ -46,7 +52,7 @@ Per configurare l’attività **Salva pubblico**, segui questi passaggi:
 
    * **Aggiorna un pubblico esistente**: scegli il **pubblico** da aggiornare dall&#39;elenco dei tipi di pubblico esistenti.
 
-1. Seleziona la **modalità di aggiornamento** applicabile ai tipi di pubblico esistenti:
+1. Select la **modalità di aggiornamento** che si applica ai tipi di pubblico esistenti:
 
    * **Sostituisci il contenuto del pubblico con nuovi dati**: tutto il contenuto del pubblico viene sostituito e i vecchi dati andranno persi. Vengono conservati solo i dati della transizione in entrata dell&#39;attività **Save audience**. Questa opzione elimina il tipo di pubblico e la dimensione targeting del pubblico aggiornato.
 

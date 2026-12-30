@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 42%
+source-wordcount: '240'
+ht-degree: 36%
 ---
 # Creare e gestire una cartella
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare una cartella nella struttura di navigazione di Adobe Campaign, esaminare il tipo di cartella ereditato dal relativo elemento padre e selezionare un tipo diverso, in modo da mantenere organizzato il contenuto.
+
+>[!ENDSHADEBOX]
 
 In Adobe Campaign puoi creare nuove cartelle per gestire la struttura di navigazione. In **[!UICONTROL Explorer]**, passa alla cartella in cui desideri creare la nuova cartella.
 

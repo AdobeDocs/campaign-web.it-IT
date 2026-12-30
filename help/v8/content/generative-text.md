@@ -16,19 +16,25 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1450'
+source-wordcount: '1490'
 ht-degree: 4%
 ---
 # Genera testo {#generative-text}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare i prompt e le impostazioni di testo per le e-mail e le pagine di destinazione in Adobe Campaign Web, perfezionare le varianti generate e produrre testo per le notifiche push e i messaggi SMS in linea con gli obiettivi di brand e comunicazione.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
 >Prima di iniziare a utilizzare questa funzionalità, leggi le [protezioni e limitazioni](generative-gs.md#generative-guardrails) correlate.
 ></br>
 >
->È necessario accettare un [contratto utente](https://www.adobe.com/it/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} prima di utilizzare l&#39;intelligenza artificiale per generare contenuto in Adobe Campaign Web. Per ulteriori informazioni, contatta il rappresentante Adobe.
+>È necessario accettare un [contratto utente](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} prima di utilizzare l&#39;intelligenza artificiale per generare contenuto in Adobe Campaign Web. Per ulteriori informazioni, contatta il rappresentante Adobe.
 
 Utilizza l’intelligenza artificiale in Adobe Campaign Web per generare testo coinvolgente che risuona con il tuo pubblico. Sia che tu stia migliorando la copia delle e-mail, creando contenuti persuasivi per le pagine di destinazione, scrivendo messaggi di notifica push o componendo testo SMS, l’intelligenza artificiale ti aiuta a fornire una comunicazione chiara e di impatto.
 
@@ -45,7 +51,7 @@ Prima di poter iniziare a generare contenuti di testo con AI, devi impostare la 
    * **E-mail**: dopo aver creato e configurato la consegna e-mail, fai clic su **[!UICONTROL Modifica contenuto]**. [Ulteriori informazioni](../email/create-email-content.md)
    * **Pagina di destinazione**: dopo aver creato e configurato la pagina di destinazione, fai clic su **[!UICONTROL Modifica contenuto]**. [Ulteriori informazioni](../landing-pages/create-lp.md)
 
-1. Selezionare un **[!UICONTROL componente testo]** per eseguire il targeting di contenuto specifico e accedere al menu **[!UICONTROL Genera contenuto]**.
+1. Select: **[!UICONTROL componente testo]** per eseguire il targeting di contenuto specifico e accedere al menu **[!UICONTROL Genera contenuto]**.
 
    ![Schermata che mostra la selezione di componenti di testo in Adobe Campaign Web](assets/text-genai-1.png){zoomable="yes"}
 
@@ -105,7 +111,7 @@ Scopri come rivedere il testo generato, perfezionare e applicare la personalizza
 
 1. Apri la scheda **[!UICONTROL Allineamento marchio]** per vedere come il contenuto si allinea alle [linee guida per il marchio](../content/brands.md).
 
-1. Fai clic su **[!UICONTROL Seleziona]** una volta trovato il contenuto appropriato.
+1. Fare clic su **[!UICONTROL Select]** una volta individuato il contenuto appropriato.
 
 1. Inserisci campi di personalizzazione per personalizzare il contenuto in base ai dati del profilo. Quindi, fai clic sul pulsante **[!UICONTROL Simula contenuto]** per controllare il rendering e controllare le impostazioni di personalizzazione con i profili di test. [Ulteriori informazioni](../preview-test/preview-content.md)
 
@@ -152,7 +158,7 @@ Dopo aver effettuato l’accesso a Genera contenuto, puoi configurare le imposta
    * **[!UICONTROL Strategia di comunicazione]**: scegli lo stile di comunicazione più adatto al testo generato.
    * **[!UICONTROL Lingue]**: scegli la lingua del contenuto generato.
    * **[!UICONTROL Tono]**: il tono dovrebbe risuonare con il tuo pubblico. Che tu voglia essere informativo, giocoso o persuasivo, l’intelligenza artificiale può adattare il messaggio di conseguenza.
-   * **[!UICONTROL Lunghezza]**: seleziona la lunghezza del contenuto utilizzando il cursore di intervallo.
+   * **[!UICONTROL Lunghezza]**: esegui il Select della lunghezza del contenuto utilizzando il cursore di intervallo.
 
      ![Pannello impostazioni testo](assets/sms-genai-3.png){zoomable="yes"}
 

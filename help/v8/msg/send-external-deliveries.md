@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
-ht-degree: 10%
+source-wordcount: '502'
+ht-degree: 9%
 ---
 # Inviare consegne esterne {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un account esterno [!UICONTROL Routing] dedicato e quindi creare e inviare una consegna esterna, in modo che un provider possa recapitare in massa messaggi e-mail, SMS o push personalizzati da un file di estrazione.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di gestire le consegne create al di fuori di Campaign per inviare in massa e-mail personalizzate, messaggi SMS o notifiche push (iOS e Android) tramite un sistema esterno.
 
@@ -70,7 +76,7 @@ Una volta configurato l’account esterno specifico, crea la consegna esterna. S
    Segui gli stessi passaggi della progettazione del contenuto del file di estrazione generato dalle [consegne di direct mailing](../direct-mail/content-direct-mail.md):
 
    * Definisci le proprietà del file di estrazione. [Ulteriori informazioni](../direct-mail/content-direct-mail.md#properties)
-   * Selezionare le colonne contenenti le informazioni da esportare nel file. [Ulteriori informazioni](../direct-mail/content-direct-mail.md#content)
+   * Select le colonne contenenti le informazioni da esportare nel file. [Ulteriori informazioni](../direct-mail/content-direct-mail.md#content)
 
 1. Anteprima del file e invio di bozze<!--not in UI right now - to check-->. [Scopri come](../direct-mail/send-direct-mail.md#preview-dm)
 

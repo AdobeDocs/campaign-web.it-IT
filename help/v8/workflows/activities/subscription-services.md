@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1135'
-ht-degree: 28%
+source-wordcount: '1171'
+ht-degree: 27%
 ---
 # Servizi di iscrizione {#subscription-services}
 
@@ -41,6 +41,12 @@ ht-degree: 28%
 >title="Informazioni aggiuntive"
 >abstract="Specifica i dati e l’origine dell’iscrizione per ciascun record. Puoi lasciare vuota questa sezione, nel qual caso non verrà impostata alcuna data o origine durante l’esecuzione del flusso di lavoro. Se i dati in entrata contengono una colonna che indica la data di iscrizione del profilo al servizio, puoi selezionarla nel campo **[!UICONTROL Data]**. Nel campo **[!UICONTROL Percorso origine]**, definisci l’origine dell’iscrizione. Puoi impostarla su uno dei campi dei dati in entrata o su un valore costante desiderato selezionando l’opzione **[!UICONTROL Imposta una costante come origine]**."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare i servizi di abbonamento per sottoscrivere o annullare l&#39;abbonamento a un gruppo di flussi di lavoro e segui gli esempi per un servizio specifico e per gli aggiornamenti di più abbonamenti da un file importato per mantenere aggiornati gli abbonamenti.
+
+>[!ENDSHADEBOX]
+
 L&#39;attività **Subscription services** è un&#39;attività **Data Management**. Consente di creare o eliminare un abbonamento a un servizio di informazioni per la popolazione specificata nella transizione.
 
 ## Configurare l’attività Subscription services {#subscription-services-configuration}
@@ -49,21 +55,21 @@ Segui questi passaggi per configurare l&#39;attività **Subscription services**:
 
 1. Aggiungi un&#39;attività **Subscription services** al flusso di lavoro. Puoi utilizzare questa attività dopo il targeting dei profili o l’importazione di un file con dati identificati.
 
-1. Seleziona il servizio per il quale desideri gestire gli abbonamenti utilizzando una delle seguenti opzioni:
+1. Select il servizio per il quale desideri gestire gli abbonamenti utilizzando una delle seguenti opzioni:
 
-   * **[!UICONTROL Seleziona un servizio specifico]**: seleziona manualmente un servizio utilizzando il campo **[!UICONTROL Servizio]**.
+   * **[!UICONTROL Select un servizio specifico]**: selezionare manualmente un servizio utilizzando il campo **[!UICONTROL Servizio]**.
 
    * **[!UICONTROL Da transizione in entrata]**: utilizzare il servizio specificato nella transizione in entrata. Ad esempio, puoi importare un file che specifica il servizio da gestire per ogni riga. Il servizio su cui eseguire l’operazione viene quindi selezionato dinamicamente per ciascun profilo.
 
    ![Schermata dell&#39;interfaccia del servizio di sottoscrizione del flusso di lavoro.](../assets/workflow-subscription-service.png)
 
-1. Selezionare l&#39;operazione da eseguire: **Sottoscrivi** o **Annulla sottoscrizione**.
+1. Select l&#39;operazione da eseguire: **Sottoscrivi** o **Annulla sottoscrizione**.
 
    Se il servizio è definito nella transizione in entrata, scegliere come recuperare questa operazione:
 
-   * **Selezionare un tipo di operazione specifico**: selezionare manualmente l&#39;operazione da eseguire (**Sottoscrivi** o **Annulla sottoscrizione**).
+   * **Select un tipo di operazione specifico**: selezionare manualmente l&#39;operazione da eseguire (**Sottoscrivi** o **Annulla sottoscrizione**).
 
-   * **Selezionare un tipo di operazione da un percorso di transizione in entrata**: selezionare la colonna dei dati in entrata che specifica l&#39;operazione da eseguire per ogni record. Ad esempio, è possibile importare un file che specifica l&#39;operazione da eseguire per ogni riga di una colonna &quot;operazione&quot;.
+   * **Select un tipo di operazione da un percorso di transizione in entrata**: Select la colonna dei dati in entrata che specifica l&#39;operazione da eseguire per ogni record. Ad esempio, è possibile importare un file che specifica l&#39;operazione da eseguire per ogni riga di una colonna &quot;operazione&quot;.
 
      Qui è possibile selezionare solo campi booleani o interi. Assicurati che i dati contenenti l’operazione da eseguire corrispondano a questo formato. Ad esempio, se carichi dati da un&#39;attività Load file, verifica di aver impostato correttamente il formato della colonna contenente l&#39;operazione nell&#39;attività **[!UICONTROL Load file]**. Un esempio è presentato in [questa sezione](#uc2).
 
@@ -132,6 +138,6 @@ Il flusso di lavoro seguente mostra come importare un file contenente profili e 
 
 * Un **[!UICONTROL Subscription Services]** identifica i servizi da aggiornare come provenienti dalla transizione.
 
-  Il tipo di operazione **&#x200B;**&#x200B;è identificato come proveniente dal campo **operation** del file. Qui è possibile selezionare solo campi con un valore booleano o un numero intero. Se la colonna del file che contiene l&#39;operazione da eseguire non viene visualizzata nell&#39;elenco, verificare di aver impostato correttamente il formato della colonna nell&#39;attività **[!UICONTROL Carica file]**, come spiegato in precedenza in questo esempio.
+  Il tipo di operazione **** è identificato come proveniente dal campo **operation** del file. Qui è possibile selezionare solo campi con un valore booleano o un numero intero. Se la colonna del file che contiene l&#39;operazione da eseguire non viene visualizzata nell&#39;elenco, verificare di aver impostato correttamente il formato della colonna nell&#39;attività **[!UICONTROL Carica file]**, come spiegato in precedenza in questo esempio.
 
   ![Schermata dell&#39;interfaccia di sottoscrizione del servizio di sottoscrizione del flusso di lavoro.](../assets/workflow-subscription-service-uc2-subscription.png)

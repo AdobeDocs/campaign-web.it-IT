@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '692'
+source-wordcount: '735'
 ht-degree: 10%
 ---
 # Aggiungere un CSS personalizzato al contenuto dell’e-mail {#email-metadata}
@@ -48,6 +48,12 @@ ht-degree: 10%
 >title="Inserire il proprio CSS"
 >abstract="Per una maggiore flessibilità e controllo sull’aspetto del contenuto, puoi aggiungere un CSS personalizzato direttamente nell’E-mail designer per applicare uno stile avanzato e specifico."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire CSS personalizzati per il contenuto delle e-mail nel Designer e-mail, verificare che il CSS sia valido e capire come vengono inseriti gli stili globali nel HTML, in modo da poter applicare alle e-mail uno stile avanzato e specifico.
+
+>[!ENDSHADEBOX]
+
 Durante la progettazione delle e-mail, puoi aggiungere CSS personalizzati direttamente in [E-mail Designer](get-started-email-designer.md). Questa funzionalità consente di applicare uno stile avanzato e specifico, per una maggiore flessibilità e controllo sull’aspetto del contenuto.
 
 ## Definire CSS personalizzato {#define-custom-css}
@@ -56,9 +62,9 @@ Per aggiungere CSS personalizzati al contenuto delle e-mail, segui i passaggi in
 
 1. Assicurati che nel Designer e-mail siano definiti alcuni contenuti aggiungendo almeno un [componente](content-components.md).
 
-1. Seleziona **[!UICONTROL Corpo]** dalla **[!UICONTROL Struttura di navigazione]** a sinistra o nella parte superiore del riquadro di destra. La sezione **[!UICONTROL Stili CSS]** viene visualizzata a destra.
+1. Select **[!UICONTROL Body]**, dalla **[!UICONTROL Struttura di navigazione]** a sinistra o nella parte superiore del riquadro di destra. La sezione **[!UICONTROL Stili CSS]** viene visualizzata a destra.
 
-   ![Seleziona il pulsante Aggiungi CSS personalizzato](assets/email-body-css-styles.png){width="85%"}
+   ![Select il pulsante Aggiungi CSS personalizzato](assets/email-body-css-styles.png){width="85%"}
 
    >[!NOTE]
    >
@@ -76,7 +82,7 @@ Per aggiungere CSS personalizzati al contenuto delle e-mail, segui i passaggi in
 
 1. Salva il CSS personalizzato e verifica che il CSS personalizzato sia applicato correttamente al contenuto. In caso contrario, controllare la sezione [Risoluzione dei problemi](#troubleshooting).
 
-   ![Seleziona il pulsante Aggiungi CSS personalizzato](assets/email-body-custom-css-applied.png){width="85%"}
+   ![Select il pulsante Aggiungi CSS personalizzato](assets/email-body-custom-css-applied.png){width="85%"}
 
 1. Se rimuovi tutto il contenuto, la sezione scompare e non viene più applicato il CSS personalizzato definito in precedenza.
 

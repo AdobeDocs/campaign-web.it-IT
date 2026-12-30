@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: b12f6872-9271-4369-85e5-86969a0b99a2
     internal-label: APIs
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 9%
+source-wordcount: '445'
+ht-degree: 8%
 ---
 # Segnale esterno {#external-signal}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare un&#39;attività External signal che attende un trigger, quindi utilizza la funzione JavaScript PostEvent per avviare il flusso di lavoro e passare i valori delle variabili da un altro flusso di lavoro o da una chiamata API.
+
+>[!ENDSHADEBOX]
 
 <!--External Signal End-->
 
@@ -42,7 +48,7 @@ L&#39;attività **External signal** è un&#39;attività **Flow control**. Ti con
 
 >[!NOTE]
 >
->In questa pagina vengono illustrati i passaggi principali per configurare un&#39;attività **[!UICONTROL External Signal]** nell&#39;interfaccia utente di Campaign Web e attivarla da un altro flusso di lavoro o da una chiamata API. Informazioni dettagliate su come attivare un flusso di lavoro, sulle best practice e su come utilizzare le API di Campaign sono disponibili nella [documentazione di Campaign v8 (console client)](https://experienceleague.adobe.com/it/docs/campaign/automation/workflows/advanced-management/javascript-in-workflows#trigger-example).
+>In questa pagina vengono illustrati i passaggi principali per configurare un&#39;attività **[!UICONTROL External Signal]** nell&#39;interfaccia utente di Campaign Web e attivarla da un altro flusso di lavoro o da una chiamata API. Informazioni dettagliate su come attivare un flusso di lavoro, sulle best practice e su come utilizzare le API di Campaign sono disponibili nella [documentazione di Campaign v8 (console client)](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/advanced-management/javascript-in-workflows#trigger-example).
 
 Segui questi passaggi per configurare l&#39;attività **External signal** e attivarne l&#39;esecuzione:
 
@@ -54,7 +60,7 @@ Segui questi passaggi per configurare l&#39;attività **External signal** e atti
 
 1. Recupera le seguenti informazioni:
 
-   * Il nome interno del flusso di lavoro **&#x200B;**, visualizzato accanto alla relativa etichetta.
+   * Il nome interno del flusso di lavoro ****, visualizzato accanto alla relativa etichetta.
 
      +++Visualizza esempio
 

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 68%
+source-wordcount: '611'
+ht-degree: 65%
 ---
 # Rapporti sulle consegne push {#push-report}
 
@@ -27,6 +27,12 @@ ht-degree: 68%
 >id="acw_delivery_reporting_sending_push"
 >title="Invio reportistica"
 >abstract="La scheda **Invio** all’interno del rapporto fornisce informazioni approfondite sulle interazioni dei visitatori con le consegne e su eventuali errori potenziali riscontrati."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere le metriche di panoramica della consegna push, analizzare la popolazione target e interpretare le statistiche generali in modo da poter seguire notifiche, errori e quarantene di successo per una singola consegna.
+
+>[!ENDSHADEBOX]
 
 Il **Rapporto sulle consegne push** offre una panoramica completa del canale push con informazioni approfondite e dati specifici. Fornisce informazioni complete sulle prestazioni, l’efficacia e i risultati di ogni consegna.
 

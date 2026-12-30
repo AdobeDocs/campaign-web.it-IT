@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # Creare un profilo {#profiles}
 
@@ -52,6 +52,12 @@ ht-degree: 45%
 >title="Altri"
 >abstract="Questa sezione fornisce attributi incorporati aggiuntivi. Per modificare qualsiasi informazione, apporta le modifiche direttamente nel rispettivo campo e fai clic sul pulsante **Salva** nell’angolo superiore a destra dello schermo."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere un profilo in Campaign Web immettendo dettagli di base, informazioni di contatto e indirizzo postale, quindi salvando il record in modo che il profilo venga memorizzato nel database e disponibile per modifiche successive.
+
+>[!ENDSHADEBOX]
+
 Per creare un profilo, effettua le seguenti operazioni:
 
 1. Passa a **[!UICONTROL Gestione clienti]** > **[!UICONTROL Profili]** e fai clic sul pulsante **[!UICONTROL Crea profilo]** nell&#39;angolo superiore destro della schermata.
@@ -66,8 +72,8 @@ Per creare un profilo, effettua le seguenti operazioni:
    | **Informazioni di contatto** | Le informazioni di contatto del profilo, ad esempio l’indirizzo e-mail o il numero di telefono. |
    | **Indirizzo** | Indirizzo postale del profilo. In questa sezione viene inoltre fornita una valutazione della qualità dell&#39;indirizzo. L’indirizzo di un profilo è considerato valido se sono specificati i campi &quot;Cognome,&quot; &quot;Città&quot; e &quot;CAP&quot;. |
    | **Dettagli account** | Informazioni sull’account del profilo, ad esempio lo stato o il numero di account. |
-   | **Non contattare più** | Preferenze di contatto del profilo. Quando una di queste opzioni è selezionata, il profilo si trova sul inserisco nell&#39;elenco Bloccati di.<br/>Ad esempio, se il destinatario ha fatto clic su un collegamento di annullamento dell&#39;abbonamento in una newsletter, queste informazioni vengono aggiunte ai dati di contatto. Questo destinatario non è più indirizzato ai canali selezionati. Ulteriori informazioni sulla gestione della quarantena nella [documentazione di Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html?lang=it){target="_blank"} |
-   | **Campi personalizzati** | Se i campi personalizzati sono stati configurati, vengono visualizzati in questa sezione. I campi personalizzati sono attributi aggiuntivi aggiunti allo schema **[!UICONTROL Profili]** tramite la console Adobe Campaign. Ulteriori informazioni sono disponibili nella [documentazione di Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html?lang=it){target="_blank"} |
+   | **Non contattare più** | Preferenze di contatto del profilo. Quando una di queste opzioni è selezionata, il profilo si trova sul inserisco nell&#39;elenco Bloccati di.<br/>Ad esempio, se il destinatario ha fatto clic su un collegamento di annullamento dell&#39;abbonamento in una newsletter, queste informazioni vengono aggiunte ai dati di contatto. Questo destinatario non è più indirizzato ai canali selezionati. Ulteriori informazioni sulla gestione della quarantena nella [documentazione di Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html){target="_blank"} |
+   | **Campi personalizzati** | Se i campi personalizzati sono stati configurati, vengono visualizzati in questa sezione. I campi personalizzati sono attributi aggiuntivi aggiunti allo schema **[!UICONTROL Profili]** tramite la console Adobe Campaign. Ulteriori informazioni sono disponibili nella [documentazione di Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html){target="_blank"} |
    | **Altri** | Attributi incorporati aggiuntivi. |
 
 1. Dopo aver configurato il profilo, fai clic su **[!UICONTROL Crea]** per salvarlo nel database.

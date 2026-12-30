@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 14%
+source-wordcount: '661'
+ht-degree: 13%
 ---
 # Aggiungere frammenti visivi alle e-mail {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire blocchi visivi riutilizzabili nelle e-mail o nei modelli con E-mail Designer, utilizzare frammenti di sola lettura e interrompere l&#39;ereditarietà, in modo da poter modificare il contenuto dei frammenti in modo indipendente quando necessario per l&#39;e-mail.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -58,7 +64,7 @@ Per inserire un frammento visivo nel contenuto dell’e-mail, effettua le seguen
 
 1. Trascina un frammento visivo dall’elenco nell’area in cui desideri inserirlo. Come qualsiasi altro componente, puoi spostare il frammento all’interno del contenuto.
 
-1. Seleziona il frammento per visualizzarne le opzioni nel riquadro a destra.
+1. Select il frammento per visualizzarne le opzioni nel riquadro a destra.
 
    ![Schermata che mostra le opzioni del frammento nel riquadro di destra](assets/fragment-right-pane.png)
 
@@ -97,7 +103,7 @@ Tuttavia, puoi interrompere l’ereditarietà dal frammento originale. In questo
 
 Per interrompere l’ereditarietà, effettua le seguenti operazioni:
 
-1. Seleziona il frammento visivo.
+1. Select il frammento visivo.
 
 1. Fai clic sull’icona Sblocca nella barra degli strumenti contestuale.
 

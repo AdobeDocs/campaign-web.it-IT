@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 15%
+source-wordcount: '882'
+ht-degree: 14%
 ---
 # Inviare utilizzando gli scaglioni {#send-using-waves}
 
@@ -35,6 +35,12 @@ ht-degree: 15%
 >title="Definire la dimensione di ogni scaglione"
 >abstract="Immetti una dimensione per tutti gli scaglioni che stai aggiungendo. Immetti un valore numerico (numero di messaggi per ogni scaglione) o una percentuale (0-100%)."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come suddividere una consegna e-mail in batch pianificando ondate della stessa dimensione o seguendo un calendario, in modo da poter bilanciare il carico anziché inviare volumi elevati contemporaneamente.
+
+>[!ENDSHADEBOX]
+
 Per bilanciare il carico, puoi suddividere le consegne e-mail in più batch. Configura il numero di batch e la loro proporzione rispetto all’intera consegna, nonché l’intervallo tra due ondate.
 
 >[!NOTE]
@@ -47,7 +53,7 @@ Per inviare le consegne scaglionate, segui la procedura riportata di seguito.
 
 1. Passare alla sezione **[!UICONTROL Consegna]**.
 
-1. Selezionare l&#39;opzione **[!UICONTROL Invia con più scaglioni]**.
+1. Select l&#39;opzione **[!UICONTROL Invia con più scaglioni]**.
 
 1. Per configurare le ondate, puoi effettuare le seguenti operazioni:
 

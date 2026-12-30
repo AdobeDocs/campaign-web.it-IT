@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # Creare e pubblicare schemi {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare o estendere gli schemi, definire l&#39;edizione dello schermo e pubblicare le modifiche allo schema con una voce di navigazione, in modo che i dati personalizzati vengano sincronizzati con il database e raggiungibili in Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Creare e gestire gli schemi {#create-schemas}
 
@@ -60,8 +66,8 @@ Nel nostro esempio, aggiungiamo semplicemente due campi personalizzati:
 
 1. Fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
 
-1. Fai clic sull&#39;icona con i puntini di sospensione sopra la tabella **[!UICONTROL Elenco campi personalizzati]** e scegli **[!UICONTROL Seleziona attributi]**.
-1. Seleziona i campi personalizzati da aggiungere e confermare.
+1. Fai clic sull&#39;icona con i puntini di sospensione sopra la tabella **[!UICONTROL Elenco di campi personalizzati]** e scegli **[!UICONTROL Attributi Select]**.
+1. Select i campi personalizzati da aggiungere e confermare.
 
    ![Finestra di dialogo per creazione schema](assets/schemas-create4.png)
 
@@ -82,7 +88,7 @@ Per pubblicare le modifiche allo schema:
 
    ![Finestra di dialogo per la pubblicazione dello schema che mostra le modifiche da applicare](assets/schemas-publish1.png)
 
-1. Selezionare nell&#39;elenco lo schema da sincronizzare.
+1. Select, nell’elenco, indica lo schema che desideri sincronizzare.
 
    ![Finestra di dialogo per la pubblicazione dello schema che mostra le modifiche da applicare](assets/schemas-publish2.png)
 

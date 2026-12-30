@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 59%
+source-wordcount: '579'
+ht-degree: 56%
 ---
 # Rapporti sulla campagna per il canale push {#campaign-reports-push-channel}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare le prestazioni delle campagne push utilizzando le metriche di riepilogo delle consegne, le statistiche del pubblico di destinazione iniziale e le statistiche di esecuzione, in modo da visualizzare immediatamente messaggi di successo, errori e nuove quarantene.
+
+>[!ENDSHADEBOX]
 
 Ogni rapporto di una campagna è suddiviso in diversi widget che ne descrivono il successo e gli errori. Per il canale push, i rapporti e le metriche sono descritti di seguito. Scopri come accedere ai rapporti delle campagne in [questa pagina](campaign-reports.md).
 

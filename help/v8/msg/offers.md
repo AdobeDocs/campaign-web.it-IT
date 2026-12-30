@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 42%
+source-wordcount: '842'
+ht-degree: 40%
 ---
 # Aggiungere offerte ai messaggi {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare le offerte per proporle e inserirle nella consegna in modo da poter presentare offerte rilevanti ai destinatari direttamente dall&#39;interfaccia utente Web di Campaign senza passare alla console client.
+
+>[!ENDSHADEBOX]
 
 Puoi aggiungere offerte alle consegne direttamente dall’interfaccia utente web di Campaign. Queste offerte sono disponibili dal menu a sinistra **Offerte**, che consente di accedere all&#39;elenco delle offerte.
 

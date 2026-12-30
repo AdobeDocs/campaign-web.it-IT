@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # Creare e gestire modelli generativi {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come gestire i modelli di generazione di immagini integrati e personalizzati di Firefly e di terze parti nella scheda [!UICONTROL Modelli generativi] e aggiungere modelli personalizzati, in modo da espandere le opzioni di creazione delle immagini AI e migliorare l&#39;allineamento del brand.
+
+>[!ENDSHADEBOX]
 
 Espandi le funzionalità di creazione delle immagini AI con modelli incorporati, modelli Firefly personalizzati e provider di generazione di immagini di terze parti per soddisfare esigenze specifiche e migliorare l’allineamento del brand.
 
@@ -35,7 +41,7 @@ Scegli il modello giusto per le tue esigenze:
 - **[!UICONTROL Il modello partner]**, con tecnologia Gemini 2.5 Flash, offre funzionalità specializzate per casi d&#39;uso specifici.
 - I **[!UICONTROL modelli personalizzati]** sono modelli specifici del brand addestrati sulle risorse personali e aggiunti dalla tua organizzazione.
 
-  Ulteriori informazioni sui **[!UICONTROL modelli personalizzati]** sono disponibili nella [documentazione di Adobe Firefly](https://helpx.adobe.com/it/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)
+  Ulteriori informazioni sui **[!UICONTROL modelli personalizzati]** sono disponibili nella [documentazione di Adobe Firefly](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)
 
 Una volta configurata, puoi selezionare uno qualsiasi dei modelli generativi durante la creazione di immagini nel contenuto. [Ulteriori informazioni sulla generazione di immagini](generative-image.md).
 
@@ -73,7 +79,7 @@ I modelli personalizzati di Firefly sono modelli di intelligenza artificiale spe
 
 Creando provider di modelli Firefly personalizzati, puoi espandere le funzionalità di intelligenza artificiale oltre i modelli predefiniti e garantire che i contenuti generati riflettano in modo coerente i requisiti estetici e specifici del tuo marchio.
 
-➡️ [Scopri come addestrare il tuo modello personalizzato](https://helpx.adobe.com/it/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
+➡️ [Scopri come addestrare il tuo modello personalizzato](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
 
 1. Dal menu **[!UICONTROL Marchi]**, accedi alla scheda **[!UICONTROL Modelli generativi]** e fai clic su **[!UICONTROL Aggiungi modello]**.
 
@@ -83,7 +89,7 @@ Creando provider di modelli Firefly personalizzati, puoi espandere le funzionali
 
 1. Immetti il **[!UICONTROL ID modello]**.
 
-   Per trovare il tuo ID modello Firefly, accedi al sito Web Firefly e passa ai tuoi modelli addestrati. L’identificatore univoco è disponibile nella sezione gestione del modello dopo la pubblicazione. Per ulteriori informazioni, consulta la [documentazione dei modelli personalizzati di Firefly](https://helpx.adobe.com/it/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html).
+   Per trovare il tuo ID modello Firefly, accedi al sito Web Firefly e passa ai tuoi modelli addestrati. L’identificatore univoco è disponibile nella sezione gestione del modello dopo la pubblicazione. Per ulteriori informazioni, consulta la [documentazione dei modelli personalizzati di Firefly](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html).
 
    ![](assets/gen-model-manage-5.png){zoomable="yes"}
 

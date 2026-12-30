@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
-ht-degree: 28%
+source-wordcount: '330'
+ht-degree: 25%
 ---
 # Inviare messaggi agli iscritti di un servizio {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un pubblico che identifica gli abbonati al servizio e crea una consegna utilizzando la mappatura di destinazione Sottoscrizioni (nms:subscriptions), in modo da poter inviare messaggi agli abbonati di un servizio.
+
+>[!ENDSHADEBOX]
 
 Puoi creare servizi di abbonamento in Adobe Campaign e inviare messaggi ai tuoi abbonati. Scopri come creare servizi di abbonamento in [questa pagina](../audience//manage-services.md#create-service).
 
@@ -34,7 +40,7 @@ Per inviare messaggi agli iscritti, crea un pubblico specifico per identificare 
 
    ![Schermata che mostra il flusso di creazione del pubblico con condizioni personalizzate per gli abbonamenti in Adobe Campaign.](assets/service-audience-subscribers.png){zoomable="yes"}
 
-1. Seleziona **[!UICONTROL Conferma]** e fai clic su **[!UICONTROL Avvia]** per eseguire il flusso di lavoro.
+1. Select **[!UICONTROL Conferma]** e fai clic su **[!UICONTROL Avvia]** per eseguire il flusso di lavoro.
 
 1. Crea una consegna. I passaggi per creare una consegna sono descritti in [questa pagina](../msg/gs-messages.md#create-delivery).
 

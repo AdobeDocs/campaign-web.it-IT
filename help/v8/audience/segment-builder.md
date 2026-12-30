@@ -3,12 +3,18 @@ audience: end-user
 title: Creare un pubblico con il generatore di regole di Campaign
 description: Scopri come utilizzare il generatore di regole
 exl-id: 167ad4ce-3760-413c-9949-9649245766e3
-source-git-commit: 8de6db4dc4aa20cfb72a9e9c997f4348fccb2c39
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 29%
+source-wordcount: '658'
+ht-degree: 27%
 ---
 # Utilizzare il generatore di regole {#segment-builder}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare il riquadro delle proprietà del generatore di regole, l&#39;area di lavoro e il riquadro delle proprietà delle regole per filtrare i dati del database e creare un pubblico, in modo da definire il gruppo target della consegna.
+
+>[!ENDSHADEBOX]
 
 Il generatore di regole ti consente di definire la popolazione target della consegna filtrando i dati contenuti nel database. Puoi utilizzarlo per creare un pubblico da un flusso di lavoro utilizzando un&#39;attività **[!UICONTROL Genera pubblico]** oppure direttamente durante la creazione di una consegna per creare un pubblico una tantum.
 
@@ -47,7 +53,7 @@ Sul lato destro, il riquadro **Proprietà regola** consente di eseguire le azion
 * **Vista codice**: mostra una versione basata su codice del pubblico in SQL.
 * **Visualizza attributi avanzati**: selezionare questa opzione per visualizzare l&#39;elenco completo degli attributi nella tavolozza a sinistra, inclusi nodi, raggruppamenti, collegamenti 1-1 e collegamenti 1-N.
 * **Calcola**: aggiorna e visualizza il numero di profili interessati dalla query.
-* **Seleziona o salva il filtro**: utilizza un filtro predefinito per filtrare la query oppure salva la query come nuovo filtro per riutilizzarla in futuro. [Scopri come utilizzare i filtri predefiniti](../get-started/predefined-filters.md).
+* **Select o salva filtro**: utilizza un filtro predefinito per filtrare la query oppure salva la query come nuovo filtro per riutilizzarla in futuro. [Scopri come utilizzare i filtri predefiniti](../get-started/predefined-filters.md).
 
   >[!IMPORTANT]
   >

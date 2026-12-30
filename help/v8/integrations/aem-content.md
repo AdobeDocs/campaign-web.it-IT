@@ -19,18 +19,24 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 5%
+source-wordcount: '649'
+ht-degree: 4%
 ---
 # Gestisci modelli con [!DNL Adobe Experience Manager as a Cloud Service]{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare l&#39;integrazione Web Adobe Campaign con [!DNL Adobe Experience Manager as a Cloud Service], creare un modello e importarlo in una consegna e-mail, in modo da poter gestire il contenuto delle e-mail direttamente in Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 ## Introduzione a [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem}
 
 L’integrazione dell’interfaccia web di Adobe Campaign con Adobe Experience Manager consente di gestire in modo semplificato i contenuti e i moduli per la consegna e-mail direttamente all’interno della piattaforma Adobe Experience Manager.
 
-![](assets/do-not-localize/book.png) [Ulteriori informazioni su Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=it)
+![](assets/do-not-localize/book.png)[Ulteriori informazioni su Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=en)
 
 ## Crea un modello in [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem-template}
 
@@ -42,11 +48,11 @@ L’integrazione dell’interfaccia web di Adobe Campaign con Adobe Experience M
 
    ![Schermata che mostra il pulsante &quot;Crea&quot; e l&#39;opzione &quot;Pagina&quot; nel menu a discesa.](assets/aem_1.png)
 
-1. Seleziona il modello **[!UICONTROL E-mail Adobe Campaign]** e assegna un nome alla newsletter.
+1. Select il modello **[!UICONTROL E-mail Adobe Campaign]** e assegna un nome alla newsletter.
 
    ![[Schermata che mostra la selezione del modello &quot;E-mail Adobe Campaign&quot; e il campo di denominazione.]](assets/aem_2.png)
 
-1. Personalizza il contenuto delle e-mail aggiungendo componenti, ad esempio campi di personalizzazione di Adobe Campaign. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=it#editing-email-content)
+1. Personalizza il contenuto delle e-mail aggiungendo componenti, ad esempio campi di personalizzazione di Adobe Campaign. [Ulteriori informazioni](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/authoring/aem-adobe-campaign/campaign.html?lang=en#editing-email-content)
 
 1. Quando l&#39;e-mail è pronta, passa al menu **[!UICONTROL Informazioni pagina]** e fai clic su **[!UICONTROL Avvia flusso di lavoro]**.
 
@@ -84,9 +90,9 @@ Una volta che il modello Experience Manager è disponibile in Adobe Campaign Web
 
 1. Fare clic su **[!UICONTROL Modifica contenuto]**.
 
-1. Dal menu **[!UICONTROL Modifica contenuto]**, fare clic su **[!UICONTROL Seleziona contenuto AEM]**.
+1. Dal menu **[!UICONTROL Modifica contenuto]**, fare clic su **[!UICONTROL Contenuto Select AEM]**.
 
-   ![Schermata che mostra l&#39;opzione &quot;Seleziona contenuto AEM&quot; nel menu &quot;Modifica contenuto&quot;.](assets/aem_6.png)
+   ![Schermata che mostra l&#39;opzione &quot;Contenuto Select AEM&quot; nel menu &quot;Modifica contenuto&quot;.](assets/aem_6.png)
 
 1. Sfoglia il modello AEM e seleziona quello da importare su Campaign Web.
 

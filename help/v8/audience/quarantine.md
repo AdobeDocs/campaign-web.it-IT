@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # Gestione della quarantena {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare la quarantena, che esclude gli indirizzi non validi dalle destinazioni di consegna, il motivo per cui gli indirizzi vengono messi in quarantena e individuare gli indirizzi e-mail, i numeri di telefono e i token del dispositivo messi in quarantena per proteggere la reputazione del mittente.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign gestisce gli indirizzi in quarantena per i canali e-mail, push e SMS.
 
@@ -39,7 +45,7 @@ Quando un indirizzo viene messo in quarantena in Adobe Campaign, il profilo vien
 
 La quarantena riduce i costi di invio degli SMS escludendo numeri di telefono errati dalle consegne.
 
-Ulteriori informazioni sulle quarantene sono disponibili nella [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}.
+Ulteriori informazioni sulle quarantene sono disponibili nella [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines){target="_blank"}.
 
 ## Perché un indirizzo viene messo in quarantena {#quarantines-why}
 
@@ -50,7 +56,7 @@ Molti motivi possono mettere un indirizzo in quarantena:
 * Per l’e-mail, quando il messaggio viene segnalato come spam. Il messaggio viene automaticamente reindirizzato a una casella di posta tecnica gestita da Adobe. L’indirizzo e-mail dell’utente viene quindi messo automaticamente in quarantena con lo stato di.
 * Un indirizzo e-mail può essere messo in quarantena, ad esempio, quando la cassetta postale è piena, se l’indirizzo non esiste o se il server e-mail non è disponibile.
 
-Ulteriori informazioni sugli errori di consegna nella [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}.
+Ulteriori informazioni sugli errori di consegna nella [documentazione di Campaign v8 (console)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/delivery-failures){target="_blank"}.
 
 ## Dove trovare gli indirizzi di quarantena {#quarantines-where}
 
@@ -66,4 +72,4 @@ Per ogni consegna, puoi controllare il rapporto di riepilogo della consegna. Mos
 
 ![Rapporto di riepilogo delle consegne con indirizzi messi in quarantena](assets/quarantine_delivery.png){zoomable="yes"}
 
-Puoi esplorare altre opzioni per gestire gli indirizzi in quarantena nella console Adobe Campaign. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).
+Puoi esplorare altre opzioni per gestire gli indirizzi in quarantena nella console Adobe Campaign. [Ulteriori informazioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/failures/quarantines#access-quarantined-addresses).

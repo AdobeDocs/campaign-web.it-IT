@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 2%
+source-wordcount: '417'
+ht-degree: 1%
 ---
 # Calcolo indicatore{#indicator-calculation}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere le aggregazioni approssimative per conteggi distinti, cercare i nomi dei campi e le formule degli indicatori e-mail e distinguere i denominatori utilizzati per le percentuali di consegna e di coinvolgimento, in modo da poter interpretare i risultati nei rapporti.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

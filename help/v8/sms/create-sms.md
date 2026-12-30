@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '574'
-ht-degree: 55%
+source-wordcount: '610'
+ht-degree: 51%
 ---
 # Creare una consegna SMS {#create-sms}
 
@@ -34,6 +34,12 @@ ht-degree: 55%
 >title="Selezione modello SMS"
 >abstract="Seleziona un modello predefinito per avviare la consegna SMS. I modelli di consegna ti consentono di riutilizzare contenuti e impostazioni personalizzati in tutte le campagne e le consegne."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=it" text="Utilizzare i modelli di consegna"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna SMS autonoma scegliendo un modello, immettendo le relative proprietà e selezionando un pubblico con un gruppo di controllo facoltativo, in modo da poter misurare l&#39;impatto della consegna.
+
+>[!ENDSHADEBOX]
 
 Puoi creare una consegna SMS indipendente o un SMS nel contesto di un flusso di lavoro della campagna. I passaggi seguenti illustrano la procedura per una consegna SMS indipendente (una tantum). Se lavori nel contesto di un flusso di lavoro della campagna, i passaggi di creazione sono illustrati in [questa sezione](../workflows/activities/channels.md#create-a-delivery-in-a-workflow).
 
@@ -61,7 +67,7 @@ Per creare una consegna SMS autonoma, segui i seguenti passaggi:
 
    Oltre alla mappatura di destinazione predefinita **[!UICONTROL Destinatari]**, le consegne SMS possono essere indirizzate anche a **[!UICONTROL Visitatori]** o **[!UICONTROL Abbonamenti visitatori]**. [Ulteriori informazioni sulle dimensioni di targeting](../audience/targeting-dimensions.md#targeting).
 
-   ![Schermata che mostra il pulsante Seleziona pubblico](assets/sms_create_2.png){zoomable="yes"}
+   ![Schermata che mostra il pulsante Pubblico di Select](assets/sms_create_2.png){zoomable="yes"}
 
    Scopri come selezionare un pubblico esistente in [questa pagina](../audience/add-audience.md).
 

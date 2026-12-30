@@ -11,20 +11,26 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 35%
+source-wordcount: '244'
+ht-degree: 29%
 ---
 # Regolare l’allineamento verticale e la spaziatura {#alignment-and-padding}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come selezionare le colonne all&#39;interno di una struttura e-mail in E-mail Designer, regolarne l&#39;allineamento verticale e impostare la spaziatura superiore, sinistra e destra dalla scheda [!UICONTROL Stili], in modo da controllare la posizione del contenuto in ogni colonna.
+
+>[!ENDSHADEBOX]
+
 In questo esempio, regola la spaziatura e l’allineamento verticale all’interno di un componente struttura composto da tre colonne.
 
-1. Seleziona il componente struttura direttamente nel messaggio e-mail oppure utilizza la **[!UICONTROL struttura di navigazione]** disponibile nel riquadro a sinistra.
+1. Select il componente struttura direttamente nel messaggio e-mail oppure utilizza la **[!UICONTROL struttura di navigazione]** disponibile nel riquadro a sinistra.
 
    ![Schermata che mostra la selezione del componente struttura nella struttura di navigazione](assets/alignment_1.png){zoomable="yes"}
 
-1. Dalla barra degli strumenti contestuale, fare clic su **[!UICONTROL Selezionare una colonna]** e scegliere la colonna che si desidera modificare. Puoi anche selezionarla dalla struttura ad albero a sinistra.
+1. Dalla barra degli strumenti contestuale, fare clic su **[!UICONTROL Select a column]** e scegliere la colonna che si desidera modificare. Puoi anche selezionarla dalla struttura ad albero a sinistra.
 
    ![Schermata che mostra la selezione delle colonne dalla barra degli strumenti contestuale](assets/alignment_2.png){zoomable="yes"}
 

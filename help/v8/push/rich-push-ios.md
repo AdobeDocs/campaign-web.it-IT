@@ -11,16 +11,22 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
+source-wordcount: '1685'
 ht-degree: 14%
 ---
 # Progettare una consegna push iOS avanzata {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scegliere un modello push avanzato per iOS e configurare audio, badge, colore e opzioni avanzate, in modo da poter inviare notifiche con immagini, pulsanti e formattazione più ricca.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->Prima di progettare una notifica push potenziata, è necessario configurare il connettore V2. Per la procedura dettagliata, consulta [questa pagina](https://experienceleague.adobe.com/it/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application).
+>Prima di progettare una notifica push potenziata, è necessario configurare il connettore V2. Per la procedura dettagliata, consulta [questa pagina](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application).
 
 ## Definisci il contenuto della notifica {#push-message}
 

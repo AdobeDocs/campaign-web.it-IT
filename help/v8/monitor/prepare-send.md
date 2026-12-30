@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 56%
+source-wordcount: '1031'
+ht-degree: 54%
 ---
 # Preparare e inviare il messaggio e-mail {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come preparare un&#39;e-mail, inviarla immediatamente o secondo una pianificazione, mettere in pausa o interrompere l&#39;invio e controllare i KPI in modo da mantenere il controllo dell&#39;esecuzione della consegna.
+
+>[!ENDSHADEBOX]
 
 ## Preparare l’invio {#prepare}
 
@@ -24,7 +30,7 @@ Quando definisci il tuo [contenuto](../email/edit-content.md), [pubblico](../aud
 
 Durante la preparazione della consegna, viene calcolata la popolazione target e viene generato il contenuto del messaggio per ogni profilo incluso nel target. Al termine della preparazione, i messaggi sono pronti per essere inviati immediatamente o alla data e all’ora pianificate.
 
-Le regole di convalida utilizzate durante la preparazione della consegna sono descritte nella [documentazione di Campaign v8 (console client)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html?lang=it){target="_blank"}.
+Le regole di convalida utilizzate durante la preparazione della consegna sono descritte nella [documentazione di Campaign v8 (console client)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html){target="_blank"}.
 
 I passaggi principali per preparare l’invio sono elencati di seguito.
 
@@ -57,7 +63,7 @@ I passaggi principali per preparare l’invio sono elencati di seguito.
 
    * **[!UICONTROL Destinati]**: il numero di destinatari interessati.
    * **[!UICONTROL Da consegnare]**: numero di messaggi che verranno inviati.
-   * **[!UICONTROL Da escludere]**&#x200B;[: numero di messaggi esclusi da una regola di tipologia](../advanced-settings/delivery-settings.md#typology).
+   * **[!UICONTROL Da escludere]**[: numero di messaggi esclusi da una regola di tipologia](../advanced-settings/delivery-settings.md#typology).
 
 1. Fai clic sul pulsante **[!UICONTROL Registri]** e verifica che non siano presenti errori. L’ultimo messaggio del registro presenta eventuali messaggi di errore e il numero di errori. [Ulteriori informazioni](delivery-logs.md)
 

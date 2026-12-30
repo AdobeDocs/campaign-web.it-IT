@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
-ht-degree: 86%
+source-wordcount: '1740'
+ht-degree: 84%
 ---
 # Rapporti sulle campagne per il canale e-mail {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare i risultati della consegna di campagne e-mail, analizzare i messaggi non recapitati per tipo di errore e dominio, nonché rivedere gli indicatori di tracciamento, in modo da comprendere il modo in cui i destinatari si interagiscono con i tuoi messaggi.
+
+>[!ENDSHADEBOX]
 
 Ogni rapporto di una campagna è suddiviso in diversi widget che ne descrivono il successo e gli errori. Per il canale e-mail, i rapporti e le metriche sono descritti di seguito. Scopri come accedere ai rapporti sulle campagne in [questa pagina](campaign-reports.md).
 

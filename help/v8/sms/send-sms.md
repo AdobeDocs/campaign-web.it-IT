@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '405'
-ht-degree: 36%
+source-wordcount: '439'
+ht-degree: 33%
 ---
 # Anteprima e invio di una consegna SMS {#send-sms-delivery}
 
@@ -25,6 +25,12 @@ ht-degree: 36%
 >id="acw_deliveries_metrics_newquarantines"
 >title="Metrica di nuove quarantene"
 >abstract="Numero totale di indirizzi messi in quarantena a seguito di una consegna non riuscita (utente sconosciuto, dominio non valido) rispetto al numero di messaggi da consegnare."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come visualizzare in anteprima il tuo SMS con i profili di test, testare il messaggio e inviare la consegna, in modo da poter verificare che il contenuto personalizzato venga visualizzato correttamente prima di raggiungere il pubblico principale.
+
+>[!ENDSHADEBOX]
 
 ## Anteprima della consegna SMS {#preview-sms}
 

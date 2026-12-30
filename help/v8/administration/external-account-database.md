@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3945'
 ht-degree: 1%
 ---
 # Account di database esterni {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare account esterni per database come Amazon Redshift, Azure Synapse Analytics e Databricks utilizzando le impostazioni specifiche del provider, in modo da poter connettere Adobe Campaign a database di terze parti.
+
+>[!ENDSHADEBOX]
 
 Utilizza un account esterno di tipo database esterno per collegare Adobe Campaign a un database di terze parti.
 
@@ -50,7 +56,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno A
 
    * **[!UICONTROL Opzioni]**: aggiungi tutte le opzioni di configurazione avanzate che potrebbero essere richieste dal tuo ambiente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Amazon Redshift.](assets/ext-account-amazon.png)
 
@@ -84,7 +90,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno A
 
    * **[!UICONTROL Schema di lavoro]**: inserisci il nome dello schema in cui funzionerà Adobe Campaign.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Amazon Redshift (legacy).](assets/ext-account-amazon-legacy.png)
 
@@ -116,7 +122,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno d
 
    * **[!UICONTROL Opzioni]**: aggiungi tutte le opzioni di configurazione avanzate che potrebbero essere richieste dal tuo ambiente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Azure Synapse Analytics.](assets/ext-account-azure.png)
 
@@ -231,7 +237,7 @@ Nell&#39;interfaccia utente di Adobe Campaign Web configurare l&#39;account este
 
    * **[!UICONTROL Prefisso tabelle e funzioni]**: per impostazione predefinita, è impostato sul nome account. Puoi modificarlo se preferisci utilizzare un prefisso diverso per identificare gli oggetti correlati a Campaign.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno di Microsoft SQL Server.](assets/ext-account-microsoft-sql.png)
 
@@ -262,7 +268,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno M
 
    * **[!UICONTROL Database]**: specificare il nome del database se non è già definito nel DSN. Lasciare vuoto questo campo se il DSN include il database.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno MySQL.](assets/ext-account-mysql.png)
 
@@ -294,7 +300,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno N
 
    * **[!UICONTROL Database]**: specificare il nome del database se non è già definito nel DSN. Lasciare vuoto questo campo se il DSN include il database.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Netezza.](assets/ext-account-netezza.png)
 
@@ -329,7 +335,7 @@ Nell&#39;interfaccia utente di Adobe Campaign Web configurare l&#39;account este
 
    * **[!UICONTROL Strumento inserimento di massa]**: specificare il percorso completo dell&#39;eseguibile dello strumento inserimento di massa.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno ODBC.](assets/ext-account-odbc.png)
 
@@ -390,7 +396,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno O
 
    * **[!UICONTROL Password]**: immettere la password associata all&#39;account utente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Oracle.](assets/ext-account-oracle.png)
 
@@ -423,7 +429,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno P
 
    * **[!UICONTROL Schema di lavoro]**: immetti il nome dello schema in cui Adobe Campaign creerà e gestirà i suoi oggetti di lavoro.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno PostgreSQL.](assets/ext-account-postgresql.png)
 
@@ -457,7 +463,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno S
 
    * **[!UICONTROL Schema di lavoro]**: immetti il nome dello schema in cui Adobe Campaign creerà e gestirà i suoi oggetti di lavoro.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno SAP HANA.](assets/ext-account-saphana.png)
 
@@ -493,7 +499,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno S
 
    * **[!UICONTROL Opzioni]**: aggiungi tutte le opzioni di configurazione avanzate che potrebbero essere richieste dal tuo ambiente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Snowflake.](assets/ext-account-snowflake.png)
 
@@ -529,7 +535,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno T
 
    * **[!UICONTROL Opzioni]**: aggiungi tutte le opzioni di configurazione avanzate che potrebbero essere richieste dal tuo ambiente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Teradata.](assets/ext-account-teradata.png)
 
@@ -565,7 +571,7 @@ Nell’interfaccia utente di Adobe Campaign Web, configura l’account esterno V
 
    * **[!UICONTROL Opzioni]**: aggiungi tutte le opzioni di configurazione avanzate che potrebbero essere richieste dal tuo ambiente.
 
-   * **[!UICONTROL Fuso orario]**: selezionare o immettere il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
+   * **[!UICONTROL Fuso orario]**: Select o immetti il fuso orario del server per garantire operazioni precise basate sull&#39;ora.
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno Vertica Analytics.](assets/ext-account-vertica.png)
 

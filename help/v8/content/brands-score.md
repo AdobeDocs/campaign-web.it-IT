@@ -17,16 +17,22 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '547'
 ht-degree: 4%
 ---
 # Valutare i contenuti {#brands-score}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come valutare il contenuto della campagna rispetto alle linee guida per il brand pubblicate utilizzando [!UICONTROL Allineamento marchio], quindi valutare la qualità del contenuto in modo indipendente, in modo da poter verificare che il contenuto dell&#39;e-mail sia allineato al tuo marchio prima che venga completato.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Prima di poter utilizzare Genera contenuto, devi accettare il [contratto utente](https://www.adobe.com/it/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}. Per ulteriori informazioni, contatta il rappresentante Adobe.
+>Prima di poter utilizzare Genera contenuto, devi accettare il [contratto utente](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}. Per ulteriori informazioni, contatta il rappresentante Adobe.
 
 La funzione di revisione dei contenuti fornisce strumenti di valutazione completi per misurare il livello di allineamento delle campagne alle linee guida del brand e mantenere gli standard di qualità dei contenuti in tutte le comunicazioni:
 

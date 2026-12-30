@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 50%
+source-wordcount: '1022'
+ht-degree: 48%
 ---
 # Attività di e-mail, SMS, push e direct mail {#channel}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come preparare le attività di targeting e pianificazione necessarie per le consegne, configurare un&#39;attività di canale ed esplorare un esempio cross-channel che combina la segmentazione del pubblico con le consegne per creare campagne multi-messaggio.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web consente di automatizzare ed eseguire campagne di marketing su e-mail, SMS, direct mail e canali push. Puoi combinare le attività dei canali nell’area del flusso di lavoro per creare flussi di lavoro cross-channel in grado di attivare azioni basate sui dati e sul comportamento della clientela.
 
@@ -91,7 +97,7 @@ Per impostare una consegna nel contesto di un flusso di lavoro, segui i passaggi
 
    ![Schermata che mostra l&#39;attività di consegna in un flusso di lavoro](../assets/delivery-activity-in-wf.png)
 
-   Seleziona il modello dal riquadro a sinistra della configurazione dell’attività del canale. Se il pubblico selezionato in precedenza non è compatibile con il canale, non puoi selezionare un modello. Per risolvere questo problema, aggiorna l’attività **Crea pubblico** per selezionare un pubblico con la mappatura target corretta. Per ulteriori informazioni sulle mappature target, consulta [questa sezione](../../audience/targeting-dimensions.md).
+   Select il modello dal riquadro a sinistra della configurazione dell’attività del canale. Se il pubblico selezionato in precedenza non è compatibile con il canale, non puoi selezionare un modello. Per risolvere questo problema, aggiorna l’attività **Crea pubblico** per selezionare un pubblico con la mappatura target corretta. Per ulteriori informazioni sulle mappature target, consulta [questa sezione](../../audience/targeting-dimensions.md).
 
 1. Fai clic su **Crea consegna**. Definisci le impostazioni e il contenuto del messaggio seguendo la stessa procedura con cui si crea una consegna indipendente. Testare e simulare il contenuto. [Ulteriori informazioni](../../msg/gs-messages.md)
 

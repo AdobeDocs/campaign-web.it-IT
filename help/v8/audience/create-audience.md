@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
-ht-degree: 34%
+source-wordcount: '1053'
+ht-degree: 33%
 ---
 # Creare tipi di pubblico {#create-audiences}
 
@@ -25,6 +25,12 @@ ht-degree: 34%
 >id="acw_audiences_list"
 >title="Tipi di pubblico"
 >abstract="Da questa schermata, puoi accedere all’elenco di tutti i tipi di pubblico a cui è possibile indirizzare i flussi di lavoro e le consegne. Fai clic su **Crea** per creare un nuovo pubblico in un’area di lavoro visiva.<br/><br/>Oltre a iniziare da zero per creare un pubblico semplice, puoi anche perfezionare il pubblico sfruttando le attività del flusso di lavoro. Ad esempio, puoi combinare più tipi di pubblico in un unico pubblico, arricchirlo con attributi esterni o suddividerlo in più tipi di pubblico in base alle regole scelte."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare tipi di pubblico nell&#39;area di lavoro visiva, rivedere le autorizzazioni per i gruppi di operatori personalizzati e creare il tuo primo pubblico con attività del flusso di lavoro, in modo da poter eseguire il targeting dei profili nei flussi di lavoro o nelle consegne.
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]
@@ -118,4 +124,4 @@ Se preferisci non sostituire i risultati del pubblico esistenti, configura le at
 
 Scopri come creare e gestire i tipi di pubblico, come selezionarli per una consegna e come definire gruppi di controllo.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453210?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425861?quality=12)

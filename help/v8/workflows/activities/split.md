@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 72%
+source-wordcount: '1111'
+ht-degree: 70%
 ---
 # Dividi {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 72%
 >id="acw_orchestration_split"
 >title="Attività Dividi"
 >abstract="L’attività **Dividi** consente di segmentare le popolazioni in ingresso in più sottoinsiemi in base a criteri di selezione diversi, ad esempio le regole di filtro o le dimensioni della popolazione."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come segmentare le popolazioni dei flussi di lavoro in ingresso in sottoinsiemi con regole di filtro o limiti di dimensione, configurare le transizioni di output e, facoltativamente, generare un complemento per i record rimanenti in modo da gestire ogni profilo.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Split** è un&#39;attività **Targeting** che segmenta le popolazioni in ingresso in più sottoinsiemi in base a criteri di selezione diversi, ad esempio regole di filtro o dimensioni della popolazione.
 

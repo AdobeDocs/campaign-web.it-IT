@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '265'
 ht-degree: 1%
 ---
 # Riepilogo della consegna{#delivery-summary}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare i risultati dell&#39;invio di e-mail nelle statistiche di consegna, monitorare il coinvolgimento dei destinatari tramite clic e apertura e confrontare lo stato di consegna tra i domini dei destinatari utilizzando il partizionamento del dominio per misurare il successo delle consegne.
+
+>[!ENDSHADEBOX]
 
 Il report **[!UICONTROL Riepilogo consegne]** descrive le informazioni principali relative a un&#39;e-mail o a più e-mail.
 

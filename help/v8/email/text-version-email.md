@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 43%
+source-wordcount: '235'
+ht-degree: 36%
 ---
 # Creare la versione testuale di un’e-mail {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare la sincronizzazione di E-mail e Designer di [!UICONTROL Testo normale] con contenuto HTML, quindi disabilita [!UICONTROL Sincronizza con HTML] per modificare la versione del testo in modo indipendente, che viene utilizzato quando non è possibile visualizzare il contenuto HTML.
+
+>[!ENDSHADEBOX]
 
 Si consiglia di creare una versione testuale del corpo dell’e-mail, che viene utilizzata quando non è possibile visualizzare il contenuto HTML.
 

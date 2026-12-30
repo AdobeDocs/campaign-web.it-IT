@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 10%
+source-wordcount: '846'
+ht-degree: 9%
 ---
 # Configurare i brand {#branding-configure}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare o modificare i brand nell&#39;interfaccia utente Web, definire gli attributi di tracciamento di identità e e-mail e configurare il branding per la messaggistica transazionale e le istanze in tempo reale, in modo da poter gestire le impostazioni del brand a livello centrale.
+
+>[!ENDSHADEBOX]
 
 Gli amministratori tecnici possono creare e gestire più brand direttamente dall’interfaccia utente web. Questo ti consente di definire tutti gli elementi che compongono la tua brand identity, compresi i loghi e anche le impostazioni di tracciamento delle e-mail.
 

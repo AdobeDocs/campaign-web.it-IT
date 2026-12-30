@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '201'
-ht-degree: 33%
+source-wordcount: '234'
+ht-degree: 28%
 ---
 # Introduzione ai rapporti dinamici {#about-dynamic-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere ai rapporti dinamici da campagne o consegne e lavorare con modelli o rapporti personalizzati, per esplorare le prestazioni della campagna utilizzando le dimensioni del profilo e i dati di coinvolgimento delle e-mail.
+
+>[!ENDSHADEBOX]
 
 Reporting dinamico fornisce rapporti completamente personalizzabili e in tempo reale. Consente di accedere ai dati del profilo, abilitando l’analisi demografica per dimensioni di profilo, come genere, città ed età, oltre ai dati funzionali delle campagne e-mail come aperture e clic. L’interfaccia di trascinamento consente di esaminare i dati, determinare le prestazioni delle campagne e-mail rispetto ai segmenti di clienti più importanti e misurare il loro impatto sui destinatari.
 

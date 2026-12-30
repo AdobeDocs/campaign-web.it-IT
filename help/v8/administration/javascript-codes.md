@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 13%
+source-wordcount: '570'
+ht-degree: 12%
 ---
 # Utilizzare i codici JavaScript {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 13%
 >id="acw_javascript_codes_create"
 >title="Creare codice JavaScript"
 >abstract="Definisci uno spazio dei nomi, un nome e un’etichetta per il codice JavaScript, quindi scrivine il contenuto utilizzando le funzioni predefinite disponibili per le condizioni e la formattazione della data. Una volta creati, lo spazio dei nomi e il nome non possono essere modificati."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare i codici JavaScript come funzioni riutilizzabili, creare un codice con il relativo spazio dei nomi e contenuto e caricare librerie e funzioni di riferimento nei flussi di lavoro, in modo da poter riutilizzare la logica tra i flussi di lavoro.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sui codici JavaScript {#about}
 

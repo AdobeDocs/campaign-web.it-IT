@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 64%
+source-wordcount: '489'
+ht-degree: 60%
 ---
 # Monitorare i registri di consegna {#delivery-logs}
 
@@ -22,6 +22,12 @@ ht-degree: 64%
 >id="acw_deliveries_email_preparation_logs"
 >title="Registri di consegna"
 >abstract="I registri di consegna mostrano i dettagli dell’invio. Mostrano i dettagli dell’invio, quale target è stato escluso e perché, nonché le informazioni di tracciamento come aperture e clic."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere ai registri di consegna, alle esclusioni e alle relative cause, nonché agli URL tracciati e ai dati di tracciamento dal dashboard di consegna per verificare avvisi, errori e stati dopo l&#39;invio.
+
+>[!ENDSHADEBOX]
 
 Dopo aver preparato la consegna e aver fatto clic sul pulsante **Invia**, sfoglia i registri di consegna per verificare gli avvisi, gli errori, lo stato, le esclusioni e i dati di tracciamento. Questi registri sono accessibili direttamente dalla dashboard dei messaggi. Mostrano i dettagli dell’invio, quale target è stato escluso e perché, nonché le informazioni di tracciamento come aperture e clic.
 
@@ -50,13 +56,13 @@ Vengono elencati tutti i passaggi, le avvertenze e gli errori di convalida. Le i
 * L’icona gialla indica un errore di elaborazione non critico.
 * L’icona rossa indica un errore critico che impedisce l’invio della consegna. Affinché la consegna possa essere inviata, è necessario correggere gli errori critici.
 
-Scheda Registri ![&#x200B; con passaggi di convalida, avvisi ed errori con icone colorate che indicano i tipi di messaggi.](assets/logs.png){zoomable="yes"}
+Scheda Registri ![ con passaggi di convalida, avvisi ed errori con icone colorate che indicano i tipi di messaggi.](assets/logs.png){zoomable="yes"}
 
 ## Consegne {#deliveries-tab}
 
 La scheda **Registri di invio** offre una cronologia di ogni occorrenza della consegna. L’elenco dei messaggi inviati e i relativi stati sono archiviati qui. Consente di visualizzare lo stato di consegna per ciascun destinatario.
 
-Scheda Consegne ![&#x200B; con la cronologia dei messaggi inviati e i relativi stati.](assets/logs2.png){zoomable="yes"}
+Scheda Consegne ![ con la cronologia dei messaggi inviati e i relativi stati.](assets/logs2.png){zoomable="yes"}
 
 ## Esclusioni {#exclusion-tab}
 

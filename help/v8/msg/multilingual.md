@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 001cd7b1e4d95122acbec01234630963ce58bfeb
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
+source-wordcount: '1551'
 ht-degree: 6%
 ---
 # Configurare una consegna multilingue {#multilingual-delivery}
@@ -26,6 +26,12 @@ ht-degree: 6%
 >id="acw_multilingual_file_upload"
 >title="Importare varianti di lingua"
 >abstract="Utilizza questa finestra di dialogo per aggiungere una variante di lingua importando un file CSV. Il file compila automaticamente tutti i campi disponibili per la lingua selezionata. Puoi trascinare il file o sceglierlo dal computer prima di confermare."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aggiungere varianti di lingua, definire contenuti per ognuna di esse, gestire le varianti e importarle dal file CSV per le notifiche push, in modo da poter inviare messaggi nella lingua preferita di ciascun profilo.
+
+>[!ENDSHADEBOX]
 
 Nell’interfaccia utente web di Campaign, puoi impostare le consegne come multilingue, che consente di inviare messaggi in base alla lingua preferita di un profilo. Se non è definita alcuna preferenza o se nessuna variante corrisponde alla lingua del profilo, il messaggio viene inviato nella lingua predefinita.
 
@@ -167,7 +173,7 @@ Per importare varianti di lingua da un file CSV, effettua le seguenti operazioni
 
    ![Schermata che mostra il pulsante Aggiungi lingua nell&#39;editor dei contenuti delle notifiche push](assets/multilingual-csv.png){zoomable="yes"}
 
-1. Seleziona il file CSV trascinandolo e rilasciandolo nell’area di caricamento, oppure fai clic su per sfogliare il computer.
+1. Trascina e rilascia il file CSV per Select nell’area di caricamento, oppure fai clic su per sfogliare il computer.
 
    Il sistema convalida il formato e il contenuto del file. Se la convalida non riesce, i messaggi di errore indicano quali colonne o dati non sono corretti. Risolvi i problemi nel file CSV e carica di nuovo. Consulta questa [sezione](#csv-troubleshooting).
 

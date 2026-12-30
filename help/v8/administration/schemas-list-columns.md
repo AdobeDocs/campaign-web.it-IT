@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '247'
-ht-degree: 26%
+source-wordcount: '283'
+ht-degree: 22%
 ---
 # Configurare le colonne di un elenco {#list-columns}
 
@@ -22,6 +22,12 @@ ht-degree: 26%
 >abstract="Configura le colonne da visualizzare per impostazione predefinita nelle viste elenco. Ogni colonna presenta la propria etichetta e l’attributo corrispondente. Aggiungi filtri personalizzati per visualizzare i campi del filtro di accesso rapido nel riquadro dei filtri della vista a elenco."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-custom-filters.html?lang=it" text="Aggiungere filtri personalizzati"
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aprire una definizione di schermata di schema modificabile, selezionare gli attributi visualizzati come colonne di elenco predefinite e controllare il risultato nell&#39;elenco dei profili, in modo che gli utenti possano visualizzare i dati più importanti.
+
+>[!ENDSHADEBOX]
+
 La sezione **[!UICONTROL Configurazione dell&#39;elenco di inventario]** consente di configurare le colonne da visualizzare per impostazione predefinita nelle visualizzazioni elenco. Ogni colonna presenta la propria etichetta e l’attributo corrispondente.
 
 Per ulteriori informazioni sulla schermata di definizione dello schermo e su come accedervi, fare riferimento alla sezione [Accedere alla definizione dello schermo](schemas-browse-access.md#screen-def).
@@ -30,13 +36,13 @@ Per aggiungere nuove colonne all&#39;elenco predefinito:
 
 1. Accedi al menu **[!UICONTROL Schemi]** e individua gli schemi modificabili utilizzando i filtri.
 
-1. Selezionare il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
+1. Select il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
 
 1. Fai clic sull’icona con i puntini di sospensione (tre punti).
-1. Scegliere **[!UICONTROL Seleziona colonne]**.
+1. Scegliere **[!UICONTROL Colonne Select]**.
    ![Configurazione colonne elenco](assets/schemas-list-columns2.png)
 
-1. Seleziona gli attributi da visualizzare nelle viste a elenco e conferma.
+1. Select gli attributi che desideri visualizzare nelle viste elenco e confermare.
 
    ![Configurazione colonne elenco](assets/schemas-list-columns.png)
 

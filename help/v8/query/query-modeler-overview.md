@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 21%
+source-wordcount: '936'
+ht-degree: 20%
 ---
 # Utilizzo del query modeler {#segment-builder}
 
@@ -32,6 +32,12 @@ ht-degree: 21%
 >id="acw_deliveries_refine_target"
 >title="Perfezionare la destinazione"
 >abstract="Questi regole possono essere modificate solo nella console client."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come trovare Adobe Campaign Web Query Modeler, creare regole di filtro nell&#39;area di lavoro centrale e rivedere le informazioni sulle query nel riquadro [!UICONTROL Proprietà regola], in modo da filtrare il database in base a vari criteri.
+
+>[!ENDSHADEBOX]
 
 L’interfaccia utente web di Adobe Campaign dispone di un modellatore di query che semplifica il processo di filtraggio del database in base a vari criteri. Garantisce la piena compatibilità con le query create nella console client, semplificando la transizione all’interfaccia utente web.
 
@@ -83,7 +89,7 @@ Nell’area di lavoro centrale di Query Modeler puoi aggiungere e combinare i di
 
 La barra degli strumenti situata nell’angolo inferiore destro dell’area di lavoro offre opzioni per manipolare facilmente i componenti della query e navigare nell’area di lavoro:
 
-* **Modalità di selezione multipla**: selezionare più componenti filtro per copiarli e incollarli nel percorso desiderato.
+* **Modalità di selezione multipla**: Select più componenti di filtro per copiarli e incollarli nel percorso desiderato.
 * **Ruota**: cambia l&#39;area di lavoro verticalmente.
 * **Adatta allo schermo**: adatta il livello di zoom dell&#39;area di lavoro allo schermo.
 * **Zoom indietro** / **Zoom avanti**: Zoom indietro o indietro nell&#39;area di lavoro.

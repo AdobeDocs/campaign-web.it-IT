@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 50%
+source-wordcount: '566'
+ht-degree: 46%
 ---
 # Creazione del pubblico {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 50%
 >id="acw_orchestration_build_audience"
 >title="Attività Crea pubblico"
 >abstract="L’attività **Creazione del pubblico** consente di definire il pubblico che sarà inserito nel flusso di lavoro. Quando si inviano messaggi nel contesto di un flusso di lavoro, il pubblico del messaggio non è definito nell’attività del canale, ma nell’attività **Creazione del pubblico**."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come definire la popolazione che entra nel flusso di lavoro con Genera pubblico, scegli un pubblico esistente o una selezione basata su query e rivedi esempi che combinano i tipi di pubblico con le consegne del canale per raggiungere i profili giusti.
+
+>[!ENDSHADEBOX]
 
 L’attività **Crea pubblico** è un’attività di **targeting**. Questa attività consente di definire il pubblico che sarà inserito nel flusso di lavoro. Quando si inviano messaggi nel contesto di un flusso di lavoro, il pubblico del messaggio non è definito nell’attività del canale, ma nell’attività **Creazione del pubblico**.
 

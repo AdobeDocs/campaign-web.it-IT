@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '485'
+ht-degree: 4%
 ---
 # Aggiungere un elenco modificabile allo schema dell’offerta {#offer-editable-list}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere un campo di collegamento per la raccolta allo schema [!DNL nms:offer], configurarne l&#39;elenco modificabile e utilizzarlo in un&#39;offerta, in modo da poter gestire i record correlati direttamente dalla schermata dei dettagli dell&#39;offerta.
+
+>[!ENDSHADEBOX]
 
 Quando [estendi lo  [!DNL nms:offer] schema](../administration/schemas.md) con un collegamento di raccolta personalizzato, ad esempio un set di segmenti collegati a un&#39;offerta, puoi esporla come elenco modificabile direttamente nella sezione **[!UICONTROL Opzioni personalizzate]** dell&#39;offerta. Invece di gestire i record correlati tramite una schermata separata, la raccolta viene riprodotta come elenco nei dettagli dell’offerta e puoi creare nuovi record correlati in linea tramite una finestra di dialogo dedicata.
 
@@ -35,7 +41,7 @@ Quando [estendi lo  [!DNL nms:offer] schema](../administration/schemas.md) con u
 
    ![Schermata che mostra il pulsante di definizione dello schermo.](assets/offers-editable-list.png){zoomable="yes"}
 
-1. Nella sezione **[!UICONTROL Configurazione schermata dettagli]**, fai clic sull&#39;icona dei puntini di sospensione sopra la tabella **[!UICONTROL Elenco di campi personalizzati]** e scegli **[!UICONTROL Seleziona attributi]**. [Ulteriori informazioni](../administration/schemas-custom-fields.md).
+1. Nella sezione **[!UICONTROL Configurazione schermata dettagli]**, fai clic sull&#39;icona dei puntini di sospensione sopra la tabella **[!UICONTROL Elenco di campi personalizzati]** e scegli **[!UICONTROL Attributi Select]**. [Ulteriori informazioni](../administration/schemas-custom-fields.md).
 
    ![Schermata che mostra il pulsante di definizione dello schermo.](assets/offers-editable-list-0.png){zoomable="yes"}
 
@@ -61,7 +67,7 @@ Quando [estendi lo  [!DNL nms:offer] schema](../administration/schemas.md) con u
 
    ![Schermata che mostra la schermata dell&#39;edizione.](assets/offers-editable-list-4.png){zoomable="yes"}
 
-1. Nella scheda **[!UICONTROL Configurazione schermo]**, fare clic su **[!UICONTROL Seleziona attributi]** e selezionare gli attributi da utilizzare quando si aggiunge un nuovo elemento all&#39;elenco, ad esempio un nome di segmento e un campo personalizzato.
+1. Nella scheda **[!UICONTROL Configurazione schermo]**, fare clic su **[!UICONTROL Attributi Select]** e selezionare gli attributi da utilizzare quando si aggiunge un nuovo elemento all&#39;elenco, ad esempio un nome di segmento e un campo personalizzato.
 
    ![Schermata che mostra la scheda di configurazione dello schermo della finestra di dialogo delle impostazioni del collegamento della raccolta.](assets/offers-editable-list-5.png){zoomable="yes"}
 

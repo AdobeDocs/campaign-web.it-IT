@@ -30,9 +30,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
+source-wordcount: '1481'
 ht-degree: 10%
 ---
 # Come utilizzare una pagina di destinazione {#lp-use-cases}
@@ -48,6 +48,12 @@ ht-degree: 10%
 >abstract="Durante la creazione di una pagina di destinazione, quattro modelli predefiniti consentono di implementare diversi casi d’uso: aggiungere o aggiornare un profilo al database di Campaign, iscrivere i clienti a un servizio, annullare l’iscrizione a un servizio o negare il consenso agli utenti."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=it#create-landing-page" text="Creare una pagina di destinazione"
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare i modelli di pagina di destinazione nell&#39;interfaccia [!DNL Adobe Campaign Web] per acquisire o aggiornare i profili, invitare i clienti ad abbonarsi ai servizi e gestire l&#39;annullamento dell&#39;abbonamento, seguendo gli stessi passaggi principali per ogni caso d&#39;uso.
+
+>[!ENDSHADEBOX]
+
 Per utilizzare correttamente la pagina di destinazione, fai riferimento a essa come collegamento in un messaggio utilizzando l’opzione dedicata. Non puoi copiare e incollare il collegamento visualizzato nel dashboard di consegna pubblicato direttamente nelle consegne o in una pagina web. Utilizza invece la funzionalità **Simula contenuto** per verificarlo.
 
 Nell&#39;interfaccia [!DNL Adobe Campaign Web], quattro modelli predefiniti consentono di implementare diversi casi d&#39;uso. Tuttavia, le fasi principali rimangono le stesse e sono descritte di seguito.
@@ -60,7 +66,7 @@ Nell&#39;interfaccia [!DNL Adobe Campaign Web], quattro modelli predefiniti cons
 
 1. In base al tuo caso, seleziona la pagina **[!UICONTROL Acquisizione]**, **[!UICONTROL Abbonamento]**, **[!UICONTROL Annullamento dell&#39;abbonamento]** o **[!UICONTROL Inserisco nell&#39;elenco Bloccati di]**.
 
-1. Viene visualizzato il contenuto della pagina. Seleziona la parte corrispondente al modulo della pagina di destinazione.
+1. Viene visualizzato il contenuto della pagina. Select la parte corrispondente al modulo della pagina di destinazione.
 
    ![Schermata che mostra l&#39;interfaccia del modulo della pagina di destinazione.](assets/lp-uc-form.png){zoomable="yes"}
 
@@ -81,7 +87,7 @@ Nell&#39;interfaccia [!DNL Adobe Campaign Web], quattro modelli predefiniti cons
 
 1. Crea una consegna [e-mail](../email/create-email.md) per indirizzare il traffico alla pagina di destinazione.
 
-1. [Inserisci un collegamento](../email/message-tracking.md#insert-links) nel contenuto del messaggio. Seleziona **[!UICONTROL Pagina di destinazione]** come **[!UICONTROL Tipo di collegamento]** e scegli la pagina di destinazione creata.
+1. [Inserisci un collegamento](../email/message-tracking.md#insert-links) nel contenuto del messaggio. Select **[!UICONTROL Pagina di destinazione]** come **[!UICONTROL Tipo di collegamento]** e scegliere la pagina di destinazione creata.
 
    ![Schermata che mostra l&#39;interfaccia di inserimento del collegamento e-mail.](assets/lp-uc-email-link.png){zoomable="yes"}
 
@@ -104,7 +110,7 @@ Il primo modello consente di aggiungere o aggiornare un profilo al database di C
 
 1. Nelle proprietà della pagina di destinazione, seleziona l&#39;opzione **[!UICONTROL Precompila con i dati a cui si fa riferimento nel modulo]** per precaricare eventuali informazioni esistenti dal profilo ed evitare di creare duplicati.
 
-1. Seleziona la pagina **[!UICONTROL Acquisizione]** per modificarne il contenuto.
+1. Select la pagina **[!UICONTROL Acquisizione]** per modificarne il contenuto.
 
 1. Modifica i campi di testo in base alle esigenze, in base alle informazioni che desideri raccogliere sui profili.
 
@@ -143,15 +149,15 @@ Uno dei casi d&#39;uso più comuni consiste nell&#39;invitare i clienti a [abbon
 
 1. Crea un servizio di abbonamento, che memorizzerà gli utenti registrati per il tuo evento. [Scopri come creare un servizio](../audience/manage-services.md)
 
-1. Seleziona il modello creato come e-mail di conferma che gli utenti riceveranno al momento dell’abbonamento.
+1. Select il modello creato come e-mail di conferma che gli utenti riceveranno al momento dell’abbonamento.
 
    ![Schermata che mostra l&#39;interfaccia del servizio di sottoscrizione.](assets/lp-uc-subscription-service.png){zoomable="yes"}
 
-1. [Crea una pagina di destinazione](create-lp.md#create-landing-page) per consentire ai destinatari di registrarsi all&#39;evento. Selezionare il modello **[!UICONTROL Sottoscrizione]**.
+1. [Crea una pagina di destinazione](create-lp.md#create-landing-page) per consentire ai destinatari di registrarsi all&#39;evento. Select il modello **[!UICONTROL Sottoscrizione]**.
 
-1. Selezionare la pagina **[!UICONTROL Sottoscrizione]** per modificarne il contenuto.
+1. Select la pagina **[!UICONTROL Sottoscrizione]** per modificarne il contenuto.
 
-1. Viene visualizzato il contenuto della pagina. Selezionare la parte corrispondente al modulo della pagina di destinazione ed espandere la sezione **[!UICONTROL Casella di controllo 1]**.
+1. Viene visualizzato il contenuto della pagina. Select la parte corrispondente al modulo della pagina di destinazione ed espandi la sezione **[!UICONTROL Casella di controllo 1]**.
 
 1. Nel campo **[!UICONTROL Abbonamenti e servizi]**, seleziona il servizio creato per l&#39;evento. Lascia abilitata l&#39;opzione **[!UICONTROL Sottoscrivi se selezionata]**.
 
@@ -178,17 +184,17 @@ Puoi consentire ai clienti di annullare l’abbonamento a un servizio utilizzand
 
 1. Nel [servizio di abbonamento](../audience/manage-services.md), seleziona il modello creato come e-mail di conferma che gli utenti riceveranno al momento dell&#39;annullamento dell&#39;abbonamento.
 
-1. [Crea una pagina di destinazione](create-lp.md#create-landing-page). Selezionare il modello **[!UICONTROL Annulla sottoscrizione]**.
+1. [Crea una pagina di destinazione](create-lp.md#create-landing-page). Select il modello **[!UICONTROL Annulla sottoscrizione]**.
 
-1. Selezionare la pagina **[!UICONTROL Annulla sottoscrizione]** per modificarne il contenuto.
+1. Select la pagina **[!UICONTROL Annulla sottoscrizione]** per modificarne il contenuto.
 
-1. Viene visualizzato il contenuto della pagina. Seleziona la parte corrispondente al modulo della pagina di destinazione.
+1. Viene visualizzato il contenuto della pagina. Select la parte corrispondente al modulo della pagina di destinazione.
 
 1. Aggiungi una sezione **[!UICONTROL Checkbox]**, seleziona il servizio e, se selezionata, seleziona l&#39;opzione **[!UICONTROL Annulla iscrizione]**.
 
    ![Schermata che mostra l&#39;interfaccia della casella di controllo per l&#39;annullamento dell&#39;abbonamento.](assets/lp-uc-unsubscription-checkbox-1.png){zoomable="yes"}
 
-1. Espandi la sezione **[!UICONTROL Call to action]** e seleziona l&#39;opzione **[!UICONTROL Aggiornamenti aggiuntivi]**. Seleziona il servizio e seleziona l&#39;opzione **[!UICONTROL Rinuncia]**.
+1. Espandi la sezione **[!UICONTROL Call to action]** e seleziona l&#39;opzione **[!UICONTROL Aggiornamenti aggiuntivi]**. Select il servizio e seleziona l&#39;opzione **[!UICONTROL Rinuncia]**.
 
    ![Schermata che mostra l&#39;interfaccia di call-to-action per l&#39;annullamento dell&#39;abbonamento.](assets/lp-uc-unsubscription-call-to-action.png){zoomable="yes"}
 
@@ -204,11 +210,11 @@ Una volta ricevuta l’e-mail, se i destinatari fanno clic sul collegamento alla
 
 Come requisito legale, è necessario dare ai destinatari la possibilità di annullare l’abbonamento alla ricezione di comunicazioni da un marchio. Pertanto, devi sempre includere un **collegamento per annullare l&#39;iscrizione** in ogni e-mail inviata ai destinatari. Facendo clic su questo collegamento, i destinatari verranno indirizzati a una pagina di destinazione contenente un pulsante per confermare la rinuncia.
 
-Puoi impostare una pagina di destinazione di **[!UICONTROL 1&rbrace; che consentirà agli utenti di rinunciare a tutte le consegne.]**
+Puoi impostare una pagina di destinazione di **[!UICONTROL 1} che consentirà agli utenti di rinunciare a tutte le consegne.]**
 
-1. Quando [crei la pagina di destinazione](create-lp.md#create-landing-page), seleziona il modello **&#x200B;**.
+1. Quando [crei la pagina di destinazione](create-lp.md#create-landing-page), seleziona il modello ****.
 
-1. Selezionare la pagina **[!UICONTROL Inserisce nell&#39;elenco Bloccati]** per modificarne il contenuto.
+1. Select Inserisce nell&#39;elenco Bloccati la pagina **** per modificarne il contenuto.
 
 1. Espandi la sezione **[!UICONTROL Call to action]** e seleziona l&#39;opzione **[!UICONTROL Aggiornamenti aggiuntivi]**.
 

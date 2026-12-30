@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '469'
 ht-degree: 4%
 ---
 # Utilizzare un gruppo trappola {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare i gruppi di trap che aggiungono destinatari al di fuori dei tuoi criteri di targeting, interpretano il loro comportamento di reporting e includono profili di test in una consegna per selezione o condizione, per verificare la distribuzione e proteggere la mailing list.
+
+>[!ENDSHADEBOX]
 
 Un **[!UICONTROL gruppo trap]** (noto anche come **[!UICONTROL elenco seed]**) viene utilizzato per includere indirizzi specifici nelle consegne per monitorare e verificare il processo di distribuzione eseguendo il targeting di profili che non corrispondono ai criteri di destinazione definiti. In questo modo, i destinatari che non rientrano nell’ambito di consegna possono ricevere la consegna, come qualsiasi altro destinatario.
 
@@ -54,15 +60,15 @@ Per impostare un **[!UICONTROL gruppo di trap]**, vai alle impostazioni **[!UICO
 
 ### Selezionare i profili di test {#select-test-profiles}
 
-Quando scegli **Seleziona profili di test**, utilizza il pulsante **Aggiungi profili di test** come illustrato di seguito:
+Quando scegli **Profili di test di Select**, utilizza il pulsante **Aggiungi profili di test** come illustrato di seguito:
 
 [Schermata del pulsante Aggiungi profilo di test](assets/trap-no-test-profile.png){zoomable="yes"}
 
-Quando fai clic sul pulsante, puoi accedere ai profili di test da aggiungere al **[!UICONTROL gruppo di trap]**. Seleziona quelli che desideri utilizzare.
+Quando fai clic sul pulsante, puoi accedere ai profili di test da aggiungere al **[!UICONTROL gruppo di trap]**. Select quelli che desideri utilizzare.
 
 Puoi anche creare nuovi profili di test. [Ulteriori informazioni](#create-seed)
 
-[Schermata dell’interfaccia per la selezione dei profili di test](assets/trap-select-test-profiles.png){zoomable="yes"}
+[schermata dell’interfaccia dei profili di test di Select](assets/trap-select-test-profiles.png){zoomable="yes"}
 
 Dopo aver confermato i profili di test, verifica che il numero corretto sia visualizzato in **[!UICONTROL Gruppo di trap]**.
 

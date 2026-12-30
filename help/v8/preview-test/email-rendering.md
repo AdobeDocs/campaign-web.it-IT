@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
-ht-degree: 32%
+source-wordcount: '282'
+ht-degree: 28%
 ---
 # Testare il rendering delle e-mail {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come soddisfare i prerequisiti per il rendering di e-mail in [!DNL Adobe Campaign], connetti il tuo account Litmus ed esegui test che mostrano anteprime su client desktop, mobili e basati su Web, in modo che il messaggio venga visualizzato in modo ottimale per i destinatari.
+
+>[!ENDSHADEBOX]
 
 Prima di inviare l’e-mail, assicurati che il messaggio venga visualizzato in modo ottimale per i destinatari in vari client e dispositivi web.
 
@@ -32,7 +38,7 @@ Per ottenere questo risultato, utilizza il tuo account **Litmus** in [!DNL Adobe
 Per accedere alle funzionalità di rendering di e-mail, completa i seguenti prerequisiti:
 
 * Avere un account Litmus.
-* Seleziona profili e/o profili di test. Scopri come in [questa sezione](preview-content.md).
+* Profili Select e/o profili di test. Scopri come in [questa sezione](preview-content.md).
 
 Quindi, segui i passaggi indicati di seguito.
 

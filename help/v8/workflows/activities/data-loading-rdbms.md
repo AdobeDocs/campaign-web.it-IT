@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 16%
+source-wordcount: '808'
+ht-degree: 15%
 ---
 # Caricamento dati (RDBMS) {#data-loading-rdbms}
 
@@ -25,10 +25,16 @@ ht-degree: 16%
 >title="Attività di caricamento dati (RDBMS)"
 >abstract="L’attività **Caricamento dati (RDBMS)** è un’attività **Gestione dati**. Utilizza questa attività per caricare i dati nel flusso di lavoro direttamente da un database relazionale esterno. I dati estratti sono disponibili in tutto il flusso di lavoro e possono essere utilizzati per il targeting, l’arricchimento o un’ulteriore elaborazione dei dati."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere dove memorizzare i dati caricati esternamente, configurare l&#39;accesso al database relazionale di origine e selezionare le colonne della tabella da raccogliere, in modo da poter inserire dati esterni nel flusso di lavoro.
+
+>[!ENDSHADEBOX]
+
 L’attività **Caricamento dati (RDBMS)** è un’attività **Gestione dati**. Utilizza questa attività per caricare i dati nel flusso di lavoro direttamente da un database relazionale esterno. I dati estratti sono disponibili in tutto il flusso di lavoro e possono essere utilizzati per il targeting, l’arricchimento o un’ulteriore elaborazione dei dati.
 
 <!--
-This activity relies on the [Federated Data Access (FDA)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/fda.html?lang=it){target="_blank"} option, which lets Adobe Campaign process information stored in one or more external databases without changing the structure of the Adobe Campaign data.
+This activity relies on the [Federated Data Access (FDA)](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/fda.html){target="_blank"} option, which lets Adobe Campaign process information stored in one or more external databases without changing the structure of the Adobe Campaign data.
 -->
 
 >[!NOTE]
@@ -65,7 +71,7 @@ Questa opzione è selezionata per impostazione predefinita. Ti consente di memor
 Questa opzione consente di memorizzare i dati caricati in un account esterno.
 
 1. Fare clic sul pulsante situato sul lato destro del campo **[!UICONTROL Origine dati]**.
-1. Seleziona l’account da utilizzare.
+1. Select l’account da utilizzare.
 
    ![Attività di caricamento dati (RDBMS)](../assets/workflow-data-loading-rdbms2bis.png)
 
@@ -127,7 +133,7 @@ Una volta impostata la tabella, la sezione **[!UICONTROL Informazioni raccolte]*
 In the **[!UICONTROL Select attribute]** dialog, scoped to the schema of the selected table, pick an attribute and confirm. [Learn how to select attributes and add them to favorites](../../get-started/attributes.md)
 -->
 
-1. Seleziona un attributo e conferma. L&#39;attributo viene aggiunto come riga con un campo **[!UICONTROL Column]** e un campo **[!UICONTROL Label]** modificabile. Utilizza l’icona Elimina per rimuoverla.
+1. Select un attributo e conferma. L&#39;attributo viene aggiunto come riga con un campo **[!UICONTROL Column]** e un campo **[!UICONTROL Label]** modificabile. Utilizza l’icona Elimina per rimuoverla.
 
    ![Attività di caricamento dati (RDBMS)](../assets/workflow-data-loading-rdbms10.png)
 

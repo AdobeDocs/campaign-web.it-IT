@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 57%
+source-wordcount: '718'
+ht-degree: 54%
 ---
 # Creare il contenuto dell’e-mail da zero {#create-email-content}
 
@@ -61,6 +61,12 @@ ht-degree: 57%
 >title="Definizione delle colonne nei modelli"
 >abstract="E-mail Designer consente di definire facilmente il layout del modello definendone la struttura a colonne."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un layout e-mail con strutture di trascinamento nel Designer e-mail, personalizzarne i componenti di contenuto e aggiungere campi di personalizzazione, in modo da poter progettare il corpo del messaggio e-mail da zero e visualizzare in anteprima il risultato.
+
+>[!ENDSHADEBOX]
+
 E-mail Designer consente di definire facilmente la struttura delle e-mail. Aggiungendo e spostando elementi strutturali con semplici azioni di trascinamento della selezione, puoi progettare il corpo dell’e-mail in pochi secondi.
 
 ➡️ [Guarda un video su questa funzione](#video)
@@ -81,7 +87,7 @@ Per iniziare a creare il contenuto delle e-mail, segui i passaggi indicati di se
 
    ![Schermata che mostra il riquadro dei componenti struttura in E-mail Designer.](assets/email_designer_structure_components.png){zoomable="yes"}
 
-1. Seleziona il componente **[!UICONTROL n:n column]** per definire il numero di colonne desiderato (tra 3 e 10). Definite la larghezza di ciascuna colonna spostando le frecce nella parte inferiore di ciascuna colonna.
+1. Select il componente **[!UICONTROL n:n column]** per definire il numero di colonne desiderato (tra 3 e 10). Definite la larghezza di ciascuna colonna spostando le frecce nella parte inferiore di ciascuna colonna.
 
    >[!NOTE]
    >
@@ -121,4 +127,4 @@ Per iniziare a creare il contenuto delle e-mail, segui i passaggi indicati di se
 
 Scopri come navigare in E-mail Designer. Scopri come strutturare e progettare un’e-mail da zero, personalizzarla e testarla.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453573/?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425867/?quality=12)

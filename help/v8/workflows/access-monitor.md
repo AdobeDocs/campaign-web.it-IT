@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 37%
+source-wordcount: '398'
+ht-degree: 33%
 ---
 # Accedere e gestire i flussi di lavoro {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 37%
 >id="acw_targeting_workflow_list"
 >title="Flussi di lavoro"
 >abstract="In questa schermata, puoi accedere all’elenco completo dei flussi di lavoro autonomi e della campagna, controllarne lo stato, le date dell’ultima/successiva esecuzione e creare un nuovo flusso di lavoro. Passa alla scheda “Modelli” per accedere ai modelli di flusso di lavoro disponibili."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come sfogliare i flussi di lavoro autonomi e dei flussi di lavoro delle campagne dal menu Flussi di lavoro, rivederne gli stati di esecuzione e aprire i modelli di flusso di lavoro dalla scheda Modelli per trovare rapidamente ciò di cui hai bisogno.
+
+>[!ENDSHADEBOX]
 
 Il menu **[!UICONTROL Flussi di lavoro]** consente di accedere all&#39;elenco completo dei flussi di lavoro. Questo elenco include sia **flussi di lavoro autonomi**, creati da questa schermata, sia **flussi di lavoro campagne**, creati all&#39;interno di una campagna.
 

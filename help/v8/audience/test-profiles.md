@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 15%
+source-wordcount: '682'
+ht-degree: 14%
 ---
 # Creare e gestire profili di test {#create-test-profiles}
 
@@ -54,11 +54,17 @@ ht-degree: 15%
 >title="Creare profili di test"
 >abstract="I profili di test sono destinatari aggiuntivi che ti consentono di visualizzare in anteprima e testare la personalizzazione e il rendering prima di inviare i messaggi. Puoi selezionare un profilo di test quando visualizzi l’anteprima del contenuto di un messaggio e inviare bozze ai profili di test per controllare e convalidare il contenuto e le impostazioni del messaggio."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere e gestire i profili di test, creare profili con informazioni di contatto controllate e utilizzarli per visualizzare in anteprima la personalizzazione e ricevere bozze, in modo da poter convalidare i messaggi prima di inviarli al tuo pubblico.
+
+>[!ENDSHADEBOX]
+
 I profili di test vengono utilizzati per inviare bozze e convalidare il contenuto e le impostazioni del messaggio. Questi profili sono destinatari aggiuntivi che ti consentono di visualizzare in anteprima e testare la personalizzazione e il rendering prima di inviare i messaggi. Puoi selezionare un profilo di test durante l’anteprima di un messaggio e inviare bozze ai profili di test per controllare e convalidare il contenuto e le impostazioni del messaggio.
 
 ➡️ [Guarda un video su questa funzione](#video)
 
-<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=it){target="_blank"}.-->
+<!--Learn more about test profiles in the [Campaign v8 (client console) documentation](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}.-->
 
 I passaggi per inviare bozze ai profili di test sono descritti in [questa sezione](../preview-test/test-deliveries.md#test-profiles).
 
@@ -147,4 +153,4 @@ Il profilo di test appena creato è ora pronto per essere utilizzato per inviare
 
 Scopri come creare e gestire i profili di test utilizzando l’interfaccia utente web di Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3442903?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3442844?quality=12)

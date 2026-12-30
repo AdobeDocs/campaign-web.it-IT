@@ -7,12 +7,18 @@ TQID: https://experienceleague.adobe.com/s8cjbxjs-71srb0hufQBlBgqJhUxBHFSHhBsxID
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 73553f19c6e88256f0e9f38479bdfc292a3221f8
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3041'
-ht-degree: 31%
+source-wordcount: '3080'
+ht-degree: 30%
 ---
 # Creare la prima query {#build-query}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come controllare le distribuzioni dei valori dei campi nel modellatore di query, aggiungere componenti di filtro utilizzando condizioni personalizzate, tipi di pubblico o filtri predefiniti e ridisporre i componenti nell&#39;area di lavoro in modo da poter perfezionare la query e convalidarla.
+
+>[!ENDSHADEBOX]
 
 Per iniziare a creare una query, accedi al query modeler dalla posizione desiderata, a seconda dell’azione da eseguire. Il modellatore di query si apre con un’area di lavoro vuota. Fai clic sul pulsante **+** per configurare il primo nodo della query.
 
@@ -23,7 +29,7 @@ Per iniziare a creare una query, accedi al query modeler dalla posizione desider
 
 Puoi aggiungere due tipi di elementi:
 
-* **I componenti filtro** (condizione personalizzata, Seleziona pubblico, filtro predefinito) ti consentono di creare regole personalizzate, selezionare un pubblico o utilizzare un filtro predefinito per perfezionare la query. Vengono aggiunte all’inizio della query e nelle transizioni punteggiate. [Scopri come utilizzare i componenti per il filtro](#filtering)
+* **I componenti filtro** (condizione personalizzata, pubblico Select, filtro predefinito) ti consentono di creare regole personalizzate, selezionare un pubblico o utilizzare un filtro predefinito per perfezionare la query. Vengono aggiunte all’inizio della query e nelle transizioni punteggiate. [Scopri come utilizzare i componenti per il filtro](#filtering)
 
   Esempio: *Destinatari abbonati alla newsletter &quot;Sport&quot;*, *Destinatari residenti a New York*, *Destinatari residenti a San Francisco*
 
@@ -71,7 +77,7 @@ Per accedere a questa opzione, nella query fai clic sul pulsante di selezione de
 >
 >* Per i campi con molti valori, vengono visualizzati solo i primi venti valori. In questi casi, un avviso di notifica **[!UICONTROL Carico parziale]** ti avvisa.
 >* L&#39;opzione **[!UICONTROL Distribuzione dei valori]** è accessibile in ogni selettore di attributi. [Scopri come selezionare gli attributi](../get-started/attributes.md)
->* Puoi aggiungere condizioni ai risultati utilizzando **[ !Afiltri avanzati]**. [Ulteriori informazioni](../get-started/work-with-folders.md#filter-values).
+>* Puoi aggiungere condizioni ai risultati utilizzando **[!Afiltri avanzati]**. [Ulteriori informazioni](../get-started/work-with-folders.md#filter-values).
 
 ## Aggiungere i componenti per il filtro {#filtering}
 
@@ -187,13 +193,13 @@ Di seguito è riportato un esempio di query in cui è stato selezionato direttam
 
 Per un collegamento **1-N**, è possibile definire le condizioni in due modi:
 
-* **Selezionare la raccolta stessa**, ad esempio **Acquisti**. Viene creata una condizione **[!UICONTROL exists, ad esempio]**, in cui è possibile aggiungere condizioni secondarie.
+* **Select la raccolta stessa**, ad esempio **Acquisti**. Viene creata una condizione **[!UICONTROL exists, ad esempio]**, in cui è possibile aggiungere condizioni secondarie.
 
   +++Esempio di query
 
   In questo caso, la query è destinata a destinatari che hanno effettuato acquisti relativi al prodotto BrewMaster, per più di 100$.
 
-  1. Seleziona la tabella **Acquisti** e conferma.
+  1. Select la tabella **Acquisti** e confermare.
 
   1. Fare clic su **[!UICONTROL Aggiungi condizione]** per definire le condizioni secondarie da applicare alla tabella selezionata.
 
@@ -205,7 +211,7 @@ Per un collegamento **1-N**, è possibile definire le condizioni in due modi:
 
   +++
 
-* **Selezionare un attributo dalla raccolta**, ad esempio **Prezzo** in **Acquisti**. Sono disponibili tre opzioni per definire la condizione.
+* **Select è un attributo della raccolta**, ad esempio **Prezzo** in **Acquisti**. Sono disponibili tre opzioni per definire la condizione.
 
   ![Schermata che mostra le opzioni della condizione della raccolta](assets/rule-builder-collection.png){zoomable="yes"}{width="85%" align="center"}
 
@@ -240,7 +246,7 @@ Per filtrare la query utilizzando un pubblico esistente, effettua le seguenti op
 
 >[!TAB Nuovo generatore di regole]
 
-1. Fai clic sul pulsante **Espandi** accanto al pulsante **[!UICONTROL Aggiungi condizione]** e scegli **[!UICONTROL Seleziona pubblico]**.
+1. Fai clic sul pulsante **Espandi** accanto al pulsante **[!UICONTROL Aggiungi condizione]** e scegli **[!UICONTROL Pubblico Select]**.
 
 1. Il pannello delle proprietà **Seleziona pubblico** si apre sul lato destro. Scegli il pubblico che desideri utilizzare per filtrare la query.
 
@@ -298,7 +304,7 @@ Query Modeler consente di copiare uno o più componenti di filtro e incollarli a
 
 Per copiare e incollare i componenti di filtro, effettua le seguenti operazioni:
 
-1. Seleziona il componente filtro da copiare facendo clic su di esso nell’area di lavoro della query. Per selezionare più componenti, utilizza lo strumento per la selezione multipla disponibile nella barra degli strumenti situata nell’angolo superiore destro dell’area di lavoro.
+1. Select il componente filtro che desideri copiare facendo clic su di esso nell’area di lavoro della query. Per selezionare più componenti, utilizza lo strumento per la selezione multipla disponibile nella barra degli strumenti situata nell’angolo superiore destro dell’area di lavoro.
 
 1. Se hai selezionato più componenti, fai clic sul pulsante **[!UICONTROL Copia]** nel riquadro delle proprietà del componente o sulla barra multifunzione blu nella parte inferiore dello schermo.
 

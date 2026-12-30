@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1072'
-ht-degree: 28%
+source-wordcount: '1115'
+ht-degree: 27%
 ---
 # Generare contenuti condizionali {#add-conditions}
 
@@ -40,6 +40,12 @@ ht-degree: 28%
 >id="acw_conditional_content"
 >title="Aggiungere contenuto condizionale"
 >abstract="Configura i campi per contenuti condizionali per creare una personalizzazione dinamica avanzata in base ai dati del profilo del destinatario. I blocchi di testo, i collegamenti, l’oggetto e/o le immagini vengono sostituiti nel contenuto del messaggio quando viene soddisfatta una particolare condizione."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare i dati del profilo per gestire il contenuto condizionale, creare condizioni basate sulla lingua nell&#39;editor espressioni e definire varianti di contenuto e-mail con il generatore dedicato, in modo che ogni destinatario visualizzi automaticamente i blocchi di testo e le immagini pertinenti.
+
+>[!ENDSHADEBOX]
 
 ## Introduzione ai contenuti condizionali {#gs}
 

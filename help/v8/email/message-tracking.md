@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 21%
+source-wordcount: '610'
+ht-degree: 20%
 ---
 # Aggiungere collegamenti e tenere traccia dei messaggi {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire collegamenti nel contenuto delle e-mail con il Designer e-mail, esaminare gli URL tracciati dal riquadro [!UICONTROL Collegamenti] e modificare le impostazioni di tracciamento per i singoli collegamenti, in modo da poter monitorare il comportamento dei destinatari.
+
+>[!ENDSHADEBOX]
 
 Utilizza E-mail Designer per aggiungere collegamenti al contenuto e tenere traccia dei messaggi inviati, consentendo di monitorare il comportamento dei destinatari.
 
@@ -30,7 +36,7 @@ Durante la progettazione di un messaggio, puoi aggiungere collegamenti al conten
 
 Per inserire collegamenti nel contenuto dell’e-mail, effettua le seguenti operazioni:
 
-1. Selezionare un elemento e fare clic su **[!UICONTROL Inserisci collegamento]** nella barra degli strumenti contestuale.
+1. Select un elemento e fare clic su **[!UICONTROL Inserisci collegamento]** nella barra degli strumenti contestuale.
 
 1. Scegli il tipo di collegamento da creare:
 

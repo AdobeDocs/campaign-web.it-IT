@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 43%
+source-wordcount: '453'
+ht-degree: 39%
 ---
 # Introduzione ai tipi di pubblico {#monitor-manage}
 
@@ -37,6 +37,12 @@ ht-degree: 43%
 >id="acw_audiences_workflow_error_data_execution"
 >title="Errore pubblico"
 >abstract="Dati del pubblico non disponibili. Attendi la fine dell’esecuzione del flusso di lavoro."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come sfogliare i tipi di pubblico disponibili e le loro origini in Campaign Web, esaminare le proprietà e i conteggi dei profili di pubblico e personalizzare la visualizzazione dati, in modo da poter esaminare chi appartiene a ciascun pubblico.
+
+>[!ENDSHADEBOX]
 
 Il pubblico è il target principale della consegna: i profili che ricevono i messaggi. L’elenco dei tipi di pubblico disponibili per l’utilizzo in Campaign Web è accessibile dal menu **[!UICONTROL Tipi di pubblico]**.
 

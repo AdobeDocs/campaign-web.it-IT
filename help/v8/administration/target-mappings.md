@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
-ht-degree: 10%
+source-wordcount: '952'
+ht-degree: 9%
 ---
 # Gestire le mappature target {#target-mappings}
 
@@ -30,6 +30,12 @@ ht-degree: 10%
 >id="acw_targetmapping_list"
 >title="Mappature target "
 >abstract="Mappature target"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare le mappature di destinazione che collegano i canali di comunicazione ai dati dei destinatari, controllare le mappature esistenti e creare una nuova mappatura, in modo da eseguire il targeting della popolazione che soddisfa le tue esigenze.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sulle mappature di destinazione {#about}
 
@@ -76,7 +82,7 @@ Per creare una nuova mappatura di destinazione, accedere al menu **[!UICONTROL A
    Quindi puoi effettuare le seguenti operazioni:
 
    * Lascia vuoto il campo **[!UICONTROL Schema delle applicazioni in abbonamento esistenti]**. Adobe Campaign genera automaticamente lo schema di archiviazione richiesto, in base al modello del destinatario. È possibile utilizzare **[!UICONTROL Specificare campi aggiuntivi]** per aggiungere campi personalizzati allo schema generato.
-   * Seleziona uno schema di applicazione del sottoscrittore esistente. In questo caso, **[!UICONTROL Specificare campi aggiuntivi]** è disabilitato, poiché lo schema esiste già e i campi **[!UICONTROL Dimensione filtro]** e **[!UICONTROL Dimensione targeting]** vengono compilati automaticamente in base allo schema selezionato.
+   * Select è uno schema di applicazione per sottoscrittori esistente. In questo caso, **[!UICONTROL Specificare campi aggiuntivi]** è disabilitato, poiché lo schema esiste già e i campi **[!UICONTROL Dimensione filtro]** e **[!UICONTROL Dimensione targeting]** vengono compilati automaticamente in base allo schema selezionato.
 
    Le mappature di destinazione per dispositivi mobili utilizzano sempre i propri schemi di archiviazione dedicati, con i registri di esclusione memorizzati separatamente. L&#39;opzione **[!UICONTROL Esclusioni]**, descritta nella sezione **[!UICONTROL Archiviazione]** di seguito, non è applicabile alle mappature di destinazione per dispositivi mobili.
 
@@ -84,9 +90,9 @@ Per creare una nuova mappatura di destinazione, accedere al menu **[!UICONTROL A
    >
    >Il suffisso dello schema non può contenere spazi.
 
-1. Seleziona la popolazione target. Puoi effettuare le seguenti operazioni:
+1. Select la popolazione target. Puoi effettuare le seguenti operazioni:
 
-   * **[!UICONTROL Utilizza direttamente la dimensione di targeting]**: seleziona la dimensione di destinazione direttamente dall&#39;elenco delle dimensioni disponibili.
+   * **[!UICONTROL Utilizza direttamente la dimensione di targeting]**: Select la dimensione da targetizzare direttamente dall&#39;elenco delle dimensioni disponibili.
    * **[!UICONTROL Utilizza dati collegati]**: inizia da una dimensione di targeting (ad esempio sottoscrizioni), quindi passa alla dimensione di targeting di cui desideri eseguire il targeting (ad esempio destinatari).
 
    ![Schermata delle proprietà delle mappature di destinazione che mostra le opzioni di popolazione](assets/target-mappings-properties.png)
@@ -131,7 +137,7 @@ Una volta creata la mappatura di destinazione, sullo schermo vengono visualizzat
 
     * **[!UICONTROL Memorizza esclusioni e messaggi nella stessa tabella]**
     * **[!UICONTROL Archivia solo i messaggi]**: non archiviare le esclusioni.
-    * **[!UICONTROL Memorizzare esclusioni e messaggi in tabelle separate]**: selezionare lo schema da utilizzare per memorizzare i registri di esclusione nel campo **[!UICONTROL Schema di rifiuto]**.
+    * **[!UICONTROL Memorizzare esclusioni e messaggi in tabelle separate]**: Select lo schema da utilizzare per memorizzare i registri di esclusione nel campo **[!UICONTROL Schema di rifiuto]**.
 
   * **[!UICONTROL Registri di tracciamento]**: scegli dove memorizzare i registri di tracciamento e l&#39;origine del traffico predefinita.
   * **[!UICONTROL Campi aggiuntivi]**: specifica un elenco di campi aggiuntivi da archiviare nei registri di consegna. Questi campi possono memorizzare in modo permanente le informazioni sui singoli membri della destinazione (ad esempio, `recipient/@firstName`) o memorizzare i dati aggiuntivi calcolati durante il flusso di lavoro (ad esempio, `[targetData/@offeCode]`).

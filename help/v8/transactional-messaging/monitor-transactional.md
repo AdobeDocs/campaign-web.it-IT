@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 15%
+source-wordcount: '333'
+ht-degree: 14%
 ---
 # Monitorare i messaggi transazionali
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere ai registri dei messaggi transazionali, alla cronologia dei messaggi e alla cronologia degli eventi, in modo da poter controllare l&#39;esecuzione e lo stato dei messaggi pubblicati e degli eventi che li hanno attivati.
+
+>[!ENDSHADEBOX]
 
 Dopo aver pubblicato e inviato il messaggio transazionale, puoi accedere ai rapporti e ai registri ad esso correlati.
 
