@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '411'
 ht-degree: 3%
 ---
 # Gestione del fuso orario {#timezone-management}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come interpretare i fusi orari di browser, operatori, server e flussi di lavoro, confrontare le marche temporali visualizzate in un esempio e valutare l&#39;impatto di queste differenze, in modo da poter leggere correttamente date e ore tra le interfacce.
+
+>[!ENDSHADEBOX]
 
 Nell&#39;interfaccia utente di Adobe Campaign Web vengono visualizzati tutti i valori di data e ora in base al **fuso orario locale del browser Web dell&#39;utente**. Questo comportamento può causare differenze nel confronto dei timestamp tra l’interfaccia utente web e la console client.
 

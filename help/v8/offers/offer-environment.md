@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 5%
+source-wordcount: '355'
+ht-degree: 4%
 ---
 # Rivedere le impostazioni dell’ambiente delle offerte {#offer-environment}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere agli ambienti delle offerte, crearne uno nuovo e configurarne le proprietà, l&#39;idoneità, il peso delle offerte e le impostazioni di sicurezza, in modo da organizzare il catalogo delle offerte e controllare come queste vengono distribuite.
+
+>[!ENDSHADEBOX]
 
 Un **ambiente di offerta** è il contenitore in cui si organizza il catalogo delle offerte e i relativi spazi di offerta. Esistono due tipi di ambienti:
 

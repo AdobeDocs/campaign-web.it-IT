@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '575'
 ht-degree: 2%
 ---
 # Accordo di utilizzo del reporting dinamico {#pii-agreement}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come impostare le opzioni di consenso dell&#39;amministratore per la raccolta di informazioni personali, confrontare le differenze di elaborazione regionali per la generazione di rapporti e Microsoft Dynamics 365 e modificare la scelta tramite [!UICONTROL realtimeReporting_collectPII] ogni volta che è necessario.
+
+>[!ENDSHADEBOX]
 
 Lo scopo del Dynamic Reporting Usage Agreement è quello di funzionare come consenso pop-up per l’elaborazione dei dati. Per impostazione predefinita, l&#39;accordo è visibile solo e può essere accettato o rifiutato solo dagli utenti a cui sono stati assegnati diritti di amministrazione.
 

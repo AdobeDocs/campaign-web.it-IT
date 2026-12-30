@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 25%
+source-wordcount: '679'
+ht-degree: 24%
 ---
 # Gestire le enumerazioni {#enumerations}
 
@@ -37,6 +37,12 @@ ht-degree: 25%
 >id="acw_enumerations_values"
 >title="Elenco dei valori di enumerazione"
 >abstract="Per aggiungere un valore all’enumerazione, fai clic sul pulsante **[!UICONTROL Aggiungi valore]** e configuralo in base alle esigenze."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare le enumerazioni per standardizzare i valori dei campi in Adobe Campaign, creare un&#39;enumerazione del tipo corretto e aggiungere valori predefiniti per facilitare l&#39;input dei dati e le query.
+
+>[!ENDSHADEBOX]
 
 ## Cosa sono le enumerazioni? {#about}
 
@@ -56,7 +62,7 @@ Per creare un’enumerazione, effettua le seguenti operazioni:
 
    ![Crea schermata di enumerazione con i campi etichetta e nome interno](assets/enumeration-create.png)
 
-1. Selezionare l&#39;enumerazione **[!UICONTROL Type]**:
+1. Select l&#39;enumerazione **[!UICONTROL Type]**:
 
    * Le enumerazioni **[!UICONTROL Closed]** hanno un elenco fisso di valori, che può essere modificato solo dal menu **[!UICONTROL Enumerations]**.
    * Le enumerazioni **[!UICONTROL aperte]** consentono agli utenti di aggiungere nuovi valori direttamente nei campi, in base all’enumerazione corrente.

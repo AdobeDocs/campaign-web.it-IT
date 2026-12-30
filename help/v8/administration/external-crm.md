@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '894'
 ht-degree: 1%
 ---
 # Account CRM esterno {#external-crm}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare gli account esterni di Microsoft Dynamics CRM e Salesforce con le relative impostazioni di autenticazione e connessione, in modo da poter connettere Adobe Campaign al tuo sistema CRM esterno.
+
+>[!ENDSHADEBOX]
 
 Utilizza un account di tipo CRM esterno per connettere Adobe Campaign a un database di terze parti.
 
@@ -84,7 +90,7 @@ Nell&#39;interfaccia utente di Adobe Campaign Web configurare l&#39;account este
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno di Microsoft Dynamics CRM.](assets/crm-microsoft-2.png)
 
-1. Selezionare le tabelle di Microsoft CRM da recuperare o aggiungere una tabella remota specificando **[!UICONTROL Etichetta tabella]** e **[!UICONTROL Nome interno tabella]**, quindi abilitare l&#39;interruttore **[!UICONTROL Selezionato]**.
+1. Select le tabelle di Microsoft CRM da recuperare o aggiungere una tabella remota specificando **[!UICONTROL Etichetta tabella]** e **[!UICONTROL Nome interno tabella]**, quindi abilitare l&#39;interruttore **[!UICONTROL Selezionato]**.
 
    Fai clic su **[!UICONTROL Avanti]**.
 
@@ -102,7 +108,7 @@ Nell&#39;interfaccia utente di Adobe Campaign Web configurare l&#39;account este
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno di Microsoft CRM CRM.](assets/crm-microsoft-4.png)
 
-1. Selezionare l&#39;enumerazione Adobe Campaign corrispondente all&#39;enumerazione Microsoft CRM.
+1. Select l&#39;enumerazione Adobe Campaign che corrisponde all&#39;enumerazione Microsoft CRM.
 
    Per sostituire i valori di Adobe Campaign con i valori di Microsoft CRM, abilitare l&#39;opzione **[!UICONTROL Sostituisci]**.
 
@@ -134,7 +140,7 @@ Per configurare l’account esterno Salesforce per l’utilizzo con Adobe Campai
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno di Salesforce CRM.](assets/crm-salesforce-3.png)
 
-1. Selezionare le tabelle Salesforce da recuperare o aggiungere una tabella remota immettendo **[!UICONTROL Etichetta tabella]** e **[!UICONTROL Nome interno tabella]**, quindi attivare l&#39;interruttore **[!UICONTROL Selezionato]**.
+1. Select le tabelle Salesforce da recuperare o aggiungere una tabella remota immettendo **[!UICONTROL l&#39;etichetta della tabella]** e **[!UICONTROL il nome interno della tabella]**, quindi abilitare l&#39;interruttore **[!UICONTROL Selezionato]**.
 
    Fai clic su **[!UICONTROL Avanti]**.
 
@@ -144,7 +150,7 @@ Per configurare l’account esterno Salesforce per l’utilizzo con Adobe Campai
 
    Quindi, fai clic su **[!UICONTROL Avanti]** per recuperare i collegamenti Web per **Lead** e **Contatti** da Salesforce.
 
-1. Selezionare i collegamenti da esportare nell&#39;elenco dei collegamenti Web di Salesforce.
+1. Select i collegamenti da esportare nell&#39;elenco dei collegamenti Web di Salesforce.
 
 1. Segui le istruzioni visualizzate per inserire **pagine Cronologia marketing** e **Gestione abbonamenti** dall&#39;interfaccia utente Web di Adobe Campaign in Salesforce CRM.
 
@@ -154,7 +160,7 @@ Per configurare l’account esterno Salesforce per l’utilizzo con Adobe Campai
 
    ![Schermata che mostra i campi di configurazione dell&#39;account esterno di Salesforce CRM.](assets/crm-salesforce-4.png)
 
-1. Seleziona l’enumerazione Adobe Campaign che corrisponde all’enumerazione Salesforce.
+1. Select l’enumerazione Adobe Campaign che corrisponde all’enumerazione Salesforce.
 
    Per sostituire i valori Adobe Campaign con i valori Salesforce, abilitare l&#39;opzione **[!UICONTROL Sostituisci]**.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 50%
+source-wordcount: '383'
+ht-degree: 45%
 ---
 # Cambiare dimensione {#change-dimension}
 
@@ -27,6 +27,12 @@ ht-degree: 50%
 >id="acw_orchestration_change_dimension"
 >title="Attività Cambia dimensione"
 >abstract="Questa attività ti consente di modificare la dimensione targeting durante la creazione di un pubblico. Sposta l’asse in base al modello di dati e alla dimensione di input. Ad esempio, puoi passare dalla dimensione “contratti” alla dimensione “clientela”."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come passare da un flusso di lavoro a una nuova dimensione di targeting, mantenere i record durante la modifica e confrontare i dati di transizione attraverso un esempio che esegue il targeting degli acquirenti, in modo da poter raggiungere i destinatari giusti.
+
+>[!ENDSHADEBOX]
 
 L’attività **Cambia dimensione** è un’attività di **targeting**. Questa attività ti consente di modificare la dimensione targeting durante la creazione del flusso di lavoro. Sposta l’asse in base al modello di dati e alla dimensione di input. [Ulteriori informazioni sulle dimensioni di targeting](../../audience/about-recipients.md#targeting-dimensions).
 

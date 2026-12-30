@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 26%
+source-wordcount: '1051'
+ht-degree: 25%
 ---
 # Caricare un pubblico dell’email da un file {#audience-from-file}
 
@@ -41,6 +41,12 @@ ht-degree: 26%
 >title="Anteprima del file"
 >abstract="Controlla l’anteprima delle colonne del file esterno. Questa schermata mostra solo un massimo di 30 record."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come soddisfare i requisiti per il caricamento di profili da un file, selezionare e configurare un file di input TXT o CSV, nonché visualizzare in anteprima e verificare l&#39;e-mail, in modo da poter inviare i tuoi messaggi ai profili esterni in modo affidabile.
+
+>[!ENDSHADEBOX]
+
 L’interfaccia utente web di Adobe Campaign consente di eseguire il targeting dei profili memorizzati in un file esterno. Una volta caricati i profili, tutti i campi del file di input sono disponibili per l&#39;utilizzo per personalizzare la consegna [Scopri come personalizzare il contenuto](../personalization/personalize.md).
 
 Puoi scegliere di caricare solo i profili per questa consegna e-mail indipendente specifica, senza aggiungerli al database, oppure di importarli e riconciliarli nel database. [Ulteriori informazioni](#upload).
@@ -55,22 +61,22 @@ Puoi scegliere di caricare solo i profili per questa consegna e-mail indipendent
 * Sono supportati i formati di file di testo (TXT) e i valori separati da virgole (CSV).
 * Non è possibile utilizzare i [gruppi di controllo](control-group.md) durante il caricamento della popolazione target da un file esterno.
 
-## Seleziona e configura il file di input {#upload}
+## Select e configurare il file di input {#upload}
 
 Per eseguire il targeting dei profili da un file nelle e-mail, effettua le seguenti operazioni:
 
 1. Apri una consegna e-mail esistente oppure [crea una nuova consegna e-mail](../email/create-email.md).
-1. Nella sezione **Pubblico**, fai clic sul pulsante **Seleziona pubblico**, quindi scegli **Seleziona dal file**.
+1. Nella sezione **Pubblico**, fai clic sul pulsante **Pubblico Select**, quindi scegli **Select dal file**.
 
-   ![Schermata che mostra l&#39;opzione Seleziona da file nella sezione Pubblico](assets/select-from-file.png){zoomable="yes"}
+   ![Schermata che mostra l&#39;opzione Select from file nella sezione Pubblico](assets/select-from-file.png){zoomable="yes"}
 
-1. Selezionare il file locale da caricare. Il formato del file deve essere allineato al [file di esempio](#sample-file).
+1. Select il file locale da caricare. Il formato del file deve essere allineato al [file di esempio](#sample-file).
 1. Visualizza in anteprima e verifica la modalità di mappatura dei dati nella sezione centrale dello schermo.
 
    ![Schermata che mostra l&#39;anteprima della mappatura dei dati nella sezione centrale](assets/select-from-file-map.png)
 
 1. Specificare la colonna contenente l&#39;indirizzo di posta elettronica dall&#39;elenco a discesa **Campo indirizzo**. Se tali informazioni sono presenti nel file di input, è inoltre possibile selezionare la colonna di inserita nell&#39;elenco Bloccati del.
-1. Nella sezione **[!UICONTROL Colonne]**, espandi una colonna per modificarne le impostazioni e definisci come formattare i dati utilizzando le opzioni disponibili. Per ogni colonna da utilizzare per la riconciliazione, utilizzare **[!UICONTROL Seleziona campo di destinazione]** per eseguire il mapping a un attributo dello schema del destinatario.
+1. Nella sezione **[!UICONTROL Colonne]**, espandi una colonna per modificarne le impostazioni e definisci come formattare i dati utilizzando le opzioni disponibili. Per ogni colonna da utilizzare per la riconciliazione, utilizzare **[!UICONTROL il campo di destinazione Select]** per eseguire il mapping a un attributo dello schema del destinatario.
 
 1. Utilizzare l&#39;opzione **[!UICONTROL Non importare i destinatari nel database]** per controllare se i profili del file vengono importati e riconciliati nel database. Se scegli di importarli, viene visualizzata una sezione **[!UICONTROL Mappatura campi e riconciliazione]**. Configura i seguenti parametri:
 
@@ -158,7 +164,7 @@ Campaign Web consente di visualizzare in anteprima e inviare bozze quando si uti
 
 1. Fai clic sul pulsante **[!UICONTROL Simula contenuto]** nella schermata di modifica del contenuto della consegna e fai clic sul pulsante **[!UICONTROL Aggiungi profili di test]**.
 
-1. Vengono visualizzati i profili contenuti nel file caricato. Seleziona i profili da utilizzare per l&#39;anteprima del contenuto e fai clic su **[!UICONTROL Seleziona]**.
+1. Vengono visualizzati i profili contenuti nel file caricato. Select i profili da utilizzare per l&#39;anteprima del contenuto e fare clic su **[!UICONTROL Select]**.
 
 1. Viene visualizzata un’anteprima del contenuto della consegna nel riquadro a destra della schermata. Gli elementi personalizzati vengono sostituiti dai dati del profilo selezionato nel riquadro a sinistra. [Ulteriori informazioni sull&#39;anteprima del contenuto della consegna](../preview-test/preview-content.md)
 

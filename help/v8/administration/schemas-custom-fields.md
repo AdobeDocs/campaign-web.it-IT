@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '777'
 ht-degree: 12%
 ---
 # Modifica i campi personalizzati {#fields}
@@ -21,6 +21,12 @@ ht-degree: 12%
 >title="Configurazione delle schermate dei dettagli"
 >abstract="Configura i campi personalizzati da visualizzare nelle schermate dei dettagli e organizzali in sezioni. Aggiungi elenchi di raccolta per mostrare i relativi dati nelle schermate dei profili."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=it" text="Aggiungere elenchi di raccolta"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare le impostazioni e la visibilità dei campi personalizzati, visualizzare in anteprima il risultato e organizzare i campi in sottosezioni, in modo da controllare quali attributi vengono visualizzati nelle schermate dei dettagli.
+
+>[!ENDSHADEBOX]
 
 I campi personalizzati sono attributi aggiuntivi aggiunti a schemi predefiniti tramite la console Adobe Campaign. Consentono di personalizzare gli schemi includendo nuovi attributi in base alle esigenze dell’organizzazione.
 
@@ -32,11 +38,11 @@ Per aggiungere campi personalizzati all’elenco:
 
 1. Accedi al menu **[!UICONTROL Schemi]** e individua gli schemi modificabili utilizzando i filtri.
 
-1. Selezionare il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
+1. Select il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
 
-1. Fai clic sull&#39;icona con i puntini di sospensione sopra la tabella **[!UICONTROL Elenco campi personalizzati]** e scegli **[!UICONTROL Seleziona attributi]** per selezionare uno o più campi personalizzati da visualizzare nell&#39;interfaccia.
+1. Fai clic sull&#39;icona con i puntini di sospensione sopra la tabella **[!UICONTROL Elenco campi personalizzati]** e scegli **[!UICONTROL Attributi Select]** per selezionare uno o più campi personalizzati da visualizzare nell&#39;interfaccia.
    ![Schermata dei campi personalizzati con attributi modificabili](assets/schemas-custom5.png)
-1. Seleziona i campi personalizzati da aggiungere e confermare.
+1. Select i campi personalizzati da aggiungere e confermare.
 
    ![Schermata dei campi personalizzati con attributi modificabili](assets/schemas-custom2.png)
 

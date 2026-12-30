@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # Creare e gestire modelli generativi {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come gestire i modelli di generazione di immagini integrati e personalizzati di Firefly e di terze parti nella scheda [!UICONTROL Modelli generativi] e aggiungere modelli personalizzati, in modo da espandere le opzioni di creazione delle immagini AI e migliorare l&#39;allineamento del brand.
+
+>[!ENDSHADEBOX]
 
 Espandi le funzionalità di creazione delle immagini AI con modelli incorporati, modelli Firefly personalizzati e provider di generazione di immagini di terze parti per soddisfare esigenze specifiche e migliorare l’allineamento del brand.
 

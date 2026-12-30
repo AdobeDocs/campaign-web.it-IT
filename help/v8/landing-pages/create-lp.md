@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 25%
+source-wordcount: '1699'
+ht-degree: 24%
 ---
 # Creare e pubblicare pagine di destinazione {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 25%
 >id="acw_landingpages_menu"
 >title="Creare e gestire pagine di destinazione"
 >abstract="Adobe Campaign consente di creare, progettare e condividere le pagine di destinazione per indirizzare gli utenti a pagine web online in cui puoi gestire casi d’uso di acquisizione, iscrizione o annullamento dell’inscrizione e inserimento nell’elenco Bloccati, in base ai modelli incorporati."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere all&#39;inventario delle pagine di destinazione, creare una pagina da un modello disponibile in [!DNL Adobe Campaign], configurare la protezione captcha, quindi testarla e pubblicarla, in modo da poter inserire un collegamento al modulo in una consegna.
+
+>[!ENDSHADEBOX]
 
 L’interfaccia utente di Campaign Web consente di creare, progettare e pubblicare pagine di destinazione. Dopo la pubblicazione, è possibile inserire un collegamento al modulo in una consegna. Quando i destinatari fanno clic su tale collegamento, vengono indirizzati alla pagina di destinazione corrispondente.
 
@@ -102,7 +108,7 @@ Per creare una pagina di destinazione, effettua le seguenti operazioni:
 
    ![Schermata che mostra il pulsante Crea pagina di destinazione.](assets/lp-create-button.png){zoomable="yes"}
 
-1. Seleziona un modello:
+1. Select un modello:
    * **[!UICONTROL Acquisizione]**: questo è il modello predefinito per le pagine di destinazione, che ti consente di acquisire e aggiornare i dati del profilo.
    * **[!UICONTROL Sottoscrizione]**: utilizzare questo modello per consentire agli utenti di sottoscrivere un [servizio](../audience/manage-services.md) specifico.
    * **[!UICONTROL Annullamento abbonamento]**: questo modello può essere utilizzato in una consegna inviata agli abbonati di un servizio per consentire loro di annullare l&#39;abbonamento a questo [servizio](../audience/manage-services.md).
@@ -150,7 +156,7 @@ Per creare una pagina di destinazione, effettua le seguenti operazioni:
 
    ![Schermata che mostra la sezione dei dati aggiuntivi.](assets/lp-additional-data.png){zoomable="yes"}
 
-1. Puoi definire una data di inizio e una data di fine per la pagina di destinazione. Selezionare **[!UICONTROL Abilita pianificazione]** e impostare le date.
+1. Puoi definire una data di inizio e una data di fine per la pagina di destinazione. Select **[!UICONTROL Abilita la pianificazione]** e imposta le date.
 
    ![Schermata che mostra le opzioni di pianificazione per la pagina di destinazione.](assets/lp-schedule.png){zoomable="yes"}
 
@@ -218,7 +224,7 @@ Per verificare la pagina di destinazione, effettua le seguenti operazioni:
 
 1. Durante il test di una pagina di destinazione dinamica (con l&#39;opzione **[!UICONTROL Servizio dall&#39;URL]** selezionata - [ulteriori informazioni](../landing-pages/create-lp.md#define-actions-on-form-submission)
 
-1. Seleziona **[!UICONTROL Apri anteprima]** per verificare la pagina di destinazione.
+1. Select **[!UICONTROL Apri anteprima]** per verificare la pagina di destinazione.
 
    ![Schermata del pulsante Apri anteprima](assets/lp-open-preview.png){zoomable="yes"}
 
@@ -228,7 +234,7 @@ Per verificare la pagina di destinazione, effettua le seguenti operazioni:
 
    ![Esempio di consegna](assets/lp-preview.png){zoomable="yes"}
 
-1. Seleziona altri profili di test per visualizzare in anteprima il rendering per ogni variante della pagina di destinazione.
+1. Select esegue altri profili di test per visualizzare in anteprima il rendering di ogni variante della pagina di destinazione.
 
 <!--Can you preview Confirmation/Error/Expiration pages?-->
 

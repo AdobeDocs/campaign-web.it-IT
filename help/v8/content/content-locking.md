@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 30%
+source-wordcount: '1280'
+ht-degree: 29%
 ---
 # Bloccare il contenuto nei modelli e-mail {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 30%
 >id="ajo_email_locking_read_only"
 >title="Sola lettura"
 >abstract="Questo contenuto è in sola lettura e non può essere modificato."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come abilitare il blocco del contenuto nel Designer e-mail, bloccare strutture e componenti e identificare il contenuto bloccato, in modo da evitare modifiche o eliminazioni involontarie nei modelli mantenendo modificabili le aree scelte.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign consente di bloccare il contenuto nei modelli e-mail, bloccando l’intero modello o strutture e componenti specifici. In questo modo è possibile evitare modifiche o eliminazioni non intenzionali, offrendo un maggiore controllo sulla personalizzazione dei modelli e migliorando l’efficienza e l’affidabilità delle campagne e-mail.
 <!--

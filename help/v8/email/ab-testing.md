@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
-ht-degree: 11%
+source-wordcount: '1208'
+ht-degree: 10%
 ---
 # Creare esperimenti di contenuto {#content-experiment}
 
@@ -21,6 +21,12 @@ ht-degree: 11%
 >id="acw_deliveries_email_content_experiment"
 >title="Esperimenti sui contenuti"
 >abstract="Gli esperimenti sui contenuti permettono di definire più varianti di consegna per i test A/B per misurare i contenuti con le prestazioni migliori per il pubblico target. Puoi variare il contenuto, l’oggetto o il mittente della consegna per testare versioni diverse e determinare quale variante produce i risultati migliori."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un esperimento sui contenuti delle e-mail in Adobe Campaign Web, configurare l&#39;allocazione del pubblico e la strategia vincente e definire i trattamenti per i contenuti, in modo da poter misurare quale variante funziona meglio per il tuo pubblico di destinazione.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sugli esperimenti di contenuto {#about-content-experiment}
 
@@ -70,7 +76,7 @@ Ad esempio, con un pubblico di destinazione di 10.000 destinatari e una dimensio
 
 ### Strategia vincente {#winning-strategy}
 
-Seleziona la metrica da utilizzare per determinare la variante vincente:
+Select la metrica che verrà utilizzata per determinare la variante vincente:
 
 * **[!UICONTROL Percentuale di apertura migliore]** (impostazione predefinita): vince la variante con la percentuale più elevata di aperture e-mail
 * **[!UICONTROL Percentuale di click-through migliore]**: vince la variante con la percentuale di clic più elevata nell&#39;e-mail
@@ -131,7 +137,7 @@ Dopo aver definito tutti i trattamenti del contenuto, puoi convalidare e avviare
 
 1. Una volta eseguito l’esperimento, monitora le diverse metriche visualizzate nel dashboard di consegna.
 
-Durante l&#39;esecuzione dell&#39;esperimento è possibile fare clic su **[!UICONTROL Interrompi invio]** per terminare l&#39;esperimento. Puoi anche decidere di inviare manualmente prima della fine dell&#39;esperimento facendo clic su **[!UICONTROL Seleziona e invia al vincitore]**.
+Durante l&#39;esecuzione dell&#39;esperimento è possibile fare clic su **[!UICONTROL Interrompi invio]** per terminare l&#39;esperimento. Puoi anche decidere di inviare manualmente prima della fine dell&#39;esperimento facendo clic su **[!UICONTROL Select e invia al vincitore]**.
 
 >[!NOTE]
 >

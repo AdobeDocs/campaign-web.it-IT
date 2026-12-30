@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 25%
+source-wordcount: '209'
+ht-degree: 20%
 ---
 # Creare il codice del contenuto e-mail {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come immettere HTML non elaborato utilizzando [!UICONTROL Crea un codice personalizzato] nel Designer e-mail, aggiungi la personalizzazione dal riquadro a sinistra e visualizza in anteprima il risultato con i profili di test, in modo da poter creare contenuti e-mail direttamente nel codice.
+
+>[!ENDSHADEBOX]
 
 Utilizza la modalità **[!UICONTROL Crea il codice]** per importare HTML non elaborati e codificare il contenuto delle e-mail.
 

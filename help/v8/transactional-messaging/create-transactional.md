@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # Creare messaggi transazionali
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un modello di messaggio transazionale, creare un messaggio collegato a un tipo di evento e aggiungere offerte, in modo che i messaggi personalizzati vengano inviati automaticamente quando viene attivato un evento.
+
+>[!ENDSHADEBOX]
 
 Nella messaggistica transazionale, un evento attiva l’invio di un messaggio personalizzato. Per abilitare questa funzione, crea un modello di messaggio per ogni tipo di evento. Questi modelli contengono tutte le informazioni necessarie per personalizzare il messaggio transazionale.
 

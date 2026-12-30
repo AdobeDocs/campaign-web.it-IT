@@ -11,16 +11,22 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 35%
+source-wordcount: '178'
+ht-degree: 28%
 ---
 # Aggiungere attributi di stile in linea {#adding-inline-styling-attributes}
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare un componente e-mail nel Designer e-mail, modificarne i valori degli attributi in linea e aggiungere proprietà conformi a CSS tramite [!UICONTROL Avanzate] nella scheda [!UICONTROL Stili], in modo da poter personalizzare tale elemento specifico.
+
+>[!ENDSHADEBOX]
+
 Nell’interfaccia di E-mail Designer, quando selezioni un elemento e visualizzi le relative impostazioni nel riquadro a destra, personalizzi gli attributi in linea e i relativi valori per quell’elemento specifico.
 
-1. Seleziona un componente direttamente nel contenuto o utilizza la **[!UICONTROL struttura di navigazione]** disponibile nel riquadro a sinistra.
+1. Select è un componente direttamente nel tuo contenuto o utilizza la **[!UICONTROL struttura di navigazione]** disponibile nel riquadro a sinistra.
 
 1. Dalla scheda **[!UICONTROL Stili]**, fai clic sul menu a discesa **[!UICONTROL Avanzate]**.
 

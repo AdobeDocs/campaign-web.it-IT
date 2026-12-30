@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2246'
 ht-degree: 51%
 ---
 # Modifica espressioni {#expression}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aprire l&#39;editor espressioni dalle condizioni di query personalizzate, creare espressioni utilizzando attributi e valori di database e utilizzare funzioni di supporto per i calcoli e la manipolazione dei dati, in modo da poter scrivere regole avanzate per eseguire query specifiche.
+
+>[!ENDSHADEBOX]
 
 La modifica di un’espressione comporta l’immissione manuale di condizioni per formare una regola. Questa modalità ti consente di utilizzare funzioni avanzate, che ti consentono di manipolare i valori utilizzati per eseguire query specifiche, come la manipolazione di date, stringhe, campi numerici e ordinamento.
 
@@ -261,7 +267,7 @@ Le funzioni data manipolano i valori di data o ora.
 <td>MonthsOld(&lt;data&gt;)</td>
 </tr>
 <tr>
-<td><strong>Più vecchio</strong></td>
+<td><strong>Meno recente</strong></td>
 <td>Restituisce la data meno recente in un intervallo</td>
 <td>Oldest(&lt;data, data&gt;)</td>
 </tr>

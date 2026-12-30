@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '113'
-ht-degree: 26%
+source-wordcount: '146'
+ht-degree: 20%
 ---
 # Esportazione dei rapporti {#export-reports}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_reporting_email_exportation"
 >title="Esportazione dei rapporti"
 >abstract="Fai clic sul pulsante **Esporta** per esportare queste metriche nei formati PDF o CSV, che consentono di condividerle o di stamparle."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere l&#39;output PDF o CSV da [!UICONTROL Esporta], selezionare una cartella di destinazione e un nome file e salvare una copia del report che puoi visualizzare, condividere o stampare.
+
+>[!ENDSHADEBOX]
 
 Puoi esportare i rapporti in formato PDF o CSV, per condividerli, manipolarli o stamparli.
 

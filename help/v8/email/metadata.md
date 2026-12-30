@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 26%
+source-wordcount: '358'
+ht-degree: 23%
 ---
 # Aggiungere metadati al contenuto dell’e-mail {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="ac_edition_preheader"
 >title="Definire una preintestazione"
 >abstract="Una preintestazione è un breve testo di riepilogo che segue l’oggetto quando un’e-mail viene visualizzata dal client e-mail. In molti casi, fornisce un breve riepilogo dell’e-mail e in genere consiste in una sola frase."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare [!UICONTROL Preheader], [!UICONTROL Document title] e [!UICONTROL Document language] nelle impostazioni del corpo di E-mail Designer, migliorando la leggibilità e l&#39;accessibilità delle e-mail e specificando la lingua utilizzata dagli assistenti vocali.
+
+>[!ENDSHADEBOX]
 
 Durante la progettazione delle e-mail, per una migliore leggibilità e una migliore accessibilità, puoi definire metadati aggiuntivi per il contenuto. Il [!DNL Journey Optimizer] [Messaggio di posta elettronica di Designer](get-started-email-designer.md) consente di specificare i seguenti elementi:
 

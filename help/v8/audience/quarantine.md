@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # Gestione della quarantena {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare la quarantena, che esclude gli indirizzi non validi dalle destinazioni di consegna, il motivo per cui gli indirizzi vengono messi in quarantena e individuare gli indirizzi e-mail, i numeri di telefono e i token del dispositivo messi in quarantena per proteggere la reputazione del mittente.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign gestisce gli indirizzi in quarantena per i canali e-mail, push e SMS.
 

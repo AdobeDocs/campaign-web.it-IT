@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 66%
+source-wordcount: '1144'
+ht-degree: 64%
 ---
 # Utilizzare i modelli di consegna {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 66%
 >id="acw_delivery_template_for_campaign"
 >title="Modelli di consegna"
 >abstract="Per accelerare e migliorare il processo di progettazione, crea modelli di consegna per riutilizzare contenuti e impostazioni personalizzati in tutte le campagne. Questa funzionalità è utile per standardizzare l’aspetto creativo e velocizzare l’esecuzione e il lancio delle campagne."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere e gestire i modelli di consegna, crearli duplicando un modello, convertendo una consegna o iniziando da zero e testarli, in modo da poter riutilizzare i contenuti e le impostazioni nelle diverse campagne.
+
+>[!ENDSHADEBOX]
 
 Per accelerare e migliorare il processo di progettazione, crea modelli di consegna per riutilizzare contenuti e impostazioni personalizzati in tutte le campagne. Questa funzionalità è utile per standardizzare l’aspetto creativo e velocizzare l’esecuzione e il lancio delle campagne.
 

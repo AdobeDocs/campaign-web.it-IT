@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # Cambiare l’origine dati {#change-data-source}
 
@@ -22,6 +22,12 @@ ht-degree: 13%
 >id="acw_orchestration_change_data_source"
 >title="Cambiare l’origine dati"
 >abstract="L’attività **Modifica origine dati** ti consente di selezionare un’origine dati diversa per la tabella di lavoro del flusso di lavoro."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare Cambia origine dati per elaborare la tabella di lavoro del flusso di lavoro in un database diverso, configurare l&#39;attività e seguire un esempio che esegue il targeting dei clienti VIP per gestire i dati nei tuoi database.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Modifica origine dati** è un&#39;attività **targeting**. Questa attività ti consente di modificare l’origine dati utilizzata dalla tabella di lavoro del flusso di lavoro. Ciò offre maggiore flessibilità consentendo di gestire i dati tra i diversi database e migliorare le prestazioni.
 

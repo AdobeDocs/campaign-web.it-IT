@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '286'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # Aggiunta di componenti{#adding-components}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scegliere dimensioni, metriche, segmenti e periodi di tempo, trascinarli nei pannelli e perfezionare le tabelle a forma libera con le impostazioni di riga e la ricerca, in modo da creare report dinamici che rispondano alle tue domande.
+
+>[!ENDSHADEBOX]
 
 I componenti consentono di personalizzare i rapporti con dimensioni, metriche e periodi di tempo diversi.
 

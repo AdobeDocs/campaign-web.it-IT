@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # Applicare temi al contenuto dell’e-mail {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="Applicare un tema all’e-mail"
 >abstract="Seleziona un tema per l’e-mail per applicare rapidamente uno stile specifico che sia adatto al brand e alla progettazione."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come lavorare entro i limiti del tema, creare un tema di stile riutilizzabile da un modello di contenuto e applicare temi predefiniti o personalizzati alle e-mail e ai modelli, in modo da poter fornire progettazioni coerenti con il brand più rapidamente e con meno sforzo.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -86,11 +92,11 @@ Per definire un tema che puoi sfruttare nei contenuti delle e-mail future, segui
 
 1. Per iniziare, crea un nuovo [modello di contenuto](../content/create-email-templates.md).
 
-1. Select l&#39;opzione **[!UICONTROL Crea o modifica temi]**.
+1. Selezionare l&#39;opzione **[!UICONTROL Crea o modifica temi]**.
 
    ![Editor modelli di contenuto con l&#39;opzione Crea o modifica temi](assets/theme-create.png)
 
-1. Select è un tema Adobe. In questo esempio, seleziona il **[!UICONTROL tema predefinito]** e fai clic su **[!UICONTROL Crea]**.
+1. Seleziona un tema Adobe. In questo esempio, seleziona il **[!UICONTROL tema predefinito]** e fai clic su **[!UICONTROL Crea]**.
 
    ![Selettore tema con tema predefinito selezionato e pulsante Crea](assets/theme-select.png)
 
@@ -108,7 +114,7 @@ Per definire un tema che puoi sfruttare nei contenuti delle e-mail future, segui
 
 1. Dalla scheda **[!UICONTROL Colori]**:
 
-   * Utilizza il pulsante **[!UICONTROL Modifica]** per impostare una **[!UICONTROL palette di colori]** con i colori predefiniti per il tuo marchio. Select ha un **[!UICONTROL predefinito]** per creare rapidamente una combinazione di colori o regolare singolarmente ogni colore del tema. Puoi anche utilizzare una combinazione di entrambi.
+   * Utilizza il pulsante **[!UICONTROL Modifica]** per impostare una **[!UICONTROL palette di colori]** con i colori predefiniti per il tuo marchio. Seleziona un **[!UICONTROL predefinito]** per creare rapidamente una combinazione di colori o regolare singolarmente ogni colore del tema. Puoi anche utilizzare una combinazione di entrambi.
 
      ![Animazione di modifica della tavolozza colori tema con predefiniti e colori personalizzati](assets/theme-colors.gif)
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 18%
+source-wordcount: '681'
+ht-degree: 17%
 ---
 # Progettare il file di estrazione {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 18%
 >id="acw_directmail_properties_content"
 >title="Contenuto"
 >abstract="In questa sezione, specifica le colonne da visualizzare nel file di estrazione. Al termine, puoi visualizzare l’anteprima del file di estrazione utilizzando il pulsante **Simula contenuto**."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare le proprietà del file di estrazione, incluso un nome di file personalizzato con gli attributi del database e le relative colonne, in modo che il file contenga i dati di cui il provider di direct mailing ha bisogno.
+
+>[!ENDSHADEBOX]
 
 Per progettare il contenuto del file di estrazione generato dalla consegna di direct mailing, fai clic sul pulsante **[!UICONTROL Modifica contenuto]** nella pagina di consegna, quindi configura le proprietà e il contenuto del file.
 

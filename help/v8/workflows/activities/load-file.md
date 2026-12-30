@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 36%
+source-wordcount: '1319'
+ht-degree: 35%
 ---
 # Attività Load file {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 36%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="Rifiuta la gestione della transizione in uscita per i valori rifiutati"
 >abstract="Rifiuta la gestione della transizione in uscita per i valori rifiutati"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare l&#39;importazione di un file esterno caricando un campione per definirne la struttura, selezionando l&#39;origine del file di destinazione e specificando come vengono gestiti gli errori di caricamento per inserire dati esterni nel flusso di lavoro.
+
+>[!ENDSHADEBOX]
 
 L’attività **Carica file** è un’attività di **gestione dati**. Utilizza questa attività per lavorare con profili e dati memorizzati in un file esterno. I profili e i dati non vengono aggiunti al database, ma tutti i campi nel file di input sono disponibili per [personalization](../../personalization/gs-personalization.md), per aggiornare profili o qualsiasi altra tabella.
 
@@ -72,7 +78,7 @@ Segui questi passaggi per configurare il file di esempio utilizzato per definire
 
 1. Aggiungi un&#39;attività **Load file** nel flusso di lavoro.
 
-1. Seleziona il file di esempio da utilizzare per definire la struttura di file prevista. A tale scopo, fare clic sul pulsante **Seleziona file** nella sezione **[!UICONTROL File di esempio]** e selezionare il file locale da utilizzare.
+1. Select il file di esempio da utilizzare per definire la struttura di file prevista. A tale scopo, fare clic sul pulsante **File Select** nella sezione **[!UICONTROL File di esempio]** e selezionare il file locale da utilizzare.
 
    >[!NOTE]
    >
@@ -132,7 +138,7 @@ Per definire il file di destinazione da caricare, effettua le seguenti operazion
 
 1. Nella sezione **[!UICONTROL File di destinazione]**, specifica l&#39;azione da eseguire durante il recupero del file da caricare sul server.
 
-   * **[!UICONTROL Carica file dal computer locale]**: seleziona il file da caricare dal computer.
+   * **[!UICONTROL Carica file dal computer locale]**: esegui il Select del file da caricare dal computer.
 
    * **[!UICONTROL Specificato nella transizione]**: carica il file specificato nella transizione in entrata in arrivo da un&#39;attività precedente, ad esempio **[!UICONTROL Trasferisci file]**.
 

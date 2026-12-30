@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '330'
-ht-degree: 47%
+source-wordcount: '370'
+ht-degree: 42%
 ---
 # Importare il contenuto dell’e-mail {#existing-content}
 
@@ -22,6 +22,12 @@ ht-degree: 47%
 >id="acw_deliveries_email_import_content"
 >title="Utilizzare un contenuto e-mail esistente"
 >abstract="E-mail designer consente di importare contenuti HTML esistenti. Tali contenuti possono essere un file HTML con un foglio di stile incorporato o una cartella .zip con il file HTML, il foglio di stile (.css) e le immagini."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come importare un file HTML o un pacchetto ZIP nel Designer e-mail, convertire il contenuto da modificare e salvare l&#39;e-mail risultante come modello, in modo da poter riutilizzare il contenuto HTML già in tuo possesso.
+
+>[!ENDSHADEBOX]
 
 Puoi importare i contenuti HTML esistenti in E-mail designer. Tali contenuti possono essere:
 

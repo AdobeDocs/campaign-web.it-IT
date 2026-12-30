@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 27%
+source-wordcount: '1164'
+ht-degree: 26%
 ---
 # Dashboard di avvisi di consegna {#delivery-alerting-dashboards}
 
@@ -22,6 +22,12 @@ ht-degree: 27%
 >id="acw_delivery_alerting_dashboards"
 >title="Dashboard di avvisi di consegna"
 >abstract="Avvisi di consegna è un sistema di gestione degli avvisi che consente ai gruppi di utenti di ricevere automaticamente le notifiche e-mail con le informazioni sulle esecuzioni della propria consegna. Le dashboard di avvisi di consegna ti consentono di specificare chi riceverà gli avvisi e-mail, scegliere e configurare i criteri di avviso da utilizzare per l’invio e accedere alla cronologia di tutte le notifiche inviate."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un dashboard di avvisi di consegna e gestire quelli esistenti, in modo da poter scegliere chi riceve gli avvisi e-mail, configurare i criteri di avviso e accedere alla cronologia delle notifiche inviate.
+
+>[!ENDSHADEBOX]
 
 Le dashboard di avvisi di consegna ti consentono di specificare chi riceverà gli avvisi e-mail, scegliere e configurare i criteri di avviso da utilizzare per l’invio e accedere alla cronologia di tutte le notifiche inviate. Sono accessibili dal menu **Avvisi di consegna** nel riquadro di navigazione a sinistra, nella scheda **Dashboard**.
 
@@ -57,7 +63,7 @@ Per creare un dashboard di consegna, segui questi passaggi:
 
 1. Denomina il dashboard nel campo **Etichetta**. Il campo **Nome interno** è compilato automaticamente e di sola lettura.
 
-1. Nel campo **Seleziona gruppo di avvisi**, specifica il **gruppo di operatori** per ricevere gli avvisi inviati da questo dashboard. Tutti i membri del gruppo di operatori selezionato riceveranno gli avvisi.
+1. Nel campo **Gruppo di avvisi di Select**, specificare il **gruppo di operatori** per ricevere gli avvisi inviati da questo dashboard. Tutti i membri del gruppo di operatori selezionato riceveranno gli avvisi.
 
    Ulteriori informazioni sulle autorizzazioni e sui gruppi di operatori nella [documentazione di Adobe Campaign v8 (console)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/admin/permissions/gs-permissions){target="_blank"}
 

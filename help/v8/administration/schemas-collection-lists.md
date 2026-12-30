@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 3%
+source-wordcount: '220'
+ht-degree: 2%
 ---
 # Aggiungere elenchi di raccolte {#collection-lists}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere collegamenti di raccolta alla definizione della schermata dello schema Destinatari e selezionare elenchi personalizzati correlati, ad esempio acquisti, in modo che i dati correlati vengano visualizzati in una scheda dedicata delle schermate del profilo.
+
+>[!ENDSHADEBOX]
 
 La sezione **Elenco di elenchi personalizzati** ti consente di definire collegamenti di raccolta, ad esempio acquisti. I dati correlati vengono quindi visualizzati nelle schermate del profilo tramite una scheda dedicata.
 
@@ -28,13 +34,13 @@ Per aggiungere elenchi di raccolte:
 
 1. Accedi al menu **[!UICONTROL Schemi]** e individua gli schemi modificabili utilizzando i filtri.
 
-1. Selezionare il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
+1. Select il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
 
-1. Fai clic sull&#39;icona con i puntini di sospensione e scegli **[!UICONTROL Seleziona elenchi personalizzati]**.
+1. Fai clic sull&#39;icona con i puntini di sospensione e scegli **[!UICONTROL Elenchi personalizzati Select]**.
 
    ![Creazione elenchi di raccolte](assets/schemas-collection1.png)
 
-1. Seleziona uno degli elenchi personalizzati disponibili, ad esempio acquisti, quindi fai clic su **[!UICONTROL Conferma]**.
+1. Select è uno degli elenchi personalizzati disponibili, ad esempio acquisti, quindi fai clic su **[!UICONTROL Conferma]**.
 
    ![Creazione elenchi di raccolte](assets/schemas-collection2.png)
 

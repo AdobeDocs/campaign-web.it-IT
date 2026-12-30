@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 26%
+source-wordcount: '410'
+ht-degree: 24%
 ---
 # Introduzione ai rapporti sulle campagne {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aprire le dashboard delle campagne da [!UICONTROL Campagne] ed esplorare i dati di reporting per canale, quindi filtrare i risultati per consegne selezionate, intervalli di tempo, cartelle o regole di query per concentrare l&#39;analisi.
+
+>[!ENDSHADEBOX]
 
 I **Rapporti sulla campagna** forniscono una panoramica completa sulla **campagna**, con tutte le informazioni pertinenti, relative alle diverse consegne incluse. Questi rapporti offrono un’analisi dettagliata delle prestazioni di ogni consegna per canale, inclusi i tassi di successo, il coinvolgimento del pubblico e altre metriche chiave. Ti aiutano a valutare l’efficacia e l’impatto complessivi della campagna.
 

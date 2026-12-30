@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e6ff21d3-dec6-4298-8590-7c749fffaf78
     internal-label: Content and assets
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '542'
+source-wordcount: '577'
 ht-degree: 2%
 ---
 # Creare e gestire i brand personali {#brands}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come impostare i profili di prodotto necessari per accedere ai brand in [!DNL Adobe Campaign Web], creare le linee guida manualmente o da un documento e designare un brand predefinito in base al quale valutare automaticamente il contenuto.
+
+>[!ENDSHADEBOX]
 
 Le linee guida per il brand sono un set completo di regole e standard che definiscono l’identità visiva e verbale di un brand. Servono come riferimento per garantire una rappresentazione coerente del marchio in tutti i canali di marketing e comunicazione.
 
@@ -38,7 +44,7 @@ Per accedere al menu **[!UICONTROL Marchi]** in [!DNL Adobe Campaign Web], è ne
 
    ![Pagina principale di Admin Console che mostra l&#39;accesso al prodotto Campaign](assets/brands_admin_1.png)
 
-1. Selezionare **[!DNL Product profile]** in base al livello di autorizzazioni che si desidera concedere all&#39;utente.
+1. Select **[!DNL Product profile]** in base al livello di autorizzazioni che si desidera concedere all&#39;utente.
 
    ![Selezione profilo prodotto in Admin Console](assets/brands_admin_2.png)
 

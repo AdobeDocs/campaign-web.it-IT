@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 13%
+source-wordcount: '401'
+ht-degree: 11%
 ---
 # Visualizzare in anteprima il contenuto del messaggio {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare profili, profili di test o abbonati push in [!UICONTROL Simulare contenuto], esaminare anteprime di consegna personalizzate e regolare la visualizzazione sul desktop o sul cellulare dei messaggi e-mail, in modo da poter controllare il contenuto prima di inviarlo.
+
+>[!ENDSHADEBOX]
 
 Utilizza la funzionalità di simulazione dei contenuti di [!DNL Campaign] per visualizzare in anteprima il contenuto del messaggio prima di inviarlo. Questa funzione ti consente di controllare la personalizzazione e controllare come il messaggio viene visualizzato ai destinatari.
 
@@ -31,7 +37,7 @@ Per visualizzare in anteprima il contenuto della consegna, segui questi passaggi
 
    ![Immagine che mostra il pulsante Simula contenuto](assets/simulate-button.png){zoomable="yes"}
 
-1. Seleziona i profili da utilizzare per l’anteprima del contenuto. Per eseguire questa azione, fai clic sul pulsante **[!UICONTROL Aggiungi profili di test]** (per e-mail e SMS) o sul pulsante **[!UICONTROL Aggiungi abbonati]** (per le notifiche push).
+1. Select i profili da utilizzare per l’anteprima del contenuto. Per eseguire questa azione, fai clic sul pulsante **[!UICONTROL Aggiungi profili di test]** (per e-mail e SMS) o sul pulsante **[!UICONTROL Aggiungi abbonati]** (per le notifiche push).
 
 1. Combina profili e profili di test per visualizzare in anteprima il messaggio e-mail o SMS.
 

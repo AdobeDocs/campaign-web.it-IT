@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 48%
+source-wordcount: '422'
+ht-degree: 44%
 ---
 # Introduzione ai rapporti globali {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 48%
 >id="acw_campaign_reporting_global_report"
 >title="Rapporto globale"
 >abstract="I rapporti globali offrono un modo potente ed efficiente di analizzare le prestazioni della campagna. Questi rapporti forniscono una visualizzazione consolidata del traffico chiave e delle metriche di coinvolgimento per ogni canale all’interno della campagna."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere alle dashboard da [!UICONTROL Reports] e rivedere le metriche di canale consolidate, quindi filtrare i dati di reporting per intervallo di tempo, cartella o regole di query per concentrare l&#39;analisi sugli elementi importanti.
+
+>[!ENDSHADEBOX]
 
 I **Rapporti globali** sono un valido strumento e offrono un riepilogo consolidato complessivo delle metriche di traffico e coinvolgimento per ogni canale all’interno di un’istanza Campaign. Questi rapporti sono costituiti da vari widget, ciascuno dei quali offre una prospettiva distinta sulle prestazioni della campagna o della consegna.
 

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
+source-wordcount: '1533'
 ht-degree: 24%
 ---
 # Utilizzare le regole di business (tipologie) {#typologies}
@@ -34,6 +34,12 @@ ht-degree: 24%
 >id="acw_business_rules_typology_rules_type"
 >title="Filtro"
 >abstract=" Sono disponibili due tipi di regole di tipologia: le regole di <br/><br/>**controllo** che garantiscono la qualità e la validità del messaggio prima dell’invio, ad esempio la visualizzazione del carattere, la lunghezza dell’SMS, il formato dell’indirizzo o l’abbreviazione dell’URL, e le regole di <br/><br/>**filtro** che escludono i segmenti del pubblico target in base a criteri specifici, ad esempio, età, posizione, Paese o numeri di telefono."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare le tipologie per raggruppare le regole business, creare tipologie e regole di tipologia e applicarle ai messaggi, in modo da controllare, filtrare e monitorare l&#39;invio delle consegne.
+
+>[!ENDSHADEBOX]
 
 ## Informazioni sulle tipologie
 
@@ -139,13 +145,13 @@ Queste sono le proprietà principali da definire durante la creazione di una nuo
 
    +++Fasi
 
-   Specifica a quale punto del ciclo di vita della consegna verrà applicata la regola. Selezionare il valore nell&#39;elenco a discesa **[!UICONTROL Fase]**:
+   Specifica a quale punto del ciclo di vita della consegna verrà applicata la regola. Select il valore nell&#39;elenco a discesa **[!UICONTROL Fase]**:
 
    * **[!UICONTROL All&#39;inizio del targeting]**: impedisce l&#39;esecuzione del passaggio di personalizzazione in caso di errori.
 
-   * **[!UICONTROL Dopo il targeting]**: selezionare questa fase se è necessario conoscere il volume della destinazione per applicare la regola di controllo. Ad esempio, la regola di controllo **[!UICONTROL Verifica dimensione bozza]** si applica dopo ogni fase di targeting. Questa regola impedisce la personalizzazione dei messaggi se sono presenti troppi destinatari della bozza.
+   * **[!UICONTROL Dopo il targeting]**: esegui il Select di questa fase se devi conoscere il volume della destinazione per applicare la regola di controllo. Ad esempio, la regola di controllo **[!UICONTROL Verifica dimensione bozza]** si applica dopo ogni fase di targeting. Questa regola impedisce la personalizzazione dei messaggi se sono presenti troppi destinatari della bozza.
 
-   * **[!UICONTROL All&#39;inizio della personalizzazione]**: selezionare questa fase se il controllo riguarda l&#39;approvazione della personalizzazione dei messaggi. La personalizzazione dei messaggi viene eseguita durante la fase di analisi.
+   * **[!UICONTROL All&#39;inizio della personalizzazione]**: Select questa fase se il controllo riguarda l&#39;approvazione della personalizzazione dei messaggi. La personalizzazione dei messaggi viene eseguita durante la fase di analisi.
 
    * **[!UICONTROL Al termine dell&#39;analisi]**: applica controlli che richiedono la personalizzazione completa dei messaggi.
 
@@ -200,7 +206,7 @@ Ora definiamo i parametri aggiuntivi. In questa schermata, puoi comunque modific
 
    Per impostazione predefinita, l’ordine delle regole di tipologia è impostato su 50. Adatta questo valore per gestire la sequenza in cui le regole di tipologia verranno eseguite quando più regole dello stesso tipo vengono eseguite durante la stessa fase di elaborazione dei messaggi. Ad esempio, una regola di filtro con un ordine di esecuzione di 20 viene eseguita prima di una regola di filtro con un ordine di esecuzione di 30.
 
-1. Selezionare un **[!UICONTROL canale]** da associare alla regola.
+1. Select: **[!UICONTROL Canale]** da associare alla regola.
 
 È ora possibile fare riferimento alla regola in una tipologia per applicarla ai messaggi.
 
@@ -210,11 +216,11 @@ Per fare riferimento a una o più regole in una tipologia, effettua le seguenti 
 
 1. Passa alla scheda **[!UICONTROL Tipologia]** e apri la tipologia in cui desideri fare riferimento alle regole.
 
-1. Seleziona la scheda **[!UICONTROL Regole di tipologia]** e fai clic sul pulsante **[!UICONTROL Aggiungi regole)]**.
+1. Select la scheda **[!UICONTROL Regole di tipologia]** e fare clic sul pulsante **[!UICONTROL Aggiungi regole)]**.
 
    ![Aggiungi interfaccia regole di tipologia](assets/business-rules-reference.png)
 
-1. Seleziona una o più regole di tipologia da associare alla tipologia e confermare.
+1. Select una o più regole di tipologia da associare alla tipologia e confermare.
 
    ![Salva interfaccia regole di tipologia](assets/business-rules-typology-save.png)
 

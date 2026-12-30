@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '359'
-ht-degree: 40%
+source-wordcount: '390'
+ht-degree: 36%
 ---
 # Gestire gli abbonati {#manage-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come aggiungere profili a un servizio di abbonamento esistente e inviare messaggi di conferma, quindi rimuovere gli abbonati manualmente o automaticamente, in modo da mantenere accurati gli elenchi degli abbonati.
+
+>[!ENDSHADEBOX]
 
 Dopo aver [creato un servizio](manage-services.md#create-service), puoi aggiungere utenti iscritti, annullare l’iscrizione dei destinatari e inviare messaggi agli iscritti al servizio.
 
@@ -35,7 +41,7 @@ Per aggiungere manualmente degli utenti iscritti, segui i passaggi seguenti.
 
    ![Schermata che mostra la scheda Sottoscrittori nell&#39;interfaccia dei servizi di abbonamento.](assets/service-subscribers-tab.png){zoomable="yes"}
 
-1. Selezionare i profili da aggiungere dall&#39;elenco e fare clic su **[!UICONTROL Conferma]**.
+1. Select i profili che desideri aggiungere dall&#39;elenco e fai clic su **[!UICONTROL Conferma]**.
 
    ![Schermata che mostra l&#39;interfaccia di selezione del profilo per l&#39;aggiunta dei sottoscrittori.](assets/service-subscribers-select-profiles.png){zoomable="yes"}
 

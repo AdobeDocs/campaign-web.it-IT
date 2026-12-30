@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
+source-wordcount: '506'
 ht-degree: 11%
 ---
 # Arricchire i messaggi transazionali con i dati del profilo{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare un messaggio transazionale, definire il tipo di evento, impostare le impostazioni di arricchimento e definire il contenuto, in modo da poter personalizzare i messaggi con i dati del database di Adobe Campaign prima di convalidarli e inviarli.
+
+>[!ENDSHADEBOX]
 
 Questa funzionalità ti consente di personalizzare i messaggi transazionali collegando i campi del database di Adobe Campaign al contenuto dei messaggi. Puoi selezionare mappature target, colonne di arricchimento e una chiave di riconciliazione per garantire una personalizzazione accurata e in tempo reale, mantenendo al contempo le soglie di prestazioni.
 
@@ -50,7 +56,7 @@ Innanzitutto, devi creare un nuovo messaggio sulle transazioni.
 
 Quindi, devi definire l’evento come basato su profili per eseguire il targeting dei dati contenuti nel database di Adobe Campaign.
 
-1. Nella sezione **Tipo evento**, seleziona **Seleziona tipo evento**, quindi scegli se desideri utilizzare un tipo di evento esistente o crearne uno tuo.
+1. Nella sezione **Tipo evento**, seleziona **Tipo evento Select**, quindi scegli se desideri utilizzare un tipo evento esistente o crearne uno tuo.
 
    >[!NOTE]
    >

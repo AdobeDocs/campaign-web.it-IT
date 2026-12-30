@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 11%
+source-wordcount: '629'
+ht-degree: 10%
 ---
 # Consegna automatizzata {#automated-delivery}
 
@@ -21,6 +21,12 @@ ht-degree: 11%
 >id="acw_orchestration_automated-delivery"
 >title="Attività di consegna automatizzata"
 >abstract="L’attività **Consegna automatizzata** viene utilizzata per l’automazione: crea o riutilizza una consegna nel flusso di lavoro, quindi scegli l’azione da eseguire (preparazione, preparazione e avvio, invio di una bozza, ecc.). Puoi selezionare una consegna esplicita esistente creata al di fuori del flusso di lavoro, oppure crearne una nuova da un modello ogni volta che l’attività viene eseguita."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scegliere l&#39;origine di consegna per un&#39;attività di consegna automatica, selezionare l&#39;azione da eseguire e configurare le transizioni in uscita con uno script opzionale per adattare l&#39;attività alla tua logica.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Consegna automatica** ti consente di creare, configurare ed eseguire azioni di consegna direttamente all&#39;interno del flusso di lavoro. Utilizzala quando desideri eseguire una consegna predefinita in un programma o come parte di un flusso automatico, oppure quando desideri generare una nuova consegna da un modello ogni volta che l’attività viene eseguita.
 

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 27%
+source-wordcount: '1301'
+ht-degree: 26%
 ---
 # Attività Transfer file {#transfer-file}
 
@@ -48,6 +48,12 @@ ht-degree: 27%
 >title="Trasferimento origine file"
 >abstract="Immetti il nome file desiderato."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere un protocollo e un&#39;operazione di trasferimento dei file, definire la destinazione del server remoto e configurare la cronologia dei file, quindi esaminare le opzioni avanzate e la gestione degli errori per ricevere o inviare i file in modo affidabile.
+
+>[!ENDSHADEBOX]
+
 L&#39;attività **Transfer file** è un&#39;attività **Data Management**. Consente di ricevere o inviare file, verificare la presenza di file o elencarli su un server. Il protocollo utilizzato può essere un protocollo da server a server o HTTP.
 
 >[!NOTE]
@@ -63,7 +69,7 @@ Per configurare l&#39;attività **Trasferisci file**, eseguire la procedura segu
    * Per il protocollo HTTP, selezionare **[!UICONTROL Download Web]**. Questo consente di eseguire un’operazione GET o POST per scaricare un file su un URL esplicito, un account esterno o un’istanza di Adobe Campaign.
    * Per altri protocolli server-to-server e azioni correlate, selezionare **[!UICONTROL Trasferimento file]**.
 
-1. Seleziona l’azione da eseguire con l’attività. Le azioni disponibili dipendono dal tipo di trasferimento selezionato. Per ulteriori informazioni, espandi le sezioni seguenti.
+1. Select l’azione da eseguire con l’attività. Le azioni disponibili dipendono dal tipo di trasferimento selezionato. Per ulteriori informazioni, espandi le sezioni seguenti.
 
    +++Azioni disponibili con attività di tipo **Trasferimento file**
 

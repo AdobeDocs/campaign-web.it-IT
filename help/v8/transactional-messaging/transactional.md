@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 13%
+source-wordcount: '294'
+ht-degree: 11%
 ---
 # Informazioni sulla messaggistica transazionale {#transactional-messaging}
 
@@ -25,6 +25,12 @@ ht-degree: 13%
 >id="acw_transacmessages"
 >title="Messaggistica transazionale"
 >abstract="La messaggistica transazionale è un modulo specializzato di Adobe Campaign progettato per gestire i messaggi attivati."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare gli eventi dei tuoi sistemi informativi per attivare messaggi personalizzati e dove trovare elenchi di messaggi transazionali, modelli e cronologia di esecuzione, in modo da poter inviare notifiche come le conferme degli ordini.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!CONTEXTUALHELP]

@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 34%
+source-wordcount: '722'
+ht-degree: 33%
 ---
 # Rapporti globali per il canale SMS {#campaign-reports-sms}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere i riepiloghi di consegna SMS a livello di canale, analizzare i dati di pubblico di destinazione e interpretare le statistiche di consegna in modo da comprendere messaggi di successo, errori e quarantene in tutta l&#39;istanza Campaign.
+
+>[!ENDSHADEBOX]
 
 I rapporti globali forniscono agli utenti una panoramica completa delle metriche di traffico e coinvolgimento a livello di canale.
 

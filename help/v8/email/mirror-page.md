@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 19%
+source-wordcount: '440'
+ht-degree: 17%
 ---
 # Pagina mirror {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aggiungere una versione online del tuo messaggio e-mail inserendo il collegamento predefinito per il blocco di personalizzazione della pagina speculare e come Adobe Campaign controlla la generazione di pagine speculari, in modo che i destinatari possano ancora visualizzare il messaggio quando si verificano problemi di rendering.
+
+>[!ENDSHADEBOX]
 
 La pagina mirror è una versione online della tua e-mail. L’aggiunta di un collegamento alla pagina speculare è una buona pratica nel marketing via e-mail. Gli utenti possono accedere alla pagina speculare di un’e-mail, ad esempio, se riscontrano problemi di rendering o immagini interrotte quando la visualizzano nella casella in entrata. La disponibilità di una versione online è consigliata anche per motivi di accessibilità o per incoraggiare la condivisione tramite social network.
 
@@ -39,7 +45,7 @@ In Adobe Campaign, inserisci un collegamento alla pagina speculare nel contenuto
 
 Per aggiungere un collegamento a una pagina speculare nell’e-mail, effettua le seguenti operazioni:
 
-1. Selezionare un elemento (testo o immagine) e fare clic su **[!UICONTROL Inserisci collegamento]** nella barra degli strumenti contestuale.
+1. Select un elemento (testo o immagine) e fare clic su **[!UICONTROL Inserisci collegamento]** nella barra degli strumenti contestuale.
 
    ![Barra degli strumenti contestuale che mostra l&#39;opzione Inserisci collegamento](assets/message-tracking-mirror-page.png){zoomable="yes"}
 

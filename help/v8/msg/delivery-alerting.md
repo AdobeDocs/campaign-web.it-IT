@@ -22,12 +22,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 2%
+source-wordcount: '358'
+ht-degree: 1%
 ---
 # Introduzione all’avviso di consegna {#gs-delivery-alerting}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come leggere il contenuto delle notifiche e-mail degli avvisi di consegna e configurare gli avvisi di consegna, in modo che i gruppi di utenti possano monitorare le esecuzioni delle consegne e reagire rapidamente ai problemi.
+
+>[!ENDSHADEBOX]
 
 Gli avvisi sulla consegna sono un sistema di gestione degli avvisi che consente ai gruppi di utenti di ricevere automaticamente le notifiche e-mail con le informazioni sulle esecuzioni della consegna. I destinatari monitorano le consegne in corso elaborate da Adobe Campaign e intraprendono azioni appropriate in caso di problemi.
 

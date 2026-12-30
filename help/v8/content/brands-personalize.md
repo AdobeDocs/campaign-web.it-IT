@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1032'
 ht-degree: 1%
 ---
 # Personalizzare il brand {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come definire la tua identità del brand in [!UICONTROL Informazioni sul brand], stabilire gli standard linguistici in [!UICONTROL Stile scrittura] e specificare le linee guida visive per immagini e colori, in modo che il contenuto rimanga coerente tra i canali.
+
+>[!ENDSHADEBOX]
 
 Per creare un kit completo per il brand che garantisca la coerenza tra tutti i contenuti e i canali, configura le quattro schede seguenti, ciascuna incentrata su un aspetto diverso dell’identità del brand:
 
@@ -110,7 +116,7 @@ La sezione **[!UICONTROL Stile di scrittura]** descrive gli standard per la scri
       <td>Non esagerare con le funzionalità dei prodotti.</td>
     </tr>
     <tr>
-      <td>Utilizzo tag</td>
+      <td>Utilizzo tagline</td>
       <td>Posiziona la tagline sotto il logo su tutte le risorse di marketing digitale.</td>
       <td>Non modificare o tradurre la tagline.</td>
     </tr>
@@ -256,13 +262,13 @@ Per personalizzare il **[!UICONTROL contenuto visivo]**:
 
 1. Dopo aver impostato la linea guida, l&#39;eccezione o l&#39;esclusione, fai clic su **[!UICONTROL Aggiungi]**.
 
-1. Per aggiungere un&#39;immagine che mostra l&#39;utilizzo corretto, selezionare **[!UICONTROL Esempio]** e fare clic su **[!UICONTROL Seleziona immagine]**. È inoltre possibile aggiungere un’immagine che mostra un utilizzo errato come esempio di esclusione.
+1. Per aggiungere un&#39;immagine che mostra l&#39;utilizzo corretto, selezionare **[!UICONTROL Esempio]** e fare clic su **[!UICONTROL Immagine Select]**. È inoltre possibile aggiungere un’immagine che mostra un utilizzo errato come esempio di esclusione.
 
    ![Aggiungi un&#39;immagine come esempio](assets/brands-13.png)
 
-1. Seleziona una linea guida o un’esclusione da aggiornare o eliminare.
+1. Select una delle linee guida o esclusione da aggiornare o eliminare.
 
-1. Seleziona una linea guida o un’esclusione per aggiornarla. Fai clic sull&#39;icona ![Testo alternativo immagine immersione](assets/do-not-localize/Smock_Delete_18_N.svg "Elimina")per eliminarlo.
+1. Select è la tua linea guida o esclusione per aggiornarla. Fai clic sull&#39;icona ![Testo alternativo immagine immersione](assets/do-not-localize/Smock_Delete_18_N.svg "Elimina")per eliminarlo.
 
    ![Elimina esclusione o linea guida](assets/brands-14.png)
 

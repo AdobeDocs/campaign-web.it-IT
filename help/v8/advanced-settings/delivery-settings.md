@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3646'
+source-wordcount: '3681'
 ht-degree: 41%
 ---
 # Configurare le impostazioni di consegna {#del-settings}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare le impostazioni tecniche di consegna, incluse le regole di tipologia, il pubblico, la consegna, il tracciamento e le opzioni dei nuovi tentativi, in modo da sapere quali parametri definisce un modello e quali consegna può essere sovraccaricata.
+
+>[!ENDSHADEBOX]
 
 Le impostazioni di consegna sono **parametri tecnici di consegna** definiti nel modello di consegna. Possono essere sovraccarichi per ogni consegna. Queste impostazioni sono disponibili tramite il pulsante **Impostazioni** disponibile quando si modifica una consegna o un modello di consegna.
 

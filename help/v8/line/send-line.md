@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
-ht-degree: 4%
+source-wordcount: '629'
+ht-degree: 3%
 ---
 
 # Inviare un messaggio LINE {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna LINE, selezionare un pubblico, definire contenuti di testo, immagini o video, pianificarli e inviarli, in modo da poter raggiungere gli abbonati LINE con il messaggio giusto.
+
+>[!ENDSHADEBOX]
 
 Puoi creare e inviare messaggi LINE ai tuoi abbonati utilizzando contenuti di testo, immagini o video. Le consegne LINE possono essere create come consegne autonome o aggiunte a un flusso di lavoro.
 
@@ -57,7 +63,7 @@ Questa pagina illustra come creare una consegna LINE indipendente, ma gli stessi
 
 ## Selezionare il pubblico {#audience}
 
-1. Fai clic su **[!UICONTROL Seleziona pubblico]** per eseguire il targeting di un pubblico esistente o crearne uno. Il targeting per le consegne LINE si basa su **[!UICONTROL Abbonamenti visitatore]**. [Ulteriori informazioni sui tipi di pubblico](../audience/about-recipients.md)
+1. Fai clic su **[!UICONTROL Pubblico Select]** per eseguire il targeting di un pubblico esistente o generarne uno. Il targeting per le consegne LINE si basa su **[!UICONTROL Abbonamenti visitatore]**. [Ulteriori informazioni sui tipi di pubblico](../audience/about-recipients.md)
 
 1. Attiva l&#39;opzione **[!UICONTROL Abilita gruppo di controllo]** per impostare un gruppo di controllo e misurare l&#39;impatto della consegna. I messaggi non vengono inviati a tale gruppo di controllo, pertanto puoi confrontare il comportamento della popolazione che ha ricevuto il messaggio con quello dei contatti che non lo hanno fatto. [Ulteriori informazioni](../audience/control-group.md)
 

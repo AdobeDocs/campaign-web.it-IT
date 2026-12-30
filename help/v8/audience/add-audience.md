@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 39%
+source-wordcount: '416'
+ht-degree: 35%
 ---
 # Selezionare un pubblico esistente {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 39%
 >id="acw_deliveries_email_audience_select"
 >title="Selezionare un pubblico esistente"
 >abstract="Sfoglia l’elenco per selezionare un pubblico esistente. Utilizza l’icona “Mostra filtri” per filtrare l’elenco o seleziona una cartella specifica."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come scegliere un pubblico esistente per una consegna, restringere l&#39;elenco con la selezione delle cartelle e i filtri e rivedere la popolazione target, in modo da poter definire chi riceve il messaggio.
+
+>[!ENDSHADEBOX]
 
 Questa sezione spiega come selezionare un pubblico esistente durante la definizione della popolazione target di una consegna. Quando definisci il target principale di una consegna, puoi anche:
 * [Crea un pubblico una tantum](one-time-audience.md) utilizzando il modellatore di query.
@@ -34,9 +40,9 @@ I tipi di pubblico che possono essere oggetto di targeting nelle consegne sono a
 
 Per selezionare un pubblico esistente per il messaggio, segui questi passaggi:
 
-1. Dalla sezione **Pubblico** dell&#39;assistente alla creazione della consegna, fai clic sul pulsante **[!UICONTROL Seleziona pubblico]**, quindi scegli **[!UICONTROL Seleziona pubblico]**.
+1. Dalla sezione **Pubblico** dell&#39;assistente alla creazione della consegna, fai clic sul pulsante **[!UICONTROL Pubblico Select]**, quindi scegli **[!UICONTROL Pubblico Select]**.
 
-   [Questa schermata mostra il pulsante **Seleziona pubblico** nell&#39;assistente per la creazione della consegna.](assets/create-audience.png){zoomable="yes"}
+   [Questa schermata mostra il pulsante **Pubblico Select** nell&#39;assistente alla creazione della consegna.](assets/create-audience.png){zoomable="yes"}
 
 1. In questa schermata vengono visualizzati tutti i tipi di pubblico esistenti per la cartella corrente.
 

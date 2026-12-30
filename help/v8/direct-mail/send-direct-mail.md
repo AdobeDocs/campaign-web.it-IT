@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '573'
-ht-degree: 9%
+source-wordcount: '606'
+ht-degree: 8%
 ---
 # Anteprima e invio di una consegna direct mailing {#send-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come visualizzare in anteprima il file di estrazione con i profili di test, inviare bozze e inviare la consegna di direct mailing, in modo da poter verificare la personalizzazione prima di generare il file per il tuo provider.
+
+>[!ENDSHADEBOX]
 
 Una volta configurato il file di estrazione per la consegna di direct mailing, utilizza i profili di test per visualizzarlo in anteprima. Se è incluso un contenuto personalizzato, esamina come questo contenuto viene visualizzato nelle colonne utilizzando i dati del profilo di test. In questo modo il contenuto del file viene riprodotto correttamente e gli elementi personalizzati vengono incorporati in modo appropriato.
 

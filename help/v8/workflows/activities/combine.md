@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '950'
-ht-degree: 66%
+source-wordcount: '984'
+ht-degree: 64%
 ---
 # Combina {#combine}
 
@@ -22,6 +22,12 @@ ht-degree: 66%
 >id="acw_orchestration_combine"
 >title="Attività Combina"
 >abstract="L’attività **Combina** consente di eseguire la segmentazione sulla popolazione in entrata. Puoi quindi combinare più popolazioni, escluderne una parte o mantenere solo i dati comuni a più target."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare l&#39;attività Combina per le popolazioni in arrivo, scegliere le operazioni di unione, intersezione o esclusione e applicare esempi di combinazione di gruppi target in modo da poter perfezionare il flusso di lavoro raggiunto.
+
+>[!ENDSHADEBOX]
 
 L’attività **Combina** è un’attività di **targeting**. Questa attività consente di eseguire la segmentazione sulla popolazione in entrata. Puoi quindi combinare più popolazioni, escluderne una parte o mantenere solo i dati comuni a più target. Di seguito sono riportati i tipi di segmentazione disponibili:
 
@@ -56,7 +62,7 @@ Segui questi passaggi comuni per configurare l&#39;attività **Combina**:
 
 1. Aggiungi più attività, ad esempio **Genera pubblico** attività, per formare almeno due rami di esecuzione diversi.
 1. Aggiungi un’attività **Combina** ad uno dei rami precedenti.
-1. Seleziona il tipo di segmentazione: [unione](#union), [intersezione](#intersection) o [esclusione](#exclusion).
+1. Select il tipo di segmentazione: [unione](#union), [intersezione](#intersection) o [esclusione](#exclusion).
 1. Fai clic su **Continua**.
 1. Nella sezione **Imposta per partecipare**, controlla tutte le attività precedenti a cui desideri partecipare.
 
@@ -70,7 +76,7 @@ Segui questi passaggi comuni per configurare l&#39;attività **Combina**:
 Nell&#39;attività **Combina**, configura un **Unione** selezionando il **Tipo di riconciliazione** per definire la modalità di gestione dei duplicati:
 
 * **Solo chiavi**: modalità predefinita. L’attività mantiene un solo elemento quando gli elementi delle diverse transizioni in entrata hanno la stessa chiave. È possibile utilizzare questa opzione solo se le popolazioni in entrata sono omogenee.
-* **Selezione di colonne**: selezionare questa opzione per definire l&#39;elenco di colonne alle quali viene applicata la riconciliazione dei dati. Selezionare innanzitutto il set principale (i dati di origine), quindi le colonne da utilizzare per il join.
+* **Selezione di colonne**: Select questa opzione consente di definire l&#39;elenco di colonne alle quali viene applicata la riconciliazione dei dati. Selezionare innanzitutto il set principale (i dati di origine), quindi le colonne da utilizzare per il join.
 
 ## Intersezione {#combine-intersection}
 

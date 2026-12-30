@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 29%
+source-wordcount: '463'
+ht-degree: 27%
 ---
 # Elemento “join” {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 29%
 >id="acw_orchestration_join"
 >title="Attività Unione"
 >abstract="L’attività **Unione** consente di unire più transizioni in entrata. Scegli se continuare quando tutte le transizioni in entrata sono completate (E) o quando una transizione in entrata è completata (OPPURE)."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come sincronizzare i rami del flusso di lavoro con Join, scegliere se AND o OR valuta le transizioni in ingresso e seguire un esempio di consegna che controlla quando vengono inviate le notifiche push, in modo che i rami convergano come previsto.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Partecipa** è un&#39;attività **Controllo flusso**. Sincronizza più rami di esecuzione di un flusso di lavoro.
 Puoi scegliere come valutare le transizioni in entrata:

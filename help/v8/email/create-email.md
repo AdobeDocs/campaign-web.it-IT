@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 56%
+source-wordcount: '1735'
+ht-degree: 55%
 ---
 # Creare il primo messaggio e-mail {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 56%
 >id="acw_homepage_learning_card3"
 >title="Introduzione alle e-mail"
 >abstract="Puoi creare una consegna e-mail autonoma o un messaggio e-mail nel contesto di un flusso di lavoro della campagna. Scopri come creare la consegna, selezionare il pubblico e progettare il contenuto dell’e-mail."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna di e-mail autonoma in Adobe Campaign, selezionare un pubblico esistente di membri fedeltà e personalizzare un modello predefinito con contenuti basati sul profilo, in modo da poter pianificare e inviare la tua prima e-mail mirata.
+
+>[!ENDSHADEBOX]
 
 Scopri come creare la tua prima e-mail con targeting. In questo caso d’uso, viene pianificato l’invio di un’e-mail ai membri fidelizzati Silver e Gold in una data specifica.
 
@@ -54,7 +60,7 @@ Per creare una nuova consegna e-mail autonoma, segui i passaggi indicati di segu
 
    ![Schermata che mostra il pulsante Crea consegna nel menu Consegne](../msg/assets/create-a-delivery.png)
 
-1. Seleziona **[!UICONTROL E-mail]** come canale e scegli un modello di consegna e-mail dall&#39;elenco.
+1. Select **[!UICONTROL Invia e-mail]** come canale e scegli un modello di consegna e-mail dall&#39;elenco.
 
    >[!NOTE]
    >
@@ -92,7 +98,7 @@ In questo caso d’uso, l’e-mail verrà inviata a un pubblico esistente.
 
 Per istruzioni su come lavorare con i tipi di pubblico, consulta [questa sezione](../audience/about-recipients.md).
 
-1. Per selezionare il pubblico per l&#39;e-mail, fai clic sul pulsante **[!UICONTROL Seleziona pubblico]** e scegli un pubblico esistente dall&#39;elenco.
+1. Per selezionare il pubblico per l&#39;e-mail, fai clic sul pulsante **[!UICONTROL Pubblico Select]** e scegli un pubblico esistente dall&#39;elenco.
 
    In questo esempio, vogliamo utilizzare un pubblico esistente che esegue il targeting dei clienti appartenenti ai livelli dei punti fedeltà Silver e Gold.
 

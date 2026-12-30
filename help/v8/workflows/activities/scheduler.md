@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
-ht-degree: 40%
+source-wordcount: '547'
+ht-degree: 37%
 ---
 # Modulo di pianificazione {#scheduler}
 
@@ -22,6 +22,12 @@ ht-degree: 40%
 >id="acw_orchestration_scheduler"
 >title="Attività del Modulo di pianificazione"
 >abstract="L’attività del **Modulo di pianificazione** consente di pianificare quando viene avviato il flusso di lavoro. Dovresti considerare questa attività come un avvio pianificato. Può essere utilizzata solo come prima attività del flusso di lavoro."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come seguire le best practice per la pianificazione, configurare l&#39;attività Scheduler come prima attività del flusso di lavoro e definire la frequenza di esecuzione con un esempio giornaliero ricorrente, in modo che il flusso di lavoro venga avviato automaticamente quando necessario.
+
+>[!ENDSHADEBOX]
 
 L’attività del **Modulo di pianificazione** è un’attività di **Controllo del flusso**. Consente di pianificare quando viene avviato il flusso di lavoro. Dovresti considerare questa attività come un avvio pianificato. Può essere utilizzata solo come prima attività del flusso di lavoro.
 
@@ -55,7 +61,7 @@ Per configurare l’attività del **Modulo di pianificazione**, segui questi pas
    * **Giornaliero**: il flusso di lavoro viene eseguito una volta al giorno a un&#39;ora specifica.
    * **Più volte al giorno**: il flusso di lavoro viene eseguito regolarmente più volte al giorno. Imposta le esecuzioni in momenti specifici o periodicamente.
    * **Settimanale**: il flusso di lavoro viene eseguito in un determinato momento, una o più volte alla settimana.
-   * **Mensile**: il flusso di lavoro viene eseguito in un determinato momento, una o più volte al mese. Seleziona i mesi in cui deve essere eseguito il flusso di lavoro. Puoi anche impostare le esecuzioni in giorni feriali specifici del mese, ad esempio il secondo martedì del mese.
+   * **Mensile**: il flusso di lavoro viene eseguito in un determinato momento, una o più volte al mese. Select mesi quando è necessario eseguire il flusso di lavoro. Puoi anche impostare le esecuzioni in giorni feriali specifici del mese, ad esempio il secondo martedì del mese.
 
 1. Definisci i dettagli di esecuzione in base alla frequenza selezionata. I campi dettagliati possono variare a seconda della frequenza utilizzata (tempo, frequenza di ripetizione, giorni specificati e opzioni simili).
 

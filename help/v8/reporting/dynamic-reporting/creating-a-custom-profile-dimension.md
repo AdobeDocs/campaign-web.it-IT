@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '554'
 ht-degree: 2%
 ---
 # Creazione di una dimensione di profilo{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come estendere gli schemi dei registri di destinatari e di consegna con un campo personalizzato, collegare tale campo a una dimensione di reporting e utilizzare la dimensione per suddividere i rapporti dinamici in base ai tuoi dati di profilo.
+
+>[!ENDSHADEBOX]
 
 I rapporti possono anche essere creati e gestiti in base ai dati di profilo creati durante l’estensione dello schema del destinatario.
 
@@ -80,7 +86,7 @@ Prima di estendere il registro con il campo del profilo, assicurati che la fines
 
 1. Fai clic su **[!UICONTROL Nuovo]** per creare la dimensione di reporting dinamico corrispondente.
 
-1. Seleziona **[!UICONTROL Modifica espressione]** e sfoglia lo schema Destinatario per trovare il campo del profilo creato in precedenza.
+1. Select **[!UICONTROL Modifica espressione]** e sfoglia lo schema Destinatario per trovare il campo del profilo creato in precedenza.
 
    ![](assets/custom_field_6.png)
 

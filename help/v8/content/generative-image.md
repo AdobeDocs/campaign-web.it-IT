@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1294'
 ht-degree: 4%
 ---
 # Genera immagini {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare la generazione di immagini AI per le e-mail e le pagine di destinazione in Adobe Campaign Web, esaminare le varianti e l&#39;allineamento del brand e generare immagini per le notifiche push, producendo elementi visivi sul brand che risuonano con il tuo pubblico.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -50,7 +56,7 @@ Per iniziare a generare le immagini con l’intelligenza artificiale, configura 
    * **E-mail**: dopo aver creato e configurato la consegna e-mail, fai clic su **[!UICONTROL Modifica contenuto]**. [Ulteriori informazioni](../email/create-email-content.md)
    * **Pagina di destinazione**: dopo aver creato e configurato la pagina di destinazione, fai clic su **[!UICONTROL Modifica contenuto]**. [Ulteriori informazioni](../landing-pages/create-lp.md)
 
-1. Selezionare la risorsa da modificare e accedere al menu **[!UICONTROL Genera contenuto]**.
+1. Select la risorsa da modificare e accedere al menu **[!UICONTROL Genera contenuto]**.
 
    ![Schermata che mostra la selezione di componenti di testo in Adobe Campaign Web](assets/image-genai-1.png){zoomable="yes"}
 
@@ -70,7 +76,7 @@ Scopri come creare prompt efficaci e configurare le impostazioni delle immagini 
 
 1. Personalizza la richiesta utilizzando l&#39;opzione **[!UICONTROL Impostazioni immagine]**:
 
-   * **[!UICONTROL Modello generativo]**: seleziona dal **[!UICONTROL Modello Adobe]** pronto all&#39;uso, dal **[!UICONTROL Modello partner]** per funzionalità specializzate o da **[!UICONTROL Modelli personalizzati]** addestrati sulle risorse del tuo marchio. [Ulteriori informazioni](generative-models.md)
+   * **[!UICONTROL Modello generativo]**: Select dal **[!UICONTROL Modello Adobe]** pronto all&#39;uso, **[!UICONTROL Modello partner]** per funzionalità specializzate o **[!UICONTROL Modelli personalizzati]** addestrati sulle risorse del tuo marchio. [Ulteriori informazioni](generative-models.md)
    * **[!UICONTROL Proporzioni]**: determina la larghezza e l&#39;altezza della risorsa. Scegliete uno dei rapporti più comuni, ad esempio 16:9, 4:3, 3:2 o 1:1, oppure immettete una dimensione personalizzata.
    * **[!UICONTROL Tipo di contenuto]**: categorizza la natura dell&#39;elemento visivo, distinguendo tra diverse forme di rappresentazione visiva come foto, immagini o immagini.
    * **[!UICONTROL Intensità visiva]**: controlla l&#39;impatto dell&#39;immagine regolandone l&#39;intensità. Un&#39;impostazione più bassa (2) crea un aspetto più morbido, mentre un&#39;impostazione più alta (10) rende l&#39;immagine più vibrante.
@@ -104,7 +110,7 @@ Dopo aver generato le varianti di immagine, puoi esaminare i risultati, verifica
 
 1. Apri la scheda **[!UICONTROL Allineamento marchio]** per vedere come il contenuto si allinea alle [linee guida per il marchio](../content/brands.md).
 
-1. Fai clic su **[!UICONTROL Seleziona]** una volta trovato il contenuto appropriato.
+1. Fare clic su **[!UICONTROL Select]** una volta individuato il contenuto appropriato.
 
 1. Dopo aver definito il contenuto del messaggio, fai clic sul pulsante **[!UICONTROL Simula contenuto]** per controllare il rendering e verificare le impostazioni di personalizzazione con i profili di test. [Ulteriori informazioni](../preview-test/preview-content.md)
 
@@ -138,11 +144,11 @@ Dopo aver effettuato l’accesso a Genera contenuto, puoi regolare le impostazio
 
    ![Genera contenuto con campo Prompt e opzioni](assets/push-img-2.png){zoomable="yes"}
 
-1. Seleziona **[!UICONTROL Immagine]** per generare solo le risorse.
+1. Select **[!UICONTROL Immagine]** per generare solo le risorse.
 
 1. Scegli le **[!UICONTROL impostazioni immagine]**:
 
-   * **[!UICONTROL Modello generativo]**: seleziona dal **[!UICONTROL Modello Adobe]** pronto all&#39;uso, dal **[!UICONTROL Modello partner]** per funzionalità specializzate o da **[!UICONTROL Modelli personalizzati]** addestrati sulle risorse del tuo marchio. [Ulteriori informazioni](generative-models.md)
+   * **[!UICONTROL Modello generativo]**: Select dal **[!UICONTROL Modello Adobe]** pronto all&#39;uso, **[!UICONTROL Modello partner]** per funzionalità specializzate o **[!UICONTROL Modelli personalizzati]** addestrati sulle risorse del tuo marchio. [Ulteriori informazioni](generative-models.md)
    * **[!UICONTROL Tipo di contenuto]**: categorizza la natura dell&#39;elemento visivo, distinguendo tra diverse forme di rappresentazione visiva come foto, immagini o immagini.
    * **[!UICONTROL Intensità visiva]**: controlla l&#39;impatto dell&#39;immagine regolandone l&#39;intensità. Un&#39;impostazione più bassa (2) crea un aspetto più morbido e più contenuto, mentre un&#39;impostazione più alta (10) rende l&#39;immagine più vibrante e visivamente potente.
    * **[!UICONTROL Illuminazione]**: regola l&#39;illuminazione nell&#39;immagine per modellarne l&#39;atmosfera ed evidenziare elementi specifici.

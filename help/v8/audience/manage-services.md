@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 44%
+source-wordcount: '1164'
+ht-degree: 43%
 ---
 # Creare e gestire i servizi di abbonamento {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 44%
 >id="acw_subscriptions_list"
 >title="Creare e gestire i servizi"
 >abstract="Utilizza Adobe Campaign per creare e monitorare servizi come le newsletter e per verificarne le iscrizioni o i relativi annullamenti. Le iscrizioni si applicano solo alla consegna di e-mail e SMS."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere ai servizi di abbonamento, creare un servizio per e-mail o SMS e impostare un messaggio di conferma per monitorare gli abbonamenti e il loro annullamento a newsletter e avvisi.
+
+>[!ENDSHADEBOX]
 
 Utilizza Adobe Campaign Web per gestire e creare i tuoi servizi, ad esempio le newsletter, e per controllare gli abbonamenti o i loro annullamenti.
 
@@ -92,7 +98,7 @@ Per creare un servizio di iscrizione, segui i passaggi riportati di seguito.
 
 1. Fai clic su **[!UICONTROL Salva e rivedi]**. Il nuovo servizio viene aggiunto all’elenco **[!UICONTROL Servizi di iscrizione]**.
 
-1. Seleziona le pagine di destinazione predefinite per l’abbonamento e il suo annullamento associate a questo servizio.
+1. Select le pagine di destinazione predefinite per l’abbonamento e il suo annullamento associate a questo servizio.
 
    ![Schermata che mostra le impostazioni predefinite della pagina di destinazione per un servizio in abbonamento](assets/service-create-default-lp.png){zoomable="yes"}
 

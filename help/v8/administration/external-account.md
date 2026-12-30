@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '674'
+source-wordcount: '710'
 ht-degree: 2%
 ---
 # Account esterni specifici per la campagna {#external-account}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare gli account esterni delle istanze Bounce mailing (POP3), Routing ed Esecuzione compilando i relativi campi di connessione, in modo che l&#39;ambiente Adobe Campaign possa ricevere e comunicare con le proprie istanze.
+
+>[!ENDSHADEBOX]
 
 Segui i passaggi seguenti per configurare le impostazioni dell’account in base al tipo di account esterno selezionato.
 
@@ -40,7 +46,7 @@ Per configurare l&#39;account esterno **[!UICONTROL Messaggi non recapitati (POP
   * POP3 non protetto (porta 110 per impostazione predefinita).
   * POP3 protetto sopra SSL (porta 995 per impostazione predefinita).
 
-* **[!UICONTROL Funzione]** - Selezionare **[!UICONTROL Posta in arrivo]** per configurare l&#39;account per la ricezione delle e-mail in arrivo o **[!UICONTROL router SOAP]** per gestire le richieste SOAP.
+* **[!UICONTROL Funzione]** - Select **[!UICONTROL E-mail in entrata]** per configurare l&#39;account per la ricezione di e-mail in arrivo o **[!UICONTROL router SOAP]** per gestire le richieste SOAP.
 
 >[!IMPORTANT]
 >
@@ -74,11 +80,11 @@ Per configurare un account esterno specifico per le consegne esterne, segui i pa
 
 1. Crea un account esterno. [Ulteriori informazioni](create-external-account.md)
 
-1. Selezionare il tipo **[!UICONTROL Indirizzamento]**.
+1. Select il tipo **[!UICONTROL Routing]**.
 
    ![Schermata che mostra la selezione del tipo di account esterno di indirizzamento.](assets/external-account-routing.png){zoomable="yes"}
 
-1. Selezionare il canale desiderato e fare clic su **[!UICONTROL Crea]**.
+1. Select il canale desiderato e fare clic su **[!UICONTROL Crea]**.
 
 1. Nella sezione **[!UICONTROL Dettagli]** dell&#39;account esterno, **[!UICONTROL Esterno]** è selezionato per impostazione predefinita come **[!UICONTROL Modalità di consegna]**.
 

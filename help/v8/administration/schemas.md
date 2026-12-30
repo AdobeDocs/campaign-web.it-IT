@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 21%
+source-wordcount: '342'
+ht-degree: 19%
 ---
 # Informazioni sugli schemi {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 21%
 >id="acw_schema"
 >title="Schemi"
 >abstract="Adobe Campaign utilizza schemi basati su XML per definire la struttura fisica e logica dei dati all’interno dell’applicazione. Da questa schermata puoi visualizzare tutti gli schemi esistenti, accedere ai dettagli degli schemi, configurare moduli personalizzati e creare o estendere schemi direttamente dall’interfaccia web."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come leggere e interpretare gli schemi [!DNL Adobe Campaign], che definiscono le strutture delle tabelle SQL e dei dati XML e descrivono le relazioni tra gli oggetti dati, in modo da vedere come vengono memorizzati i dati dell&#39;applicazione.
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]** utilizza schemi basati su XML per definire la struttura fisica e logica dei dati all’interno dell’applicazione. Uno schema è un documento XML collegato a una tabella di database che definisce:
 

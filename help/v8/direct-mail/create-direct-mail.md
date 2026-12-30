@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 25%
+source-wordcount: '537'
+ht-degree: 24%
 ---
 # Creare una consegna direct mail {#create-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna di direct mailing autonoma scegliendo un modello, immettendo le relative proprietà e selezionando un pubblico, in modo da essere pronti a progettare il contenuto del file di estrazione.
+
+>[!ENDSHADEBOX]
 
 Puoi creare una consegna di direct mailing autonoma o una consegna di direct mailing nel contesto di un flusso di lavoro della campagna. I passaggi seguenti descrivono la procedura per una consegna direct mailing indipendente (una tantum). Se lavori nel contesto di un flusso di lavoro della campagna, i passaggi di creazione sono descritti in [questa sezione](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 56%
+source-wordcount: '1031'
+ht-degree: 54%
 ---
 # Preparare e inviare il messaggio e-mail {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come preparare un&#39;e-mail, inviarla immediatamente o secondo una pianificazione, mettere in pausa o interrompere l&#39;invio e controllare i KPI in modo da mantenere il controllo dell&#39;esecuzione della consegna.
+
+>[!ENDSHADEBOX]
 
 ## Preparare l’invio {#prepare}
 

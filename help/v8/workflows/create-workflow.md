@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '806'
-ht-degree: 70%
+source-wordcount: '842'
+ht-degree: 67%
 ---
 # Creare il flusso di lavoro {#create-first-workflow}
 
@@ -25,6 +25,12 @@ ht-degree: 70%
 >id="acw_campaign_creation_workflow"
 >title="Elenco dei flussi di lavoro nella campagna"
 >abstract="Nella scheda **Flussi di lavoro** sono elencati tutti i flussi di lavoro collegati alla campagna. Fai clic sul nome di un flusso di lavoro per modificarlo. Utilizza il pulsante **Crea flusso di lavoro** per aggiungere un nuovo flusso di lavoro per questa campagna."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare un flusso di lavoro autonomo o un flusso di lavoro della campagna selezionando un modello e definendo le proprietà generali, quindi utilizza i modelli di flusso di lavoro per riutilizzare le impostazioni e le attività preconfigurate nei nuovi flussi di lavoro.
+
+>[!ENDSHADEBOX]
 
 Puoi creare flussi di lavoro autonomi o flussi di lavoro all’interno di una campagna. Il primo passaggio consiste nel selezionare un modello e definirne le proprietà generali. Puoi quindi configurare altre impostazioni in base alle esigenze.
 

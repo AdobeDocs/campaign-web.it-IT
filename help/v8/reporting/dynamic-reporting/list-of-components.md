@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '802'
 ht-degree: 1%
 ---
 # Elenco dei componenti {#list-of-components}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare le dimensioni di reporting e le relative definizioni, applicare le metriche e-mail per la consegna e il coinvolgimento e selezionare segmenti basati sull&#39;età, in modo da poter scegliere i componenti giusti per filtrare i dati dei destinatari nei report dinamici.
+
+>[!ENDSHADEBOX]
 
 Se due componenti non sono compatibili, nella cella verrà visualizzato il valore **None**.
 

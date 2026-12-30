@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
+source-wordcount: '795'
 ht-degree: 4%
 ---
 # Creare e inviare una consegna call center {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna di call center autonoma, definirne il pubblico, modificare il contenuto, quindi visualizzarlo in anteprima, testarlo e inviarlo in modo da poter generare il file di estrazione per il tuo contact center.
+
+>[!ENDSHADEBOX]
 
 Puoi creare una consegna di call center indipendente o nel contesto di un flusso di lavoro della campagna. I passaggi seguenti descrivono la procedura per una consegna autonoma (una tantum). Se lavori nel contesto di un flusso di lavoro della campagna, i passaggi di creazione sono descritti in [questa sezione](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 
@@ -31,7 +37,7 @@ Per creare e inviare una nuova consegna standalone di call center, segui questi 
 
 Per creare la consegna e configurarne le proprietà, segui i passaggi seguenti:
 
-1. Seleziona il menu **[!UICONTROL Consegne]** e fai clic sul pulsante **[!UICONTROL Crea consegna]**.
+1. Select il menu **[!UICONTROL Consegne]** e fai clic sul pulsante **[!UICONTROL Crea consegna]**.
 
 1. Scegli **[!UICONTROL Call center]** come canale e fai clic su **[!UICONTROL Crea consegna]** per confermare.
 
@@ -53,7 +59,7 @@ Per creare la consegna e configurarne le proprietà, segui i passaggi seguenti:
 
 Ora devi definire il pubblico di destinazione per il file di estrazione.
 
-1. Dalla sezione **[!UICONTROL Pubblico]** della pagina di consegna, fai clic su **[!UICONTROL Seleziona pubblico]**.
+1. Dalla sezione **[!UICONTROL Pubblico]** della pagina di consegna, fai clic su **[!UICONTROL Pubblico Select]**.
 
    ![Schermata che mostra la selezione del pubblico per una consegna al call center](assets/cc-audience.png){zoomable="yes"}
 
@@ -80,7 +86,7 @@ Ora modifichiamo il contenuto del file di estrazione che verrà generato dalla c
 
 1. Specificare il **[!UICONTROL nome file]**. Per informazioni su come personalizzare il nome del file, consulta questa [pagina](../personalization/personalize.md).
 
-1. Seleziona un **[!UICONTROL Formato file]**: **Testo**, **Testo tramite colonne a larghezza fissa**, **CSV (Excel)** o **XML**.
+1. Select: **[!UICONTROL Formato file]**: **Testo**, **Testo con colonne a larghezza fissa**, **CSV (Excel)** o **XML**.
 
    ![Schermata che mostra la modifica del contenuto per una consegna al call center](assets/cc-content.png){zoomable="yes"}
 
@@ -112,7 +118,7 @@ I passaggi principali per visualizzare in anteprima e inviare il file di estrazi
 
    ![Schermata che mostra l&#39;opzione Simula contenuto nella pagina del contenuto della consegna](assets/cc-simulate0.png){zoomable="yes"}
 
-1. Seleziona uno o più profili di test per visualizzare in anteprima il contenuto personalizzato. Puoi anche inviare delle bozze. [Ulteriori informazioni](../direct-mail/send-direct-mail.md#preview-dm)
+1. Select uno o più profili di test per visualizzare in anteprima il contenuto personalizzato. Puoi anche inviare delle bozze. [Ulteriori informazioni](../direct-mail/send-direct-mail.md#preview-dm)
 
    ![Schermata che mostra l&#39;opzione Simula contenuto nella pagina del contenuto della consegna](assets/cc-simulate.png){zoomable="yes"}
 

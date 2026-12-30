@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 40%
+source-wordcount: '609'
+ht-degree: 38%
 ---
 # Rapporti sulle campagne per i canali di consegna esterni {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come analizzare le prestazioni della campagna di direct mailing tramite le metriche di panoramica della consegna, le statistiche iniziali sul pubblico e i risultati dell&#39;esecuzione e riutilizzare lo stesso rapporto per il call center e i canali esterni personalizzati.
+
+>[!ENDSHADEBOX]
 
 Ogni rapporto di una campagna è suddiviso in diversi widget che ne descrivono il successo e gli errori. Di seguito sono riportati i rapporti e le metriche per i canali di consegna esterni. Scopri come accedere ai rapporti sulle campagne in [questa pagina](campaign-reports.md).
 

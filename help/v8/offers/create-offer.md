@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # Creare e pubblicare un’offerta {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come accedere al catalogo delle offerte, creare un&#39;offerta con la relativa idoneità e il relativo contenuto, visualizzarla in anteprima, approvarla e distribuirla e utilizzarla in una consegna, in modo da poter presentare proposte rilevanti ai destinatari.
+
+>[!ENDSHADEBOX]
 
 Una **offerta** è una singola proposta con un proprio periodo di idoneità, filtro di destinazione, peso e contenuto. Le offerte sono organizzate nel catalogo delle offerte tramite **categorie** e vengono presentate ai destinatari tramite uno **spazio delle offerte**.
 
@@ -41,7 +47,7 @@ Per creare una nuova offerta:
 
 1. Nell&#39;elenco delle offerte, fare clic su **[!UICONTROL Crea offerta]**.
 
-1. Seleziona il **[!UICONTROL Modello]** da cui creare l&#39;offerta (ad esempio, un&#39;offerta vuota o un modello di offerta anonimo).
+1. Select il **[!UICONTROL modello]** da cui creare l&#39;offerta (ad esempio, un&#39;offerta vuota o un modello di offerta anonimo).
 
    ![Schermata che mostra la creazione dell&#39;offerta.](assets/offers-offer-1.png){zoomable="yes"}
 
@@ -97,7 +103,7 @@ Puoi visualizzare in anteprima l’offerta prima di inviarla.
 
    ![Schermata che mostra l&#39;anteprima dell&#39;offerta.](assets/offers-offer-3.png){zoomable="yes"}
 
-1. Seleziona un profilo di destinazione e, se pertinente, lo spazio dell’offerta su cui eseguire l’anteprima.
+1. Select un profilo di destinazione e, se pertinente, lo spazio dell’offerta su cui eseguire l’anteprima.
 
    La funzione di rendering definita nello spazio dell’offerta viene applicata al contenuto dell’offerta e viene visualizzata la rappresentazione risultante.
 

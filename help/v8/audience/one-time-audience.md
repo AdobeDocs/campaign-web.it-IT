@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 33%
+source-wordcount: '289'
+ht-degree: 28%
 ---
 # Creare un pubblico una tantum {#one-time}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come eseguire query sui profili di database con Query Modeler, confermare la popolazione risultante come destinazione della consegna e, facoltativamente, definire un gruppo di controllo per eseguire il targeting di una consegna senza salvare un pubblico riutilizzabile.
+
+>[!ENDSHADEBOX]
 
 Questa sezione spiega come creare un pubblico durante la creazione di una nuova consegna. In questo scenario, il targeting dei profili inclusi nel pubblico di consegna viene eseguito interrogando il database utilizzando il modellatore di query. Il pubblico risultante viene utilizzato una sola volta per questa consegna e non viene salvato nell’elenco dei tipi di pubblico.
 
@@ -31,9 +37,9 @@ Per creare un nuovo pubblico una tantum per una consegna, segui questi passaggi:
 
 1. Nella sezione **Pubblico** dell’assistente alla creazione di consegne, fai clic sul pulsante **[!UICONTROL Seleziona pubblico]**.
 
-   [Schermata che mostra la sezione Pubblico dell’assistente per la creazione della consegna con il pulsante Seleziona pubblico evidenziato](assets/segment-builder0.png){zoomable="yes"}
+   [Schermata che mostra la sezione Pubblico dell’assistente alla creazione della consegna con il pulsante Pubblico di Select evidenziato](assets/segment-builder0.png){zoomable="yes"}
 
-1. Seleziona **Crea** per aprire il modellatore di query. Il modellatore di query ti consente di definire la popolazione target filtrando i dati contenuti nel database. [Scopri come utilizzare Query Modeler](../query/query-modeler-overview.md).
+1. Select **Crea il tuo** per aprire Query Modeler. Il modellatore di query ti consente di definire la popolazione target filtrando i dati contenuti nel database. [Scopri come utilizzare Query Modeler](../query/query-modeler-overview.md).
 
    [Schermata che mostra l’interfaccia di Query Modeler](assets/query-modeler.png){zoomable="yes"}
 

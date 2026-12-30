@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # Audit trail {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare [!UICONTROL Audit trail] nell&#39;interfaccia utente Web di Adobe Campaign per esaminare le modifiche alle entità registrate e le cronologie delle modifiche, in modo da poter vedere chi ha eseguito ogni azione e quando.
+
+>[!ENDSHADEBOX]
 
 Nell&#39;interfaccia utente di Adobe Campaign Web, la funzione **[!UICONTROL Audit trail]** fornisce agli utenti la piena visibilità di tutte le modifiche apportate a entità importanti all&#39;interno dell&#39;istanza, in genere quelle che influiscono in modo significativo sul corretto funzionamento dell&#39;istanza.
 
@@ -112,7 +118,7 @@ Per accedere al **[!UICONTROL riepilogo di controllo]** dell&#39;istanza:
 
 1. Viene visualizzata la finestra **[!UICONTROL Audit trail]** con l&#39;elenco delle entità. L’interfaccia utente web di Adobe Campaign controlla le azioni di creazione, modifica ed eliminazione per flussi di lavoro, opzioni, consegne e schemi.
 
-   Selezionate una delle entità per ulteriori informazioni sulle ultime modifiche.
+   Select è una delle entità per ulteriori informazioni sulle ultime modifiche.
 
 1. La finestra **[!UICONTROL Entità di controllo]** fornisce informazioni dettagliate sull&#39;entità selezionata, ad esempio:
 

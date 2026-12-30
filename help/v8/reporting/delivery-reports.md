@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 55%
+source-wordcount: '416'
+ht-degree: 50%
 ---
 # Introduzione ai rapporti sulle consegne {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 55%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="Reportistica aggregata per le consegne"
 >abstract="Seleziona almeno due consegne per visualizzare un rapporto di dati aggregati."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come accedere ai rapporti da un dashboard di consegna e scegliere quale rapporto visualizzare, quindi restringere i risultati di consegna ricorrenti selezionando consegne specifiche o una data di contatto per concentrarti su ciò che conta.
+
+>[!ENDSHADEBOX]
 
 I **Rapporti sulle consegne** forniscono informazioni approfondite e dati incentrati esclusivamente sulle **consegne** attraverso ciascun canale. Questi rapporti offrono informazioni dettagliate su prestazioni, efficacia e risultati delle singole consegne, fornendo una panoramica completa.
 

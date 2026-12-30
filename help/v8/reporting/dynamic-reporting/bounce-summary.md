@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 8%
+source-wordcount: '324'
+ht-degree: 7%
 ---
 # Riepilogo messaggi non recapitati{#bounce-summary}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come trovare le cinque consegne con il maggior numero di quarantene, interpretare i motivi dei mancati recapiti e analizzare i problemi di consegna per dominio del destinatario, in modo da poter analizzare gli errori di consegna nelle campagne inviate.
+
+>[!ENDSHADEBOX]
 
 Questo report descrive gli errori rigidi e morbidi riscontrati durante le consegne nonché l’elaborazione automatica dei mancati recapiti.
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 11%
+source-wordcount: '516'
+ht-degree: 10%
 ---
 # Aggiornare i dati {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere un tipo di operazione, identificare i record di destinazione e definire campi e condizioni, quindi esaminare le opzioni avanzate per la gestione dei duplicati, in modo da poter eseguire aggiornamenti di massa sui dati nel database.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Update data** è un&#39;attività **Data Management**. Consente di eseguire un aggiornamento di massa sui campi del database. Diverse opzioni consentono di personalizzare l’aggiornamento dei dati.
 

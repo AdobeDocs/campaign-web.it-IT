@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '242'
-ht-degree: 24%
+source-wordcount: '277'
+ht-degree: 21%
 ---
 # Consegna continua {#continuous-delivery}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come aggiungere destinatari a una singola consegna esistente con consegna continua e selezionare un modello di consegna, in modo che i registri di invio e tracciamento rimangano associati a un&#39;istanza di consegna per semplificare i rapporti.
+
+>[!ENDSHADEBOX]
 
 L&#39;attività **Consegna continua** ti consente di aggiungere nuovi destinatari a una consegna esistente. Questo tipo di consegna evita di dover creare ogni volta una nuova consegna, e rende più efficiente l’invio di avvisi o notifiche a basso volume in base alle esigenze.
 

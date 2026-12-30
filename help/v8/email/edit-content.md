@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 61%
+source-wordcount: '777'
+ht-degree: 58%
 ---
 # Configurare il contenuto dell’e-mail {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 61%
 >title="Modificare il tracciamento"
 >abstract="Per impostazione predefinita, quando il tracciamento è abilitato per la consegna, vengono tracciati tutti i collegamenti inclusi nel contenuto del messaggio. Puoi disattivare questa opzione da qui."
 >additional-url="https://experienceleague.adobe.com/it/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="Aggiungere collegamenti e tenere traccia dei messaggi"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare i dettagli del mittente e l&#39;oggetto dal dashboard di consegna e-mail, quindi apri il Designer e-mail per strutturare e progettare il corpo dell&#39;e-mail in modo da poter impostare e modificare il contenuto dell&#39;e-mail da un&#39;unica posizione.
+
+>[!ENDSHADEBOX]
 
 La schermata e-mail **[!UICONTROL Modifica contenuto]** consente di:
 

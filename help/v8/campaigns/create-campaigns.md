@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 69%
+source-wordcount: '489'
+ht-degree: 65%
 ---
 # Creare la prima campagna {#create-first-campaigns}
 
@@ -31,6 +31,12 @@ ht-degree: 69%
 >title="Proprietà campagna"
 >abstract="In questa schermata, puoi verificare e e aggiornare le impostazioni della campagna: l’etichetta, il nome interno, la cartella e la descrizione. Puoi anche visualizzare a quale utente è assegnata."
 
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una campagna, monitorarla e tracciarla, definirne la pianificazione e combinare i canali in una campagna cross-channel, in modo da poter eseguire comunicazioni coordinate da un&#39;unica posizione.
+
+>[!ENDSHADEBOX]
+
 Per creare una nuova campagna, definisci le relative impostazioni, pianificane e includi flussi di lavoro e consegne.
 
 ## Crea la campagna {#campaign-create}
@@ -41,7 +47,7 @@ Per creare una nuova campagna, segui questi passaggi:
 
    ![Schermata che mostra il pulsante &quot;Crea campagna&quot; nel menu Campagne](assets/create-campaign-button.png)
 
-1. Seleziona il **Modello** da utilizzare e fornisci un&#39;etichetta per la campagna. [Ulteriori informazioni](manage-campaigns.md#manage-campaign-templates).
+1. Select il **modello** da utilizzare e fornisci un&#39;etichetta per la campagna. [Ulteriori informazioni](manage-campaigns.md#manage-campaign-templates).
 1. Se necessario, modificare le **opzioni aggiuntive** seguenti: nome interno, cartella, assegnatario, descrizione e natura.
 1. Definisci la **Pianificazione** della campagna. Scopri come impostare la pianificazione della campagna in [questa sezione](#campaign-schedule).
 1. Fai clic su **Crea**.

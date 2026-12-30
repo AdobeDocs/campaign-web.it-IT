@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 88%
+source-wordcount: '2514'
+ht-degree: 87%
 ---
 # Rapporto sulla consegna e-mail {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come leggere i riepiloghi di consegna di e-mail, analizzare la velocità effettiva di consegna in un determinato arco temporale e interpretare le statistiche di trasmissione, in modo da comprendere le prestazioni di ogni messaggio nel dashboard di reporting.
+
+>[!ENDSHADEBOX]
 
 Il **Rapporto sulle consegne e-mail** offre informazioni complete e dati specifici per il canale e-mail. Fornisce una panoramica completa con informazioni dettagliate su prestazioni, efficacia e risultati delle singole consegne.
 

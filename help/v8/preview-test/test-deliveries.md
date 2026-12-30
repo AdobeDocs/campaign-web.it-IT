@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
-ht-degree: 43%
+source-wordcount: '1256'
+ht-degree: 41%
 ---
 # Inviare bozze {#send-test-deliveries}
 
@@ -30,6 +30,12 @@ ht-degree: 43%
 >id="acw_deliveries_additional_proof_target"
 >title="Target di bozza aggiuntivo"
 >abstract="Questi regole possono essere modificate solo nella console client."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come preparare la simulazione del contenuto per una consegna con un pubblico definito, selezionare profili di test per ricevere bozze e sostituire i dati del profilo esistente, in modo da poter rilevare errori nel contenuto o nella personalizzazione prima di raggiungere il pubblico di destinazione.
+
+>[!ENDSHADEBOX]
 
 Una volta definito il contenuto del messaggio, puoi visualizzarne l’anteprima e il test inviando delle bozze ai profili di test. Se hai incluso contenuti personalizzati, puoi verificare come questi vengono visualizzati nel messaggio utilizzando i dati del profilo di test.
 
@@ -52,7 +58,7 @@ Per iniziare a testare il contenuto del messaggio:
 
    ![Pulsante Simula contenuto per test e-mail](assets/simulate-test-button-email.png){zoomable="yes"}
 
-1. Seleziona i destinatari della bozza.
+1. Select i destinatari della bozza.
 
    A seconda del canale del messaggio, le bozze possono essere inviate ai seguenti tipi di destinatari:
 

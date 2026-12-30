@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 36%
+source-wordcount: '839'
+ht-degree: 35%
 ---
 # Impostare un gruppo di controllo {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come abilitare un gruppo di controllo, estrarre profili dal target principale o aggiungere una popolazione aggiuntiva e confrontare i risultati, in modo da poter misurare l&#39;impatto delle campagne sui destinatari che hanno ricevuto il messaggio.
+
+>[!ENDSHADEBOX]
 
 Un gruppo di controllo è una sottopopolazione esclusa dalla consegna. Puoi definire un gruppo di controllo per evitare di inviare messaggi a una parte del pubblico e confrontare il comportamento successivo alla consegna con il target principale. Questa opzione consente di misurare l’impatto della campagna.
 

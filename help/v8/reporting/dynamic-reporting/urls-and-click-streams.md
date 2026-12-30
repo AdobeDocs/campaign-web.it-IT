@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 6%
+source-wordcount: '158'
+ht-degree: 5%
 ---
 # URL e flussi di clic{#urls-and-click-streams}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come trovare gli URL su cui si fa clic più frequentemente in consegne, campagne o programmi e come utilizzare la tabella Collegamenti più visitati per confrontare i clic totali con i destinatari che hanno fatto clic sul contenuto, in modo da individuare i collegamenti più efficaci.
+
+>[!ENDSHADEBOX]
 
 I **URL e flussi di clic** mostrano gli URL su cui è stato fatto più clic durante una consegna, oppure diverse consegne se collegate a una campagna o a un programma.
 

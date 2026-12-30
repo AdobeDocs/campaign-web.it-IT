@@ -27,10 +27,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
-ht-degree: 34%
+source-wordcount: '694'
+ht-degree: 32%
 ---
 # Personalizzare i contenuti {#add-personalization}
 
@@ -38,6 +38,12 @@ ht-degree: 34%
 >id="acw_personalization_editor_add_current_date"
 >title="Aggiungi data corrente"
 >abstract="Questo menu fornisce funzioni relative alla formattazione della data che puoi sfruttare per personalizzare il contenuto."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come inserire i dati del profilo nel contenuto della consegna con l&#39;editor di espressioni, seguire la sintassi dei tag di personalizzazione e utilizzare le variabili di consegna per personalizzare i messaggi per i singoli destinatari e migliorare il coinvolgimento.
+
+>[!ENDSHADEBOX]
 
 Il Personalization di contenuti di consegna è una funzione chiave che consente di adattare i messaggi ai singoli destinatari, rendendo la comunicazione più rilevante e coinvolgente.
 

@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 48%
+source-wordcount: '1238'
+ht-degree: 46%
 ---
 # Indicatori chiave di prestazioni {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 48%
 >id="acw_homepage_kpi"
 >title="Indicatori chiave di prestazioni"
 >abstract="La sezione **Indicatori chiave di prestazioni** consente di verificare l’efficacia della piattaforma tramite i KPI più diffusi."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come utilizzare gli indicatori della home page per comprendere i messaggi recapitati, le aperture delle e-mail e i tassi di click-through e come regolare il periodo o il canale di reporting per esaminare le prestazioni della tua piattaforma.
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

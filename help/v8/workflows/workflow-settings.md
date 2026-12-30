@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
-ht-degree: 48%
+source-wordcount: '1122'
+ht-degree: 46%
 ---
 # Configurare le impostazioni del flusso di lavoro {#workflow-settings}
 
@@ -22,6 +22,12 @@ ht-degree: 48%
 >id="acw_workflow_creation_properties"
 >title="Proprietà del flusso di lavoro"
 >abstract="In questa schermata, scegli il modello da utilizzare per creare il flusso di lavoro e specifica un’etichetta. Espandi la sezione **opzioni aggiuntive** per configurare altre impostazioni quali il nome interno del flusso di lavoro, la relativa cartella, il fuso orario e il gruppo di supervisori. Si consiglia vivamente di selezionare un gruppo di supervisori in modo che gli operatori vengano avvisati in caso di errore."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare le proprietà del flusso di lavoro, impostare le impostazioni di segmentazione ed esecuzione e definire il comportamento di gestione degli errori, quindi utilizzare uno script di inizializzazione per impostare le variabili o modificare le proprietà dell&#39;attività per il flusso di lavoro specifico.
+
+>[!ENDSHADEBOX]
 
 Durante la creazione di un flusso di lavoro o l’orchestrazione delle attività del flusso di lavoro nell’area di lavoro, puoi accedere alle impostazioni avanzate relative al flusso di lavoro. Ad esempio, imposta un fuso orario specifico per il flusso di lavoro, gestisci il comportamento del flusso di lavoro in caso di errore o gestisci il ritardo dopo il quale viene eliminata la cronologia del flusso di lavoro.
 
@@ -63,7 +69,7 @@ Quando il flusso di lavoro è [associato a una campagna](create-workflow.md), vi
 >title="Impostazioni di segmentazione"
 >abstract="In questa sezione, puoi selezionare la dimensione targeting per eseguire il targeting dei profili nel flusso di lavoro e scegliere di mantenere i risultati del flusso di lavoro tra due esecuzioni. Questa opzione deve essere utilizzata solo a scopo di test e non deve mai essere abilitata in un flusso di lavoro di produzione."
 
-* **[!UICONTROL Dimensione targeting]**: seleziona la dimensione targeting da utilizzare per eseguire il targeting di profili quali destinatari, beneficiari del contratto, operatori, abbonati e altri. [Ulteriori informazioni sulle dimensioni di targeting](../audience/targeting-dimensions.md).
+* **[!UICONTROL Dimensione targeting]**: Select la dimensione di targeting da utilizzare per eseguire il targeting di profili quali destinatari, beneficiari del contratto, operatori, abbonati e altri. [Ulteriori informazioni sulle dimensioni di targeting](../audience/targeting-dimensions.md).
 
 * **[!UICONTROL Mantieni il risultato delle popolazioni provvisorie tra due esecuzioni]**: per impostazione predefinita, vengono mantenute solo le tabelle di lavoro dell’ultima esecuzione del flusso di lavoro. Le tabelle di lavoro delle esecuzioni precedenti vengono eliminate da un flusso di lavoro tecnico, che viene eseguito ogni giorno.
 

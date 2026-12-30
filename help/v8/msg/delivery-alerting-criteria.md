@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 24%
+source-wordcount: '752'
+ht-degree: 23%
 ---
 # Criteri per gli avvisi di consegna {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_delivery_alerting_criteria"
 >title="Dashboard dei criteri per gli avvisi di consegna"
 >abstract="L’interfaccia utente di Campaign Web fornisce criteri di avviso predefiniti (consegne con bassa velocità, consegne la cui preparazione non è riuscita...) che puoi aggiungere alla dashboard. Puoi anche creare criteri personalizzati in base alle tue esigenze."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare i criteri di avviso predefiniti e creare un criterio personalizzato, in modo che le dashboard di avviso della consegna possano segnalare problemi come consegne con bassa velocità effettiva o preparazione non riuscita.
+
+>[!ENDSHADEBOX]
 
 L’interfaccia utente di Campaign Web fornisce criteri di avviso predefiniti, ad esempio consegne con bassa velocità effettiva o consegne la cui preparazione non è riuscita, che puoi aggiungere al dashboard. Puoi anche creare criteri personalizzati in base alle tue esigenze.
 

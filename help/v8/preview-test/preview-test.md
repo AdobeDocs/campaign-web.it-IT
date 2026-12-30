@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 49%
+source-wordcount: '264'
+ht-degree: 42%
 ---
 # Informazioni su anteprima e test {#about-preview-test}
 
@@ -27,6 +27,12 @@ ht-degree: 49%
 >abstract="Una volta definito il contenuto, puoi utilizzare i profili e i profili di test per visualizzarlo in anteprima e testarlo."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=it" text="Inviare bozze"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=it#test-landing-page" text="Testare le pagine di destinazione"
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come visualizzare in anteprima il contenuto e la personalizzazione dei messaggi in [!DNL Adobe Campaign Web user interface], inviare bozze ai destinatari selezionati e controllare il rendering delle e-mail tra i client più diffusi, in modo da garantire la precisione ed eliminare gli errori prima dell&#39;invio.
+
+>[!ENDSHADEBOX]
 
 Una volta definito il contenuto della consegna, puoi utilizzare profili e profili di test per visualizzarlo in anteprima e testarlo prima di inviare il messaggio. Questo passaggio garantisce precisione ed elimina gli errori nelle impostazioni di contenuto e personalizzazione.
 

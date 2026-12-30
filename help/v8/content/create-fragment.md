@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1038'
-ht-degree: 23%
+source-wordcount: '1078'
+ht-degree: 22%
 ---
 # Creare frammenti di contenuto {#fragments}
 
@@ -25,6 +25,12 @@ ht-degree: 23%
 >id="acw_fragments_create"
 >title="Definire i frammenti di contenuto personalizzati"
 >abstract="Definisci le proprietà del frammento e il tipo di frammento che desideri creare. Puoi utilizzare E-mail designer o l’editor di espressioni per configurare il contenuto del frammento."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come creare frammenti di contenuto dal menu dedicato, salvare parti di contenuto e-mail come frammenti visivi e modificarli, eliminarli, archiviarli o duplicarli, in modo che un frammento salvato sia disponibile in qualsiasi consegna o modello di contenuto.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 
@@ -100,7 +106,7 @@ Qualsiasi contenuto e-mail può essere salvato come frammento visivo per riutili
 
    ![Opzione Salva come frammento in E-mail Designer](assets/fragment-save-as.png)
 
-1. Viene visualizzata la schermata **[!UICONTROL Salva come frammento]**. Seleziona gli elementi da includere nel frammento, inclusi i campi di personalizzazione e il contenuto dinamico.
+1. Viene visualizzata la schermata **[!UICONTROL Salva come frammento]**. Select gli elementi da includere nel frammento, inclusi i campi di personalizzazione e il contenuto dinamico.
 
    >[!CAUTION]
    >

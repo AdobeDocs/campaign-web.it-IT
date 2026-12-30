@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # Creare e gestire spazi delle offerte {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare o modificare uno spazio delle offerte, definirne i campi di contenuto e le funzioni di rendering, quindi distribuirlo e visualizzarlo in anteprima, in modo da controllare dove e come le offerte vengono esposte a un contatto.
+
+>[!ENDSHADEBOX]
 
 Uno **spazio dell&#39;offerta** definisce dove e come un&#39;offerta viene esposta a un contatto: quale canale utilizza (e-mail, direct mail, SMS, web in entrata, ecc.), quali campi di contenuto può utilizzare l&#39;offerta e come viene creata la rappresentazione finale. Un singolo ambiente può contenere più spazi di offerta, uno per ogni punto di esposizione.
 
@@ -42,8 +48,8 @@ Da qui, puoi aprire uno spazio delle offerte esistente o crearne uno nuovo facen
 Questa sezione consente di:
 
 * Immetti un **[!UICONTROL Label]** per lo spazio dell&#39;offerta.
-* Seleziona il **[!UICONTROL canale]** che corrisponde al punto di esposizione (e-mail, direct mailing, SMS, web, ecc.).
-* Seleziona **[!UICONTROL Abilita modalità unitaria]** se questo spazio dell&#39;offerta deve supportare anche chiamate unitarie (in tempo reale, a offerta singola) al motore di offerta, oltre a chiamate di consegna in blocco.
+* Select il **[!UICONTROL canale]** che corrisponde al punto di esposizione (e-mail, direct mailing, SMS, web, ecc.).
+* Select **[!UICONTROL Abilita la modalità unitaria]** se questo spazio dell&#39;offerta deve supportare anche chiamate unitarie (in tempo reale, a offerta singola) al motore di offerta, oltre a chiamate di consegna in blocco.
 
 ### Definire i campi di contenuto {#content-fields}
 
@@ -61,7 +67,7 @@ Fai clic su **[!UICONTROL Aggiungi campo di contenuto]**, quindi seleziona l&#39
 
 Le funzioni di rendering generano la rappresentazione finale dell’offerta dai campi di contenuto. È possibile scegliere tra il rendering predefinito, che restituisce semplicemente il contenuto così come è, o una funzione personalizzata che combina i campi con HTML, XML o testo.
 
-Selezionare la scheda **[!UICONTROL Rendering HTML]**, **[!UICONTROL Rendering XML]** o **[!UICONTROL Rendering testo]** e abilitare **[!UICONTROL Sovraccaricare la funzione di rendering]** per attivarla.
+Select la scheda **[!UICONTROL Rendering HTML]**, **[!UICONTROL Rendering XML]** o **[!UICONTROL Rendering testo]** e abilita **[!UICONTROL Sovraccaricare la funzione di rendering]** per attivarla.
 
 Utilizza l’editor di espressioni per scrivere la funzione di rendering. Puoi fare riferimento ai campi di contenuto definiti nello spazio, negli attributi dell&#39;offerta e in qualsiasi funzione dall&#39;[editor espressioni](../query/expression-editor.md).
 
@@ -107,7 +113,7 @@ L’anteprima consente di simulare la modalità di selezione e rendering di un�
 
    ![Schermata che mostra l&#39;anteprima dell&#39;offerta.](assets/offers-space-3.png){zoomable="yes"}
 
-1. Seleziona un profilo di destinazione ed esegui l’anteprima. Le offerte corrispondenti vengono restituite con la rappresentazione prodotta dalla funzione di rendering.
+1. Select un profilo di destinazione ed esegui l’anteprima. Le offerte corrispondenti vengono restituite con la rappresentazione prodotta dalla funzione di rendering.
 
 >[!NOTE]
 >

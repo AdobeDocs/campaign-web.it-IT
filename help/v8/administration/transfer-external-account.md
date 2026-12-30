@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
+source-wordcount: '828'
 ht-degree: 5%
 ---
 # Trasferisci dati account esterni {#transfer-external-account}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come configurare account esterni di trasferimento dati per Amazon Simple Storage Service (S3), Azure Blob Storage, SFTP, HTTP e FTP, in modo da poter importare o esportare dati con Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Servizio Amazon Simple Storage (S3) {#amazon-simple-storage-service--s3--external-account}
 
@@ -148,7 +154,7 @@ Per configurare l&#39;account esterno **[!UICONTROL HTTP]**, compilare i campi s
 
 * **[!UICONTROL Tipo di autenticazione SFTP]**
 
-  Selezionare il tipo di autenticazione per la connessione. Le opzioni includono:
+  Select il tipo di autenticazione per la connessione. Le opzioni includono:
 
   * Password
   * Chiave pubblica
@@ -187,7 +193,7 @@ Per configurare l&#39;account esterno **[!UICONTROL FTP]**, compilare i campi se
 
 * **[!UICONTROL Crittografia]**
 
-  Selezionare il tipo di crittografia per la connessione. Le opzioni includono:
+  Select il tipo di crittografia per la connessione. Le opzioni includono:
 
   * Per impostazione predefinita
   * POP3 + STARTTLS

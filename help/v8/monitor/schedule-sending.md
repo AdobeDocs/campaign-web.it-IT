@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 8%
+source-wordcount: '568'
+ht-degree: 7%
 ---
 # Pianificare l’invio di una consegna {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come pianificare le consegne e-mail, SMS e push autonome e come pianificare le consegne in un flusso di lavoro della campagna in modo che i messaggi vengano inviati alla data e all&#39;ora scelte.
+
+>[!ENDSHADEBOX]
 
 Puoi pianificare l’invio di una consegna. I passaggi dipendono dal fatto che si tratti di una consegna autonoma (una tantum) o se si sta lavorando nel contesto di un flusso di lavoro della campagna.
 

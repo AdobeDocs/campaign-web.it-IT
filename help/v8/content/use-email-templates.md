@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 49%
+source-wordcount: '313'
+ht-degree: 43%
 ---
 # Utilizzare i modelli di contenuto e-mail {#use-email-templates}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come scegliere tra [!UICONTROL Modelli di esempio] e [!UICONTROL Modelli salvati] nel Designer e-mail, visualizzare in anteprima le progettazioni disponibili e applicarne una, in modo da poter iniziare a creare il contenuto delle e-mail da un modello.
+
+>[!ENDSHADEBOX]
 
 Durante la [creazione di un’e-mail](../email/create-email.md), utilizza la sezione **[!UICONTROL Seleziona modello di progettazione]** dell’interfaccia **[!UICONTROL Crea e-mail]** per iniziare a creare i contenuti da un modello.
 

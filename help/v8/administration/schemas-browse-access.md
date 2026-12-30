@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '531'
+source-wordcount: '564'
 ht-degree: 3%
 ---
 # Accedere e configurare gli schemi {#access}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come sfogliare gli schemi in Adobe Campaign, esaminarne i record di panoramica e database e aprire la definizione dello schermo, in modo da personalizzare la modalità di visualizzazione dei dati dello schema nell&#39;interfaccia.
+
+>[!ENDSHADEBOX]
 
 Gli schemi sono accessibili dal menu **[!UICONTROL Amministrazione]** > **[!UICONTROL Schemi]**.
 
@@ -54,7 +60,7 @@ Per accedere alla definizione della schermata:
 
    ![Schemi con la schermata dell&#39;elenco che mostra gli schemi e i filtri disponibili](assets/schemas-list2.png)
 
-1. Selezionare il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
+1. Select il nome dello schema nell&#39;elenco per aprirlo e fare clic sul pulsante **[!UICONTROL Screen edition]** nella visualizzazione dei dettagli dello schema per accedere alla definizione dello schermo.
 
    ![Schemi con la schermata dell&#39;elenco che mostra gli schemi e i filtri disponibili](assets/schemas-list3.png)
 
@@ -70,4 +76,4 @@ Dalla definizione della schermata, puoi effettuare le seguenti operazioni:
 * [Aggiungi elenchi raccolta](schemas-collection-lists.md) - Aggiungi elenchi raccolta per visualizzare i dati correlati nelle schermate del profilo.
 * [Azioni di controllo sui dati](schemas-action-data.md) - Limita le azioni di creazione, modifica ed eliminazione per gli schemi personalizzati.
 
-Per gli schemi che alimentano una o più voci nel menu di navigazione a sinistra, ad esempio **nms:delivery** o **xtk:workflow**, la definizione dello schermo visualizza anche una sezione **[!UICONTROL Accesso al pannello di navigazione laterale]**. Selezionare la casella di controllo **[!UICONTROL Rimuovi accesso al menu per]** corrispondente a una voce di menu per nasconderla dal menu di navigazione a sinistra, per tutti gli utenti dell&#39;istanza, indipendentemente dai diritti di accesso individuali. Alcuni schemi generano diverse voci di menu: ad esempio, **nms:delivery** è condiviso dalle voci **[!UICONTROL Deliveries]** e **[!UICONTROL Transactional messages]**, pertanto per ciascuna di esse viene visualizzata una casella di controllo.
+Per gli schemi che alimentano una o più voci nel menu di navigazione a sinistra, ad esempio **nms:delivery** o **xtk:workflow**, la definizione dello schermo visualizza anche una sezione **[!UICONTROL Accesso al pannello di navigazione laterale]**. Select la casella di controllo **[!UICONTROL Rimuovi accesso al menu per]** corrispondente a una voce di menu per nasconderla dal menu di navigazione a sinistra, per tutti gli utenti dell&#39;istanza, indipendentemente dai diritti di accesso individuali. Alcuni schemi generano diverse voci di menu: ad esempio, **nms:delivery** è condiviso dalle voci **[!UICONTROL Deliveries]** e **[!UICONTROL Transactional messages]**, pertanto per ciascuna di esse viene visualizzata una casella di controllo.

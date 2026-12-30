@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 65%
+source-wordcount: '815'
+ht-degree: 62%
 ---
 # Creare una consegna di notifica push {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 65%
 >id="acw_deliveries_push_properties"
 >title="Proprietà di consegna push"
 >abstract="Definisci le proprietà di consegna push. Immetti l’etichetta del messaggio push e utilizza le **Opzioni aggiuntive** per configurare il nome interno, la cartella di consegna e il codice. Puoi anche immettere una descrizione personalizzata."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come creare una consegna push autonoma, configurarne le impostazioni, selezionare il pubblico, definire il contenuto e pianificare l&#39;invio, in modo da poter avvisare gli utenti della tua app mobile al momento giusto.
+
+>[!ENDSHADEBOX]
 
 Puoi creare una consegna di notifica push autonoma o una notifica push nel contesto del flusso di lavoro di una campagna. I passaggi seguenti descrivono la procedura per una consegna push autonoma (singola). Se lavori nel contesto di un flusso di lavoro della campagna, i passaggi di creazione sono descritti in [questa sezione](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 43%
+source-wordcount: '209'
+ht-degree: 35%
 ---
 # Definire uno stile per i collegamenti {#styling-links}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come selezionare un collegamento in un componente di testo di E-mail Designer, configurarne il comportamento di sottolineatura e destinazione e modificarne il colore dalla scheda [!UICONTROL Stili], in modo che i collegamenti abbiano l&#39;aspetto desiderato.
+
+>[!ENDSHADEBOX]
 
 In E-mail Designer è possibile sottolineare un collegamento e selezionarne il colore e la destinazione.
 

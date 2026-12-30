@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 58%
+source-wordcount: '417'
+ht-degree: 53%
 ---
 # Introduzione ai frammenti di contenuto {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 58%
 >id="acw_personalization_editor_fragments"
 >title="Aggiungere frammenti di espressione"
 >abstract="I frammenti di espressione sono blocchi di contenuti predefiniti contenenti un rendering specifico da inserire nelle consegne. Ad esempio, puoi aggiungere un logo, un messaggio di auguri o un collegamento alla pagina mirror del messaggio. Puoi anche creare frammenti di espressione personalizzati in base alle esigenze."
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come distinguere i frammenti di espressione dai frammenti visivi e come creare e inserire frammenti di contenuto, in modo da poter aggiornare un blocco riutilizzabile una volta e far sì che ogni messaggio che lo utilizza rifletta la modifica.
+
+>[!ENDSHADEBOX]
 
 ## Cosa sono i frammenti di contenuto? {#what}
 
