@@ -210,11 +210,11 @@ Una volta ricevuta l’e-mail, se i destinatari fanno clic sul collegamento alla
 
 Come requisito legale, è necessario dare ai destinatari la possibilità di annullare l’abbonamento alla ricezione di comunicazioni da un marchio. Pertanto, devi sempre includere un **collegamento per annullare l&#39;iscrizione** in ogni e-mail inviata ai destinatari. Facendo clic su questo collegamento, i destinatari verranno indirizzati a una pagina di destinazione contenente un pulsante per confermare la rinuncia.
 
-Puoi impostare una pagina di destinazione di **[!UICONTROL 1} che consentirà agli utenti di rinunciare a tutte le consegne.]**
+Puoi impostare una pagina di destinazione di **[!UICONTROL 1&rbrace; che consentirà agli utenti di rinunciare a tutte le consegne.]**
 
-1. Quando [crei la pagina di destinazione](create-lp.md#create-landing-page), seleziona il modello ****.
+1. Quando [crei la pagina di destinazione](create-lp.md#create-landing-page), seleziona il modello **&#x200B;**.
 
-1. Select Inserisce nell&#39;elenco Bloccati la pagina **** per modificarne il contenuto.
+1. Select Inserisce nell&#39;elenco Bloccati la pagina **&#x200B;**&#x200B;per modificarne il contenuto.
 
 1. Espandi la sezione **[!UICONTROL Call to action]** e seleziona l&#39;opzione **[!UICONTROL Aggiornamenti aggiuntivi]**.
 
